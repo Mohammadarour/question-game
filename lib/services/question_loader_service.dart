@@ -5,209 +5,186 @@ import 'package:flutter/services.dart';
 class QuestionItem {
   final String id;
   final String category;
-  final String subCategory;
-  final String difficulty; // easy, medium, hard
+  final String? subCategory;
+  final String difficulty;
   final String question;
   final String correctAnswer;
   final List<String> fallbackFakes;
-  final String? imageUrl;
 
   const QuestionItem({
     required this.id,
     required this.category,
-    required this.subCategory,
+    this.subCategory,
     required this.difficulty,
     required this.question,
     required this.correctAnswer,
     this.fallbackFakes = const [],
-    this.imageUrl,
   });
 
+  static String _cleanText(dynamic value) {
+    final raw = (value ?? '').toString().trim();
+    return raw.replaceFirst(RegExp(r'^[,،]\s*'), '').replaceFirst(RegExp(r'\s*[,،]$'), '').trim();
+  }
+
   factory QuestionItem.fromJson(Map<String, dynamic> json) {
-    final rawFallbacks = json['fallback_fakes'];
-    final fallbacks = rawFallbacks is List
-        ? rawFallbacks.map((e) => e.toString()).toList()
-        : <String>[];
+    final cleanQuestion = _cleanText(json['question']);
+    final difficulty = (json['difficulty'] ?? 'medium').toString().trim().toLowerCase();
+    final category = (json['category'] ?? 'general_knowledge').toString().trim();
+
+    if (json['options'] is List) {
+      final rawOptions = (json['options'] as List)
+          .map(_cleanText)
+          .where((item) => item.isNotEmpty)
+          .toList();
+
+      final rawIndex = json['correctIndex'];
+      final parsedIndex = rawIndex is int
+          ? rawIndex
+          : int.tryParse(rawIndex?.toString() ?? '') ?? 0;
+
+      final safeIndex = rawOptions.isEmpty
+          ? 0
+          : parsedIndex.clamp(0, rawOptions.length - 1);
+
+      final correct = rawOptions.isNotEmpty
+          ? rawOptions[safeIndex]
+          : _cleanText(json['correct_answer']);
+
+      final fakes = <String>[];
+      for (var i = 0; i < rawOptions.length; i++) {
+        if (i != safeIndex) {
+          fakes.add(rawOptions[i]);
+        }
+      }
+
+      if (fakes.isEmpty && json['fallback_fakes'] is List) {
+        fakes.addAll(
+          (json['fallback_fakes'] as List)
+              .map(_cleanText)
+              .where((item) => item.isNotEmpty && item != correct),
+        );
+      }
+
+      return QuestionItem(
+        id: (json['id'] ?? '').toString().trim(),
+        category: category,
+        subCategory: json['sub_category']?.toString(),
+        difficulty: difficulty,
+        question: cleanQuestion,
+        correctAnswer: correct,
+        fallbackFakes: fakes,
+      );
+    }
+
+    final correct = _cleanText(json['correct_answer']);
+    final fakes = (json['fallback_fakes'] as List?)
+            ?.map(_cleanText)
+            .where((item) => item.isNotEmpty && item != correct)
+            .toList() ??
+        const [];
 
     return QuestionItem(
-      id: (json['id'] ?? '').toString(),
-      category: (json['category'] ?? 'general_knowledge').toString(),
-      subCategory: (json['sub_category'] ?? 'general').toString(),
-      difficulty: (json['difficulty'] ?? 'medium').toString().toLowerCase(),
-      question: (json['question'] ?? '').toString(),
-      correctAnswer: (json['correct_answer'] ?? '').toString(),
-      fallbackFakes: fallbacks,
-      imageUrl: json['image_url']?.toString(),
-    );
-  }
-}
-
-// Tracks per-player seen question IDs with a sliding window to prevent repeats
-class PlayerQuestionHistory {
-  final String playerId;
-  final int maxWindowSize;
-  final List<String> _recentIds;
-
-  PlayerQuestionHistory({
-    required this.playerId,
-    this.maxWindowSize = 250,
-    List<String>? initialIds,
-  }) : _recentIds = initialIds != null ? List<String>.from(initialIds) : <String>[];
-
-  Set<String> get recentIdsSet => _recentIds.toSet();
-  List<String> get recentIdsList => List<String>.unmodifiable(_recentIds);
-
-  void recordPlayedQuestions(Iterable<String> questionIds) {
-    for (final id in questionIds) {
-      final cleanId = id.trim();
-      if (cleanId.isEmpty) continue;
-      _recentIds.remove(cleanId);
-      _recentIds.add(cleanId);
-    }
-    while (_recentIds.length > maxWindowSize) {
-      _recentIds.removeAt(0);
-    }
-  }
-
-  Map<String, dynamic> toJson() => {
-        'player_id': playerId,
-        'max_window_size': maxWindowSize,
-        'recent_question_ids': _recentIds,
-      };
-
-  factory PlayerQuestionHistory.fromJson(Map<String, dynamic> json) {
-    final raw = json['recent_question_ids'];
-    final ids = raw is List ? raw.map((e) => e.toString()).toList() : <String>[];
-    return PlayerQuestionHistory(
-      playerId: (json['player_id'] ?? '').toString(),
-      maxWindowSize: (json['max_window_size'] as int?) ?? 250,
-      initialIds: ids,
+      id: (json['id'] ?? '').toString().trim(),
+      category: category,
+      subCategory: json['sub_category']?.toString(),
+      difficulty: difficulty,
+      question: cleanQuestion,
+      correctAnswer: correct,
+      fallbackFakes: fakes,
     );
   }
 }
 
 class QuestionLoaderService {
-  final Map<String, List<QuestionItem>> _assetCache = {};
+  static const int historyWindowSize = 250;
 
-  String resolveAssetPath({
-    required String category,
-    String? subCategory,
-  }) {
-    final cleanCategory = category.trim().toLowerCase();
-    final cleanSub = (subCategory ?? '').trim().toLowerCase();
-
-    if (cleanCategory == 'general_knowledge' || cleanCategory == 'general') {
-      return 'assets/questions/general_knowledge.json';
-    }
-
-    if (cleanSub.isNotEmpty && cleanSub != 'general') {
-      return 'assets/questions/$cleanCategory/$cleanSub.json';
-    }
-
-    return 'assets/questions/$cleanCategory.json';
-  }
+  final Map<String, List<QuestionItem>> _cacheByKey = {};
+  final Map<String, List<String>> _historyByPlayer = {};
 
   Future<List<QuestionItem>> loadQuestionsFromAsset(String assetPath) async {
-    if (_assetCache.containsKey(assetPath)) {
-      return _assetCache[assetPath]!;
+    if (_cacheByKey.containsKey(assetPath)) {
+      return _cacheByKey[assetPath]!;
     }
 
     final rawString = await rootBundle.loadString(assetPath);
     final decoded = jsonDecode(rawString);
 
-    final List<dynamic> listData;
-    if (decoded is List) {
-      listData = decoded;
-    } else if (decoded is Map<String, dynamic> && decoded['questions'] is List) {
-      listData = decoded['questions'] as List<dynamic>;
-    } else {
-      throw FormatException('Unsupported JSON structure in $assetPath');
-    }
+    final List<dynamic> list = decoded is List
+        ? decoded
+        : (decoded is Map && decoded['questions'] is List
+            ? decoded['questions'] as List
+            : const []);
 
-    final items = listData
-        .whereType>()
-        .map(QuestionItem.fromJson)
+    final items = list
+        .whereType()
+        .map((e) => QuestionItem.fromJson(Map<String, dynamic>.from(e)))
         .where((q) => q.id.isNotEmpty && q.question.isNotEmpty && q.correctAnswer.isNotEmpty)
         .toList();
 
-    _assetCache[assetPath] = items;
+    _cacheByKey[assetPath] = items;
     return items;
   }
 
-  // Selects balanced questions (~30% easy, ~30% medium, ~30% hard)
-  // prioritizing questions not recently seen by the player(s)
+  void recordShownQuestions({
+    required String playerId,
+    required Iterable<String> questionIds,
+  }) {
+    final history = _historyByPlayer.putIfAbsent(playerId, () => <String>[]);
+    for (final id in questionIds) {
+      history.remove(id);
+      history.add(id);
+      while (history.length > historyWindowSize) {
+        history.removeAt(0);
+      }
+    }
+  }
+
   List<QuestionItem> selectBalancedQuestions({
     required List<QuestionItem> pool,
     required int count,
-    Set<String> excludedQuestionIds = const {},
+    String? playerId,
     Random? random,
   }) {
-    if (count <= 0 || pool.isEmpty) return const [];
+    if (pool.isEmpty || count <= 0) return const [];
 
     final rng = random ?? Random();
+    final blockedIds = playerId != null
+        ? (_historyByPlayer[playerId] ?? const <String>[]).toSet()
+        : const <String>{};
 
-    final unseenPool = pool
-        .where((q) => !excludedQuestionIds.contains(q.id))
-        .toList();
-    final seenPool = pool
-        .where((q) => excludedQuestionIds.contains(q.id))
-        .toList()
-      ..shuffle(rng);
+    final freshPool = pool.where((q) => !blockedIds.contains(q.id)).toList();
+    final effectivePool = freshPool.length >= count ? freshPool : List<QuestionItem>.from(pool);
 
+    final easy = effectivePool.where((q) => q.difficulty == 'easy').toList()..shuffle(rng);
+    final medium = effectivePool.where((q) => q.difficulty == 'medium').toList()..shuffle(rng);
+    final hard = effectivePool.where((q) => q.difficulty == 'hard').toList()..shuffle(rng);
+
+    final targetPerTier = (count / 3).floor();
     final selected = <QuestionItem>[];
-    final selectedIds = <String>{};
 
-    final targetEasy = (count * 0.3).round();
-    final targetMedium = (count * 0.3).round();
-    final targetHard = max(0, count - targetEasy - targetMedium);
-
-    void takeBalancedFrom(List<QuestionItem> source) {
-      final easy = source.where((q) => q.difficulty == 'easy').toList()..shuffle(rng);
-      final medium = source.where((q) => q.difficulty == 'medium').toList()..shuffle(rng);
-      final hard = source.where((q) => q.difficulty == 'hard').toList()..shuffle(rng);
-
-      int neededEasy = targetEasy;
-      int neededMedium = targetMedium;
-      int neededHard = targetHard;
-
-      void pickFromBucket(List<QuestionItem> bucket, int Function() getNeed, void Function(int) setNeed) {
-        for (final item in bucket) {
-          if (selected.length >= count || getNeed() <= 0) break;
-          if (selectedIds.add(item.id)) {
-            selected.add(item);
-            setNeed(getNeed() - 1);
-          }
-        }
-      }
-
-      pickFromBucket(easy, () => neededEasy, (v) => neededEasy = v);
-      pickFromBucket(medium, () => neededMedium, (v) => neededMedium = v);
-      pickFromBucket(hard, () => neededHard, (v) => neededHard = v);
-
-      // Fill remaining slots from the same pool if one difficulty bucket ran short
-      final fallbackList = <QuestionItem>[...easy, ...medium, ...hard]..shuffle(rng);
-      for (final item in fallbackList) {
-        if (selected.length >= count) break;
-        if (selectedIds.add(item.id)) {
-          selected.add(item);
-        }
+    void takeFrom(List<QuestionItem> source, int n) {
+      for (var i = 0; i < n && source.isNotEmpty && selected.length < count; i++) {
+        selected.add(source.removeAt(0));
       }
     }
 
-    // 1. Prefer fresh (unseen) questions first while keeping the 30/30/30 balance
-    takeBalancedFrom(unseenPool);
+    takeFrom(easy, targetPerTier);
+    takeFrom(medium, targetPerTier);
+    takeFrom(hard, targetPerTier);
 
-    // 2. Only if unseen questions are not enough, recycle previously seen ones
-    if (selected.length < count) {
-      final remainingSeen = seenPool.where((q) => !selectedIds.contains(q.id)).toList();
-      takeBalancedFrom(remainingSeen);
+    final remaining = [...easy, ...medium, ...hard]..shuffle(rng);
+    while (selected.length < count && remaining.isNotEmpty) {
+      selected.add(remaining.removeAt(0));
     }
 
     selected.shuffle(rng);
-    return selected.take(count).toList();
-  }
+    if (playerId != null) {
+      recordShownQuestions(
+        playerId: playerId,
+        questionIds: selected.map((q) => q.id),
+      );
+    }
 
-  void clearCache() {
-    _assetCache.clear();
+    return selected;
   }
 }
