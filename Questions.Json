@@ -1,0 +1,652 @@
+[
+{
+"id": "q_0001",
+"category": "history",
+"difficulty": "easy",
+"question": "من قائد جيش المسلمين الذي عبر المضيق وفتح الأندلس عام 92 هـ؟",
+"options": [
+"طارق بن زياد",
+"موسى بن نصير",
+"عقبة بن نافع",
+"قتيبة بن مسلم"
+ ],
+"correctIndex": 0
+},
+{
+"id": "q_0002",
+"category": "history",
+"difficulty": "easy",
+"question": "ما المدينة التي كانت حاضرة الخلافة الأموية في الأندلس؟",
+"options": [
+"إشبيلية",
+"قرطبة",
+"غرناطة",
+"طليطلة"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0003",
+"category": "history",
+"difficulty": "medium",
+"question": "من الأمير الأموي الذي لُقّب بـ «الداخل» وأسس الإمارة في الأندلس؟",
+"options": [
+"الحكم بن هشام",
+"هشام بن عبد الملك",
+"عبد الرحمن بن معاوية",
+"سليمان بن عبد الملك"
+ ],
+"correctIndex": 2
+},
+{
+"id": "q_0004",
+"category": "history",
+"difficulty": "medium",
+"question": "ما المعركة التي انتصر فيها صلاح الدين الأيوبي عام 583 هـ؟",
+"options": [
+"عين جالوت",
+"حطين",
+"اليرموك",
+"بلاط الشهداء"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0005",
+"category": "history",
+"difficulty": "hard",
+"question": "من وحّد الأندلس بعد عصر ملوك الطوائف إثر معركة الزلاقة؟",
+"options": [
+"المرابطون",
+"الفاطميون",
+"الزنكيون",
+"الأدارسة"
+ ],
+"correctIndex": 0
+},
+{
+"id": "q_0006",
+"category": "geography",
+"difficulty": "easy",
+"question": "ما أطول مجرى مائي في قارة أفريقيا؟",
+"options": [
+"الكونغو",
+"النيجر",
+"النيل",
+"الزمبيزي"
+ ],
+"correctIndex": 2
+},
+{
+"id": "q_0007",
+"category": "geography",
+"difficulty": "easy",
+"question": "ما عاصمة تركيا؟",
+"options": [
+"إسطنبول",
+"أنقرة",
+"إزمير",
+"بورصة"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0008",
+"category": "geography",
+"difficulty": "medium",
+"question": "أي ممر مائي يفصل بين آسيا وأوروبا في إسطنبول؟",
+"options": [
+"مضيق هرمز",
+"مضيق جبل طارق",
+"مضيق البوسفور",
+"باب المندب"
+ ],
+"correctIndex": 2
+},
+{
+"id": "q_0009",
+"category": "geography",
+"difficulty": "medium",
+"question": "ما أصغر دولة في العالم مساحةً؟",
+"options": [
+"موناكو",
+"الفاتيكان",
+"سان مارينو",
+"ليختنشتاين"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0010",
+"category": "geography",
+"difficulty": "hard",
+"question": "ما المسطح المائي الأكثر ملوحةً في العالم؟",
+"options": [
+"البحر الأحمر",
+"البحر الميت",
+"بحر قزوين",
+"بحر البلطيق"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0011",
+"category": "literature",
+"difficulty": "easy",
+"question": "ما الاسم الحقيقي للشاعر الملقب بـ «المتنبي»؟",
+"options": [
+"أحمد بن الحسين الجعفي",
+"حبيب بن أوس الطائي",
+"جرير بن عطية",
+"همام بن غالب"
+ ],
+"correctIndex": 0
+},
+{
+"id": "q_0012",
+"category": "literature",
+"difficulty": "easy",
+"question": "ما إعراب «الكتابَ» في جملة: «فتحَ الطالبُ الكتابَ»؟",
+"options": [
+"فاعل مرفوع",
+"مفعول به منصوب",
+"مبتدأ مرفوع",
+"خبر مرفوع"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0013",
+"category": "literature",
+"difficulty": "medium",
+"question": "من ناظم القصيدة الشهيرة: «أضحى التنائي بديلاً من تدانينا»؟",
+"options": [
+"لسان الدين بن الخطيب",
+"ابن زيدون",
+"ابن سهل الأندلسي",
+"أبو البقاء الرندي"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0014",
+"category": "literature",
+"difficulty": "medium",
+"question": "على أي وزن عروضي نظم المتنبي أكثر قصائده شهرةً؟",
+"options": [
+"الطويل",
+"البسيط",
+"الكامل",
+"الخفيف"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0015",
+"category": "literature",
+"difficulty": "hard",
+"question": "ما عنوان كتاب ابن حزم الأندلسي في الحب وأحواله؟",
+"options": [
+"طوق الحمامة",
+"العقد الفريد",
+"كليلة ودمنة",
+"البخلاء"
+ ],
+"correctIndex": 0
+},
+{
+"id": "q_0016",
+"category": "science",
+"difficulty": "easy",
+"question": "ما أقرب كوكب إلى الشمس؟",
+"options": [
+"الزهرة",
+"عطارد",
+"المريخ",
+"الأرض"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0017",
+"category": "science",
+"difficulty": "easy",
+"question": "ما الرمز الكيميائي لعنصر الذهب؟",
+"options": [
+"Ag",
+"Fe",
+"Au",
+"Cu"
+ ],
+"correctIndex": 2
+},
+{
+"id": "q_0018",
+"category": "science",
+"difficulty": "medium",
+"question": "ما العضو الذي يضخ الدم إلى أنحاء الجسم؟",
+"options": [
+"الرئة",
+"الكبد",
+"القلب",
+"الكلية"
+ ],
+"correctIndex": 2
+},
+{
+"id": "q_0019",
+"category": "science",
+"difficulty": "medium",
+"question": "ما وحدة قياس المقاومة الكهربائية؟",
+"options": [
+"الفولت",
+"الأوم",
+"الأمبير",
+"الواط"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0020",
+"category": "science",
+"difficulty": "hard",
+"question": "ما اسم الجسيم الذري ذي الشحنة السالبة؟",
+"options": [
+"البروتون",
+"النيوترون",
+"الإلكترون",
+"الفوتون"
+ ],
+"correctIndex": 2
+},
+{
+"id": "q_0021",
+"category": "general_sports",
+"difficulty": "easy",
+"question": "كم لاعباً يبدأ المباراة في كل فريق كرة قدم؟",
+"options": [
+"9",
+"10",
+"11",
+"12"
+ ],
+"correctIndex": 2
+},
+{
+"id": "q_0022",
+"category": "general_sports",
+"difficulty": "easy",
+"question": "كم لاعباً يشارك في الملعب لكل فريق في كرة السلة؟",
+"options": [
+"5",
+"6",
+"7",
+"8"
+ ],
+"correctIndex": 0
+},
+{
+"id": "q_0023",
+"category": "general_sports",
+"difficulty": "medium",
+"question": "ما أكثر منتخب فوزاً بكأس العالم لكرة القدم؟",
+"options": [
+"ألمانيا",
+"إيطاليا",
+"البرازيل",
+"الأرجنتين"
+ ],
+"correctIndex": 2
+},
+{
+"id": "q_0024",
+"category": "general_sports",
+"difficulty": "medium",
+"question": "كم دقيقة مدة الربع الواحد في كرة السلة الدولية (FIBA)؟",
+"options": [
+"8",
+"10",
+"12",
+"15"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0025",
+"category": "general_sports",
+"difficulty": "hard",
+"question": "في أي عام أُقيمت أول نسخة من كأس العالم لكرة القدم؟",
+"options": [
+"1926",
+"1930",
+"1934",
+"1938"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0026",
+"category": "history",
+"difficulty": "easy",
+"question": "من لُقّب بـ «صقر قريش» وأسس الإمارة الأموية في الأندلس؟",
+"options": [
+"عبد الرحمن الداخل",
+"الحكم الربضي",
+"هشام بن عبد الرحمن",
+"المنصور بن أبي عامر"
+ ],
+"correctIndex": 0
+},
+{
+"id": "q_0027",
+"category": "history",
+"difficulty": "medium",
+"question": "من هو القائد الذي هزم التتار في معركة عين جالوت عام 658 هـ؟",
+"options": [
+"الظاهر بيبرس",
+"سيف الدين قطز",
+"قلاوون",
+"الأشرف خليل"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0028",
+"category": "history",
+"difficulty": "medium",
+"question": "في أي مدينة بُني الجامع الأزهر؟",
+"options": [
+"دمشق",
+"القاهرة",
+"بغداد",
+[  ] "القيروان"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0029",
+"category": "history",
+"difficulty": "hard",
+"question": "من هو الرحالة الذي لُقّب بـ «رحالة الإسلام» وأملى كتابه «تحفة النظار»؟",
+"options": [
+"ابن جبير",
+"ابن بطوطة",
+"الإدريسي",
+"المقدسي"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0030",
+"category": "history",
+"difficulty": "easy",
+"question": "ما اسم الخليفة الراشدي الثاني؟",
+"options": [
+"أبو بكر الصديق",
+"عمر بن الخطاب",
+"عثمان بن عفان",
+"علي بن أبي طالب"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0031",
+"category": "geography",
+"difficulty": "easy",
+"question": "ما عاصمة اليابان؟",
+"options": [
+"كيوتو",
+"أوساكا",
+"طوكيو",
+"ناغويا"
+ ],
+"correctIndex": 2
+},
+{
+"id": "q_0032",
+"category": "geography",
+"difficulty": "medium",
+"question": "أي مضيق يربط البحر المتوسط بالمحيط الأطلسي؟",
+"options": [
+"مضيق جبل طارق",
+"مضيق هرمز",
+"مضيق البوسفور",
+"مضيق صقلية"
+ ],
+"correctIndex": 0
+},
+{
+"id": "q_0033",
+"category": "geography",
+"difficulty": "easy",
+"question": "ما أكبر قارة في العالم من حيث المساحة؟",
+"options": [
+"أفريقيا",
+"أمريكا الشمالية",
+"آسيا",
+"أوروبا"
+ ],
+"correctIndex": 2
+},
+{
+"id": "q_0034",
+"category": "geography",
+"difficulty": "hard",
+"question": "ما أعلى جبل في العالم فوق مستوى سطح البحر؟",
+"options": [
+"كيليمنجارو",
+"إيفرست",
+"مون بلان",
+"كي تو (K2)"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0035",
+"category": "geography",
+"difficulty": "medium",
+"question": "ما المحيط الأكبر مساحةً على سطح الأرض؟",
+"options": [
+"المحيط الأطلسي",
+"المحيط الهندي",
+"المحيط الهادئ",
+"المحيط المتجمد الشمالي"
+ ],
+"correctIndex": 2
+},
+{
+"id": "q_0036",
+"category": "literature",
+"difficulty": "easy",
+"question": "ما جمع كلمة «كتاب»؟",
+"options": [
+"كتاتيب",
+"كتب",
+"مكاتب",
+"أكتاب"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0037",
+"category": "literature",
+"difficulty": "easy",
+"question": "ما ضد كلمة «الوفاء»؟",
+"options": [
+"الصدق",
+"الغدر",
+"الكرم",
+"الحلم"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0038",
+"category": "literature",
+"difficulty": "medium",
+"question": "من مؤلف كتاب «البخلاء» في الأدب العربي؟",
+"options": [
+"الجاحظ",
+"ابن المقفع",
+"الهمذاني",
+"بديع الزمان"
+ ],
+"correctIndex": 0
+},
+{
+"id": "q_0039",
+"category": "literature",
+"difficulty": "hard",
+"question": "ما اسم معلقة امرئ القيس التي تبدأ بـ «قفا نبك»؟",
+"options": [
+"معلقة من ذكرى حبيب ومنزل",
+"معلقة هل غادر الشعراء",
+"معلقة ألا هبي بصحنك",
+"معلقة لخولة أطلال"
+ ],
+"correctIndex": 0
+},
+{
+"id": "q_0040",
+"category": "literature",
+"difficulty": "medium",
+"question": "ما نوع كلمة «كتبَ» في النحو العربي؟",
+"options": [
+"فعل ماضٍ",
+"فعل مضارع",
+"فعل أمر",
+"اسم فاعل"
+ ],
+"correctIndex": 0
+},
+{
+"id": "q_0041",
+"category": "science",
+"difficulty": "easy",
+"question": "كم عدد كواكب المجموعة الشمسية المعتمدة؟",
+"options": [
+"7",
+"8",
+"9",
+"10"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0042",
+"category": "science",
+"difficulty": "easy",
+"question": "ما الغاز الأكثر وفرةً في الغلاف الجوي للأرض؟",
+"options": [
+"الأكسجين",
+"النيتروجين",
+"ثاني أكسيد الكربون",
+"الأرجون"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0043",
+"category": "science",
+"difficulty": "medium",
+"question": "ما العضو المسؤول عن تنقية الدم من السموم؟",
+"options": [
+"المعدة",
+"الكبد",
+"الطحال",
+"البنكرياس"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0044",
+"category": "science",
+"difficulty": "medium",
+"question": "بماذا تُقاس شدة التيار الكهربائي؟",
+"options": [
+"الأوم",
+"الأمبير",
+"الفولت",
+"الجول"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0045",
+"category": "science",
+"difficulty": "hard",
+"question": "ما الرمز الكيميائي لعنصر الصوديوم؟",
+"options": [
+"N",
+"Na",
+"Ne",
+"K"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0046",
+"category": "general_sports",
+"difficulty": "easy",
+"question": "كم مدة الشوط الأصلي في مباراة كرة القدم؟",
+"options": [
+"30 دقيقة",
+"40 دقيقة",
+"45 دقيقة",
+"60 دقيقة"
+ ],
+"correctIndex": 2
+},
+{
+"id": "q_0047",
+"category": "general_sports",
+"difficulty": "easy",
+"question": "في أي رياضة تقام مباراة «الكلاسيكو» الإسبانية؟",
+"options": [
+"كرة اليد",
+"كرة القدم",
+"كرة السلة",
+"التنس"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0048",
+"category": "general_sports",
+"difficulty": "medium",
+"question": "كم عاماً تفصل بين دورات الألعاب الأولمبية الصيفية؟",
+"options": [
+"سنتان",
+"3 سنوات",
+"4 سنوات",
+"5 سنوات"
+ ],
+"correctIndex": 2
+},
+{
+"id": "q_0049",
+"category": "general_sports",
+"difficulty": "medium",
+"question": "في أي رياضة يُستخدم مصطلح «الضربة القاضية»؟",
+"options": [
+"المبارزة",
+"الملاكمة",
+"الرماية",
+"الجمباز"
+ ],
+"correctIndex": 1
+},
+{
+"id": "q_0050",
+"category": "general_sports",
+"difficulty": "hard",
+"question": "في أي بلد أُقيمت بطولة كأس العالم لكرة القدم عام 2022؟",
+"options": [
+"روسيا",
+"قطر",
+"البرازيل",
+"ألمانيا"
+ ],
+"correctIndex": 1
+}
+]
