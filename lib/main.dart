@@ -4,6 +4,8 @@ import 'screens/lobby_screen.dart';
 import 'services/firebase_room_service.dart';
 import 'services/question_loader_service.dart';
 
+const String kQuestionsAssetPath = 'assets/questions/questions.json';
+
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
   runApp(const KallikTriviaApp());
@@ -34,59 +36,93 @@ class RootFlowScreen extends StatefulWidget {
 }
 
 class _RootFlowScreenState extends State<RootFlowScreen> {
-  final String _currentUserId =
-      'user_${DateTime.now().millisecondsSinceEpoch}';
+  final String _currentUserId = 'user_${DateTime.now().millisecondsSinceEpoch}';
   final FirebaseRoomService _roomService = FirebaseRoomService();
   final QuestionLoaderService _questionLoader = QuestionLoaderService();
 
-  String? _activeRoomCode;
-  List<QuestionItem> _loadedQuestions = const [];
-  bool _isLoadingQuestions = false;
+  List<QuestionItem> _questionsPool = const [];
+  bool _isLoadingQuestions = true;
+  String? _loadError;
 
-  Future<void> _openGameRoom(String roomCode) async {
-    setState(() => _isLoadingQuestions = true);
+  @override
+  void initState() {
+    super.initState();
+    _loadInitialQuestions();
+  }
+
+  Future<void> _loadInitialQuestions() async {
+    setState(() {
+      _isLoadingQuestions = true;
+      _loadError = null;
+    });
+
     try {
-      // Load default questions if available, or keep empty list until JSONs are added
-      final questions = await _questionLoader.loadQuestionsFromAsset(
-        'assets/questions/general_knowledge.json',
-      );
+      final loaded =
+          await _questionLoader.loadQuestionsFromAsset(kQuestionsAssetPath);
       if (!mounted) return;
       setState(() {
-        _loadedQuestions = questions;
-        _activeRoomCode = roomCode;
+        _questionsPool = loaded;
+        _isLoadingQuestions = false;
       });
-    } catch (_) {
+    } catch (e) {
       if (!mounted) return;
       setState(() {
-        _loadedQuestions = const [];
-        _activeRoomCode = roomCode;
+        _questionsPool = const [];
+        _loadError = e.toString();
+        _isLoadingQuestions = false;
       });
-    } finally {
-      if (mounted) setState(() => _isLoadingQuestions = false);
     }
+  }
+
+  void _handleEnterGameRoom(BuildContext context, String roomCode) {
+    final selectedQuestions = _questionLoader.selectBalancedQuestions(
+      pool: _questionsPool,
+      count: 10,
+      playerId: _currentUserId,
+    );
+
+    Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => GameRoundScreen(
+          roomCode: roomCode,
+          currentUserId: _currentUserId,
+          roundQuestions: selectedQuestions,
+          roomService: _roomService,
+        ),
+      ),
+    );
   }
 
   @override
   Widget build(BuildContext context) {
     if (_isLoadingQuestions) {
       return const Scaffold(
-        body: Center(child: CircularProgressIndicator()),
+        body: Center(
+          child: CircularProgressIndicator(),
+        ),
       );
     }
 
-    if (_activeRoomCode != null) {
-      return PopScope(
-        canPop: false,
-        onPopInvokedWithResult: (didPop, _) {
-          if (!didPop) {
-            setState(() => _activeRoomCode = null);
-          }
-        },
-        child: GameRoundScreen(
-          roomCode: _activeRoomCode!,
-          currentUserId: _currentUserId,
-          roundQuestions: _loadedQuestions,
-          roomService: _roomService,
+    if (_loadError != null) {
+      return Scaffold(
+        body: Center(
+          child: Padding(
+            padding: const EdgeInsets.all(20),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(
+                  'تعذر تحميل ملف الأسئلة:\n$_loadError',
+                  textAlign: TextAlign.center,
+                ),
+                const SizedBox(height: 12),
+                ElevatedButton(
+                  onPressed: _loadInitialQuestions,
+                  child: const Text('إعادة المحاولة'),
+                ),
+              ],
+            ),
+          ),
         ),
       );
     }
@@ -94,7 +130,8 @@ class _RootFlowScreenState extends State<RootFlowScreen> {
     return LobbyScreen(
       currentUserId: _currentUserId,
       roomService: _roomService,
-      onEnterGameRoom: _openGameRoom,
+      onEnterGameRoom: (String roomCode) =>
+          _handleEnterGameRoom(context, roomCode),
     );
   }
 }
