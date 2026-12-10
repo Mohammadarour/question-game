@@ -1856,6 +1856,966 @@
       "مئة",
       "100 سنة"
     ]
+  }, 
+ { 
+    "id": "q_0101",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "easy",
+    "question": "كم عدد اللاعبين الأساسيين في فريق كرة القدم داخل الملعب؟ (رقم)",
+    "options": [
+      "11",
+      "10",
+      "9",
+      "12"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "11",
+      "أحد عشر",
+      "احد عشر",
+      "11 لاعبا",
+      "11 لاعباً"
+    ]
+  },
+  {
+    "id": "q_0102",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "easy",
+    "question": "ما مدة الشوط الأصلي الواحد في مباراة كرة القدم بالدقائق؟ (رقم)",
+    "options": [
+      "45",
+      "40",
+      "50",
+      "35"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "45",
+      "خمسة وأربعون",
+      "45 دقيقة"
+    ]
+  },
+  {
+    "id": "q_0103",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "easy",
+    "question": "ما النادي الأكثر تتويجاً بلقب دوري أبطال أوروبا عبر التاريخ؟",
+    "options": [
+      "ريال مدريد",
+      "إيه سي ميلان",
+      "بايرن ميونخ",
+      "ليفربول"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ريال مدريد",
+      "الريال",
+      "Real Madrid"
+    ]
+  },
+  {
+    "id": "q_0104",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "easy",
+    "question": "ما المنتخب الأكثر فوزاً بكأس العالم لكرة القدم عبر التاريخ؟",
+    "options": [
+      "البرازيل",
+      "ألمانيا",
+      "إيطاليا",
+      "الأرجنتين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البرازيل",
+      "منتخب البرازيل"
+    ]
+  },
+  {
+    "id": "q_0105",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "medium",
+    "question": "في أي بلد أُقيمت نهائيات كأس العالم لكرة القدم عام 2010؟",
+    "options": [
+      "جنوب أفريقيا",
+      "ألمانيا",
+      "البرازيل",
+      "روسيا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جنوب أفريقيا",
+      "جنوب افريقيا"
+    ]
+  },
+  {
+    "id": "q_0106",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "medium",
+    "question": "ما اسم الملعب التاريخي لنادي ريال مدريد في العاصمة الإسبانية؟",
+    "options": [
+      "سانتياغو برنابيو",
+      "كامب نو",
+      "ميتروبوليتانو",
+      "ميستايا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سانتياغو برنابيو",
+      "البرنابيو",
+      "برنابيو"
+    ]
+  },
+  {
+    "id": "q_0107",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "medium",
+    "question": "من هو الهداف التاريخي لبطولة دوري أبطال أوروبا؟",
+    "options": [
+      "كريستيانو رونالدو",
+      "ليونيل ميسي",
+      "روبرت ليفاندوفسكي",
+      "كريم بنزيما"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كريستيانو رونالدو",
+      "رونالدو",
+      "كريستيانو"
+    ]
+  },
+  {
+    "id": "q_0108",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "medium",
+    "question": "ما المنتخب الذي توج بلقب كأس العالم 2022 في قطر؟",
+    "options": [
+      "الأرجنتين",
+      "فرنسا",
+      "البرازيل",
+      "كرواتيا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأرجنتين",
+      "ارجنتين",
+      "منتخب الأرجنتين"
+    ]
+  },
+  {
+    "id": "q_0109",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "hard",
+    "question": "في أي عام أُقيمت أول بطولة لكأس العالم لكرة القدم؟ (رقم)",
+    "options": [
+      "1930",
+      "1928",
+      "1934",
+      "1950"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1930",
+      "1930 م"
+    ]
+  },
+  {
+    "id": "q_0110",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "hard",
+    "question": "ما المنتخب الذي استضاف وفاز بأول نسخة من كأس العالم عام 1930؟",
+    "options": [
+      "الأوروغواي",
+      "البرازيل",
+      "الأرجنتين",
+      "إيطاليا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأوروغواي",
+      "اوروغواي",
+      "أوروغواي"
+    ]
+  },
+  {
+    "id": "q_0111",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "medium",
+    "question": "ما لقب منتخب إيطاليا الوطني لكرة القدم؟",
+    "options": [
+      "الأزوري",
+      "الديوك",
+      "السامبا",
+      "الماتادور"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأزوري",
+      "ازوري",
+      "Azzurri"
+    ]
+  },
+  {
+    "id": "q_0112",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "medium",
+    "question": "كم مرة توج منتخب البرازيل بلقب كأس العالم لكرة القدم؟ (رقم)",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "5",
+      "خمسة",
+      "خمس مرات",
+      "5 مرات"
+    ]
+  },
+  {
+    "id": "q_0113",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "hard",
+    "question": "ما النادي الإيطالي الأكثر تتويجاً بلقب دوري أبطال أوروبا؟",
+    "options": [
+      "إيه سي ميلان",
+      "إنتر ميلان",
+      "يوفنتوس",
+      "روما"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إيه سي ميلان",
+      "ميلان",
+      "AC Milan"
+    ]
+  },
+  {
+    "id": "q_0114",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "hard",
+    "question": "ما اسم الجائزة السنوية التي تمنحها مجلة فرانس فوتبول لأفضل لاعب في العالم؟",
+    "options": [
+      "الكرة الذهبية",
+      "الحذاء الذهبي",
+      "القفاز الذهبي",
+      "ذا بيست"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكرة الذهبية",
+      "بالون دور",
+      "Ballon d'Or"
+    ]
+  },
+  {
+    "id": "q_0115",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "medium",
+    "question": "من هو أسطورة ريال مدريد الإسباني الذي حمل القميص رقم 7 لسنوات طويلة وقبل كريستيانو رونالدو؟",
+    "options": [
+      "راؤول غونزاليس",
+      "غوتي",
+      "فرناندو هييرو",
+      "إيميليو بوتراغينيو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "راؤول غونزاليس",
+      "راؤول",
+      "راوول"
+    ]
+  },
+  {
+    "id": "q_0116",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "hard",
+    "question": "ما المسافة القانونية لنقطة ركلة الجزاء عن خط المرمى بالأمتار؟ (رقم)",
+    "options": [
+      "11",
+      "9",
+      "10",
+      "12"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "11",
+      "11 متر",
+      "11 مترا",
+      "11 متراً",
+      "أحد عشر مترا"
+    ]
+  },
+  {
+    "id": "q_0117",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "easy",
+    "question": "ما لون البطاقة التي تعني طرد اللاعب مباشرة من مباراة كرة القدم؟",
+    "options": [
+      "الحمراء",
+      "الصفراء",
+      "الزرقاء",
+      "الخضراء"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الحمراء",
+      "أحمر",
+      "حمراء",
+      "البطاقة الحمراء"
+    ]
+  },
+  {
+    "id": "q_0118",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "medium",
+    "question": "كم عدد التبديلات المسموح بها لكل فريق في الوقت الأصلي بمباريات كرة القدم الحديثة؟ (رقم)",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "5",
+      "خمسة",
+      "5 تبديلات"
+    ]
+  },
+  {
+    "id": "q_0119",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "hard",
+    "question": "في أي مدينة أوروبية يقع ملعب «سان سيرو» أو «جوزيبي مياتزا»؟",
+    "options": [
+      "ميلانو",
+      "تورينو",
+      "روما",
+      "نابولي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ميلانو",
+      "مدينة ميلانو"
+    ]
+  },
+  {
+    "id": "q_0120",
+    "category": "sports",
+    "subCategory": "football",
+    "difficulty": "hard",
+    "question": "من هو المدرب الذي قاد ريال مدريد للفوز بثلاثة ألقاب متتالية في دوري أبطال أوروبا بين 2016 و2018؟",
+    "options": [
+      "زين الدين زيدان",
+      "كارلو أنشيلوتي",
+      "جوزيه مورينيو",
+      "فيسنتي ديل بوسكي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "زين الدين زيدان",
+      "زيدان",
+      "زيزو"
+    ]
+  },
+  {
+    "id": "q_0121",
+    "category": "sports",
+    "subCategory": "basketball",
+    "difficulty": "easy",
+    "question": "كم عدد لاعبي فريق كرة السلة داخل الملعب في الوقت نفسه؟ (رقم)",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "4"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "5",
+      "خمسة",
+      "5 لاعبين"
+    ]
+  },
+  {
+    "id": "q_0122",
+    "category": "sports",
+    "subCategory": "basketball",
+    "difficulty": "easy",
+    "question": "كم نقطة تُحتسب للرمية الحرة الناجحة في كرة السلة؟ (رقم)",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1",
+      "واحد",
+      "نقطة واحدة",
+      "1 نقطة"
+    ]
+  },
+  {
+    "id": "q_0123",
+    "category": "sports",
+    "subCategory": "basketball",
+    "difficulty": "medium",
+    "question": "كم عدد أرباع مباراة كرة السلة القياسية؟ (رقم)",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "5"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "4",
+      "أربعة",
+      "اربعة",
+      "4 أرباع"
+    ]
+  },
+  {
+    "id": "q_0124",
+    "category": "sports",
+    "subCategory": "basketball",
+    "difficulty": "medium",
+    "question": "ما ارتفاع حلقة السلة عن أرض الملعب بالأقدام في الملاعب القانونية؟ (رقم)",
+    "options": [
+      "10",
+      "9",
+      "11",
+      "12"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "10",
+      "عشرة",
+      "10 أقدام",
+      "عشرة أقدام"
+    ]
+  },
+  {
+    "id": "q_0125",
+    "category": "sports",
+    "subCategory": "basketball",
+    "difficulty": "medium",
+    "question": "ما اسم دوري كرة السلة الأمريكي للمحترفين؟",
+    "options": [
+      "NBA",
+      "NFL",
+      "NHL",
+      "MLB"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "NBA",
+     "إن بي أي", 
+      "nba",
+     "إن بي إيه"
+    ]
+  },
+  {
+    "id": "q_0126",
+    "category": "sports",
+    "subCategory": "basketball",
+    "difficulty": "hard",
+    "question": "كم ثانية يملك الفريق لتسديد الكرة نحو السلة في نظام الهجمة القياسي؟ (رقم)",
+    "options": [
+      "24",
+      "30",
+      "20",
+      "15"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "24",
+      "أربع وعشرون",
+      "24 ثانية"
+    ]
+  },
+  {
+    "id": "q_0127",
+    "category": "sports",
+    "subCategory": "basketball",
+    "difficulty": "hard",
+    "question": "؟NBAما النادي الأكثر تتويجاً ببطولة الدوري الأمريكي",
+    "options": [
+      "بوسطن سيلتيكس",
+      "لوس أنجلوس ليكرز",
+      "شيكاغو بولز",
+      "غولدن ستايت ووريورز"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بوسطن سيلتيكس",
+      "سيلتيكس",
+      "بوسطن"
+    ]
+  },
+  {
+    "id": "q_0128",
+    "category": "sports",
+    "subCategory": "basketball",
+    "difficulty": "medium",
+    "question": "من هو أسطورة كرة السلة الأمريكية الذي ارتبط اسمه بنادي شيكاغو بولز والقميص رقم 23؟",
+    "options": [
+      "مايكل جوردان",
+      "كوبي براينت",
+      "ليبرون جيمس",
+      "شاكيل أونيل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مايكل جوردان",
+      "جوردان"
+    ]
+  },
+  {
+    "id": "q_0129",
+    "category": "sports",
+    "subCategory": "basketball",
+    "difficulty": "easy",
+    "question": "كم نقطة تُحتسب للتسديدة الناجحة من خارج قوس الثلاثيات في كرة السلة؟ (رقم)",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "4"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "3",
+      "ثلاثة",
+      "ثلاث نقاط",
+      "3 نقاط"
+    ]
+  },
+  {
+    "id": "q_0130",
+    "category": "sports",
+    "subCategory": "basketball",
+    "difficulty": "hard",
+    "question": "ما اسم المخالفة التي يرتكبها لاعب كرة السلة عندما يمشي بالكرة دون تنطيطها؟",
+    "options": [
+      "المشي بالكرة",
+      "التسلل",
+      "الرمية الحرة",
+      "اللمسة المزدوجة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المشي بالكرة",
+      "ترافلينغ",
+      "Traveling"
+    ]
+  },
+  {
+    "id": "q_0131",
+    "category": "sports",
+    "subCategory": "tennis",
+    "difficulty": "medium",
+    "question": "ما اسم البطولة الكبرى للتنس التي تُقام على الملاعب العشبية في لندن؟",
+    "options": [
+      "ويمبلدون",
+      "رولان غاروس",
+      "أستراليا المفتوحة",
+      "أمريكا المفتوحة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ويمبلدون",
+      "بطولة ويمبلدون",
+      "Wimbledon"
+    ]
+  },
+  {
+    "id": "q_0132",
+    "category": "sports",
+    "subCategory": "tennis",
+    "difficulty": "medium",
+    "question": "على أي نوع من الأرضيات تُقام بطولة رولان غاروس للتنس في باريس؟",
+    "options": [
+      "الترابية",
+      "العشبية",
+      "الصلبة",
+      "الخشبية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الترابية",
+      "ترابية",
+      "الأرضية الترابية",
+      "الرملية"
+    ]
+  },
+  {
+    "id": "q_0133",
+    "category": "sports",
+    "subCategory": "tennis",
+    "difficulty": "hard",
+    "question": "كم عدد بطولات الغراند سلام الأربع الكبرى في رياضة التنس سنوياً؟ (رقم)",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "4",
+      "أربعة",
+      "اربعة",
+      "4 بطولات"
+    ]
+  },
+  {
+    "id": "q_0134",
+    "category": "sports",
+    "subCategory": "tennis",
+    "difficulty": "medium",
+    "question": "من هو لاعب التنس الإسباني الملقب بـ«ملك الملاعب الترابية»؟",
+    "options": [
+      "رافاييل نادال",
+      "روجر فيدرر",
+      "نوفاك دجوكوفيتش",
+      "كارلوس ألكاراز"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "رافاييل نادال",
+      "نادال",
+      "رافائيل نادال"
+    ]
+  },
+  {
+    "id": "q_0135",
+    "category": "sports",
+    "subCategory": "tennis",
+    "difficulty": "hard",
+    "question": "ما المصطلح المستخدم في التنس للإشارة إلى النتيجة صفر؟",
+    "options": [
+      "لاف",
+      "ديوس",
+      "أدفانتج",
+      "سيت"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "لاف",
+      "Love",
+      "love"
+    ]
+  },
+  {
+    "id": "q_0136",
+    "category": "sports",
+    "subCategory": "olympics",
+    "difficulty": "easy",
+    "question": "كم عدد الحلقات المتشابكة في شعار الألعاب الأولمبية؟ (رقم)",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "5",
+      "خمسة",
+      "خمس حلقات",
+      "5 حلقات"
+    ]
+  },
+  {
+    "id": "q_0137",
+    "category": "sports",
+    "subCategory": "olympics",
+    "difficulty": "easy",
+    "question": "كل كم سنة تُقام دورة الألعاب الأولمبية الصيفية في الظروف الطبيعية؟ (رقم)",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "5"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "4",
+      "أربعة",
+      "أربع سنوات",
+      "4 سنوات"
+    ]
+  },
+  {
+    "id": "q_0138",
+    "category": "sports",
+    "subCategory": "olympics",
+    "difficulty": "medium",
+    "question": "في أي بلد نشأت الألعاب الأولمبية القديمة؟",
+    "options": [
+      "اليونان",
+      "إيطاليا",
+      "فرنسا",
+      "مصر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "اليونان",
+      "بلاد اليونان",
+      "الإغريق"
+    ]
+  },
+  {
+    "id": "q_0139",
+    "category": "sports",
+    "subCategory": "olympics",
+    "difficulty": "hard",
+    "question": "في أي مدينة أُقيمت أول دورة ألعاب أولمبية حديثة عام 1896؟",
+    "options": [
+      "أثينا",
+      "باريس",
+      "لندن",
+      "روما"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أثينا",
+      "اثينا"
+    ]
+  },
+  {
+    "id": "q_0140",
+    "category": "sports",
+    "subCategory": "olympics",
+    "difficulty": "medium",
+    "question": "من هو العداء الجامايكي صاحب الرقم القياسي العالمي في سباق 100 متر؟",
+    "options": [
+      "يوسين بولت",
+      "كارل لويس",
+      "تايسون غاي",
+      "جاستن غاتلين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "يوسين بولت",
+      "بولت",
+      "أوسين بولت"
+    ]
+  },
+  {
+    "id": "q_0141",
+    "category": "sports",
+    "subCategory": "other_sports",
+    "difficulty": "easy",
+    "question": "كم عدد لاعبي فريق الكرة الطائرة داخل الملعب لكل فريق؟ (رقم)",
+    "options": [
+      "6",
+      "5",
+      "7",
+      "8"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "6",
+      "ستة",
+      "6 لاعبين"
+    ]
+  },
+  {
+    "id": "q_0142",
+    "category": "sports",
+    "subCategory": "other_sports",
+    "difficulty": "medium",
+    "question": "ما اسم القطعة الأهم في لعبة الشطرنج والتي تنتهي المباراة بمحاصرتها؟",
+    "options": [
+      "الملك",
+      "الوزير",
+      "القلعة",
+      "الحصان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الملك",
+      "الشاه"
+    ]
+  },
+  {
+    "id": "q_0143",
+    "category": "sports",
+    "subCategory": "other_sports",
+    "difficulty": "easy",
+    "question": "كم عدد مربعات رقعة الشطرنج القياسية؟ (رقم)",
+    "options": [
+      "64",
+      "32",
+      "48",
+      "81"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "64",
+      "أربعة وستون",
+      "64 مربعا",
+      "64 مربعاً"
+    ]
+  },
+  {
+    "id": "q_0144",
+    "category": "sports",
+    "subCategory": "other_sports",
+    "difficulty": "medium",
+    "question": "كم يبلغ طول سباق الماراثون الرسمي بالكيلومترات تقريباً؟ (رقم)",
+    "options": [
+      "42",
+      "21",
+      "50",
+      "35"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "42",
+      "42.195",
+      "42 كم",
+      "اثنان وأربعون"
+    ]
+  },
+  {
+    "id": "q_0145",
+    "category": "sports",
+    "subCategory": "other_sports",
+    "difficulty": "medium",
+    "question": "كم عدد لاعبي فريق كرة اليد داخل الملعب لكل فريق؟ (رقم)",
+    "options": [
+      "7",
+      "6",
+      "5",
+      "8"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "7",
+      "سبعة",
+      "7 لاعبين"
+    ]
+  },
+  {
+    "id": "q_0146",
+    "category": "sports",
+    "subCategory": "other_sports",
+    "difficulty": "hard",
+    "question": "ما اسم الرياضة القتالية اليابانية التي تعتمد على الرمي والتثبيت على البساط دون لكمات؟",
+    "options": [
+      "الجودو",
+      "الملاكمة",
+      "التايكوندو",
+      "المواي تاي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الجودو",
+      "جودو"
+    ]
+  },
+  {
+    "id": "q_0147",
+    "category": "sports",
+    "subCategory": "other_sports",
+    "difficulty": "hard",
+    "question": "من هو أسطورة الملاكمة العالمي الذي اشتهر بلقب «الأعظم» ؟",
+    "options": [
+      "محمد علي كلاي",
+      "مايك تايسون",
+      "جورج فورمان",
+      "جو فريزر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "محمد علي كلاي",
+      "محمد علي",
+      "كلاي"
+    ]
+  },
+  {
+    "id": "q_0148",
+    "category": "sports",
+    "subCategory": "other_sports",
+    "difficulty": "medium",
+    "question": "ما اسم أشهر سباق دراجات هوائية سنوي يُقام في فرنسا؟",
+    "options": [
+      "طواف فرنسا",
+      "طواف إيطاليا",
+      "طواف إسبانيا",
+      "رالي داكار"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "طواف فرنسا",
+      "تور دو فرانس",
+      "Tour de France"
+    ]
+  },
+  {
+    "id": "q_0149",
+    "category": "sports",
+    "subCategory": "other_sports",
+    "difficulty": "hard",
+    "question": "ما اسم أعلى فئة لسباقات السيارات ذات المقعد الواحد في العالم؟",
+    "options": [
+      "فورمولا 1",
+      "ناسكار",
+      "موتو جي بي",
+      "فورمولا إي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فورمولا 1",
+      "الفورمولا 1",
+      "Formula 1",
+      "F1"
+    ]
+  },
+  {
+    "id": "q_0150",
+    "category": "sports",
+    "subCategory": "other_sports",
+    "difficulty": "easy",
+    "question": "ما الأداة الأساسية التي تُضرب بها الكرة في رياضة الغولف؟",
+    "options": [
+      "المضرب",
+      "المجداف",
+      "الرمح",
+      "السهم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المضرب",
+      "مضرب الغولف",
+      "عصا الغولف"
+    ]
   }
 ]
- 
+
