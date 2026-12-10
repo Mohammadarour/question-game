@@ -2,2102 +2,1860 @@
   {
     "id": "q_0001",
     "category": "history",
-    "subCategory": "andalusia",
+    "subCategory": "islamic_battles",
     "difficulty": "easy",
-    "question": "ما عاصمة الخلافة الأموية في الأندلس؟",
+    "question": "ما اسم المعركة الفاصلة التي وقعت في بلاد الشام عام 15 هـ بين المسلمين والروم؟",
     "options": [
-      "إشبيلية",
-      "قرطبة",
-      "غرناطة",
-      "طليطلة"
+      "اليرموك",
+      "القادسية",
+      "نهاوند",
+      "أجنادين"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "اليرموك",
+      "يرموك",
+      "معركة اليرموك"
+    ]
   },
   {
     "id": "q_0002",
     "category": "history",
-    "subCategory": "andalusia",
-    "difficulty": "easy",
-    "question": "في أي عام بدأ فتح الأندلس؟",
+    "subCategory": "islamic_battles",
+    "difficulty": "medium",
+    "question": "في أي عام هجري وقعت معركة القادسية بين المسلمين والفرس؟ (رقم)",
     "options": [
-      "81 هـ / 700 م",
-      "92 هـ / 711 م",
-      "101 هـ / 720 م",
-      "114 هـ / 732 م"
+      "15",
+      "14",
+      "16",
+      "18"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "15",
+      "15 هـ",
+      "خمسة عشر",
+      "خمسة عشر هجريا"
+    ]
   },
   {
     "id": "q_0003",
     "category": "history",
-    "subCategory": "andalusia",
+    "subCategory": "islamic_battles",
     "difficulty": "medium",
-    "question": "في أي عام وقعت معركة الزلاقة في الأندلس؟",
+    "question": "ما الاسم الذي عُرفت به معركة نهاوند في التاريخ الإسلامي؟",
     "options": [
-      "479 هـ / 1086 م",
-      "485 هـ / 1092 م",
-      "490 هـ / 1097 م",
-      "501 هـ / 1107 م"
+      "فتح الفتوح",
+      "ذات الصواري",
+      "حطين",
+      "عين جالوت"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فتح الفتوح",
+      "معركة فتح الفتوح"
+    ]
   },
   {
     "id": "q_0004",
     "category": "history",
-    "subCategory": "andalusia",
-    "difficulty": "medium",
-    "question": "ما آخر إمارة إسلامية سقطت في الأندلس؟",
+    "subCategory": "islamic_battles",
+    "difficulty": "hard",
+    "question": "ما اسم المعركة التي وقعت في العراق في أوائل الفتوحات وسُمّيت بهذا الاسم لربط الأسرى أو الدواب بالسلاسل؟",
     "options": [
-      "إمارة قرطبة",
-      "إمارة إشبيلية",
-      "إمارة غرناطة",
-      "إمارة بلنسية"
+      "ذات السلاسل",
+      "المذار",
+      "البويب",
+      "الولجة"
     ],
-    "correctIndex": 2
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ذات السلاسل",
+      "معركة ذات السلاسل"
+    ]
   },
   {
     "id": "q_0005",
     "category": "history",
-    "subCategory": "andalusia",
+    "subCategory": "islamic_battles",
     "difficulty": "hard",
-    "question": "في أي عام سقطت غرناطة وأنهي الوجود السياسي للمسلمين في الأندلس؟",
+    "question": "ما اسم أول معركة بحرية كبرى خاضها المسلمون في عهد عثمان بن عفان رضي الله عنه؟",
     "options": [
-      "885 هـ / 1480 م",
-      "897 هـ / 1492 م",
-      "905 هـ / 1499 م",
-      "915 هـ / 1509 م"
+      "ذات الصواري",
+      "اليرموك",
+      "القادسية",
+      "بدر"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ذات الصواري",
+      "معركة ذات الصواري"
+    ]
   },
   {
     "id": "q_0006",
     "category": "history",
     "subCategory": "islamic_battles",
     "difficulty": "easy",
-    "question": "في أي عام وقعت معركة اليرموك؟",
+    "question": "في أي عام هجري وقعت غزوة بدر الكبرى؟ (رقم)",
     "options": [
-      "12 هـ",
-      "13 هـ",
-      "15 هـ",
-      "17 هـ"
+      "2",
+      "3",
+      "5",
+      "8"
     ],
-    "correctIndex": 2
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "2",
+      "2 هـ",
+      "اثنان",
+      "السنة الثانية للهجرة"
+    ]
   },
   {
     "id": "q_0007",
     "category": "history",
     "subCategory": "islamic_battles",
-    "difficulty": "medium",
-    "question": "في أي عام وقعت معركة نهاوند؟",
+    "difficulty": "easy",
+    "question": "في أي عام هجري فُتحت مكة المكرمة؟ (رقم)",
     "options": [
-      "19 هـ",
-      "21 هـ",
-      "23 هـ",
-      "25 هـ"
+      "8",
+      "6",
+      "7",
+      "9"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "8",
+      "8 هـ",
+      "ثمانية",
+      "فتح مكة 8 هـ"
+    ]
   },
   {
     "id": "q_0008",
     "category": "history",
     "subCategory": "islamic_battles",
     "difficulty": "medium",
-    "question": "في أي عام وقعت معركة حطين؟",
+    "question": "ما اسم المعركة التي انتصر فيها صلاح الدين الأيوبي على الصليبيين عام 583 هـ / 1187 م؟",
     "options": [
-      "573 هـ / 1177 م",
-      "583 هـ / 1187 م",
-      "593 هـ / 1197 م",
-      "603 هـ / 1206 م"
+      "حطين",
+      "عين جالوت",
+      "أرسوف",
+      "الرملة"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "حطين",
+      "معركة حطين"
+    ]
   },
   {
     "id": "q_0009",
     "category": "history",
     "subCategory": "islamic_battles",
     "difficulty": "medium",
-    "question": "في أي عام وقعت معركة عين جالوت؟",
+    "question": "في أي عام ميلادي وقعت معركة عين جالوت؟ (رقم)",
     "options": [
-      "648 هـ / 1250 م",
-      "656 هـ / 1258 م",
-      "658 هـ / 1260 م",
-      "665 هـ / 1267 م"
+      "1260",
+      "1187",
+      "1258",
+      "1291"
     ],
-    "correctIndex": 2
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1260",
+      "1260 م",
+      "658 هـ"
+    ]
   },
   {
     "id": "q_0010",
     "category": "history",
     "subCategory": "islamic_battles",
-    "difficulty": "medium",
-    "question": "في أي عام فُتحت القسطنطينية؟",
+    "difficulty": "hard",
+    "question": "ما اسم الغزوة التي حفر فيها المسلمون خندقاً حول المدينة المنورة عام 5 هـ؟",
     "options": [
-      "798 هـ / 1396 م",
-      "805 هـ / 1402 م",
-      "857 هـ / 1453 م",
-      "897 هـ / 1492 م"
+      "الخندق",
+      "أحد",
+      "خيبر",
+      "مؤتة"
     ],
-    "correctIndex": 2
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الخندق",
+      "غزوة الخندق",
+      "الأحزاب",
+      "غزوة الأحزاب"
+    ]
   },
   {
     "id": "q_0011",
     "category": "history",
     "subCategory": "islamic_battles",
-    "difficulty": "hard",
-    "question": "في أي عام وقعت معركة القادسية؟",
+    "difficulty": "medium",
+    "question": "ما اسم المعركة التي وقعت في بلاد الشام عام 13 هـ وكانت من أوائل الانتصارات الكبرى على الروم؟",
     "options": [
-      "12 هـ",
-      "14 هـ",
-      "15 هـ",
-      "16 هـ"
+      "أجنادين",
+      "اليرموك",
+      "فحل",
+      "مرج الصفر"
     ],
-    "correctIndex": 2
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أجنادين",
+      "اجنادين",
+      "معركة أجنادين"
+    ]
   },
   {
     "id": "q_0012",
     "category": "history",
     "subCategory": "islamic_battles",
     "difficulty": "hard",
-    "question": "في أي عام وقعت معركة ذات السلاسل؟",
+    "question": "ما اسم المعركة التي قاد فيها سعد بن أبي وقاص جيش المسلمين ضد الفرس في العراق؟",
     "options": [
-      "10 هـ",
-      "12 هـ",
-      "14 هـ",
-      "16 هـ"
+      "القادسية",
+      "نهاوند",
+      "ذات السلاسل",
+      "جسر أبي عبيد"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "القادسية",
+      "معركة القادسية"
+    ]
   },
   {
     "id": "q_0013",
     "category": "history",
-    "subCategory": "islamic_battles",
-    "difficulty": "medium",
-    "question": "من قائد المسلمين في معركة عين جالوت؟",
+    "subCategory": "andalusia",
+    "difficulty": "easy",
+    "question": "في أي عام ميلادي بدأ فتح الأندلس؟ (رقم)",
     "options": [
-      "سيف الدين قطز",
-      "الظاهر بيبرس",
-      "صلاح الدين الأيوبي",
-      "نور الدين زنكي"
+      "711",
+      "700",
+      "720",
+      "732"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "711",
+      "711 م",
+      "92 هـ",
+      "92 هـ / 711 م"
+    ]
   },
   {
     "id": "q_0014",
     "category": "history",
-    "subCategory": "islamic_history",
+    "subCategory": "andalusia",
     "difficulty": "easy",
-    "question": "من أول الخلفاء الراشدين؟",
+    "question": "من هو الأمير الأموي الذي أسس الإمارة الأموية في قرطبة وعُرف بلقب صقر قريش؟",
     "options": [
-      "عمر بن الخطاب",
-      "أبو بكر الصديق",
-      "عثمان بن عفان",
-      "علي بن أبي طالب"
+      "عبد الرحمن الداخل",
+      "الحكم المستنصر",
+      "المنصور بن أبي عامر",
+      "هشام المؤيد"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عبد الرحمن الداخل",
+      "عبدالرحمن الداخل",
+      "عبد الرحمن بن معاوية",
+      "عبد الرحمن الأول"
+    ]
   },
   {
     "id": "q_0015",
     "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "easy",
-    "question": "ما عاصمة الدولة الأموية في المشرق؟",
+    "subCategory": "andalusia",
+    "difficulty": "medium",
+    "question": "ما اسم الدولة التي جاءت إلى الأندلس لنصرة ملوك الطوائف بعد سقوط طليطلة؟",
     "options": [
-      "الكوفة",
-      "دمشق",
-      "بغداد",
-      "المدينة المنورة"
+      "المرابطون",
+      "الموحدون",
+      "بنو الأحمر",
+      "الأغالبة"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المرابطون",
+     "المرابطين", 
+     "دولة المرابطين"
+    ]
   },
   {
     "id": "q_0016",
     "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "easy",
-    "question": "ما عاصمة الدولة العباسية؟",
+    "subCategory": "andalusia",
+    "difficulty": "medium",
+    "question": "ما اسم آخر مملكة إسلامية بقيت في الأندلس حتى عام 1492 م؟",
     "options": [
-      "دمشق",
-      "بغداد",
-      "القاهرة",
-      "سامراء"
+      "غرناطة",
+      "قرطبة",
+      "إشبيلية",
+      "طليطلة"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "غرناطة",
+      "مملكة غرناطة",
+      "إمارة غرناطة"
+    ]
   },
   {
     "id": "q_0017",
     "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "medium",
-    "question": "من بنى مدينة القاهرة؟",
+    "subCategory": "andalusia",
+    "difficulty": "hard",
+    "question": "ما اسم المعركة الشهيرة التي انتصر فيها المسلمون بقيادة يوسف بن تاشفين على ألفونسو السادس عام 479 هـ / 1086 م؟",
     "options": [
-      "أحمد بن طولون",
-      "جوهر الصقلي",
-      "صلاح الدين الأيوبي",
-      "سيف الدين قطز"
+      "الزلاقة",
+      "الأرك",
+      "وادي لكة",
+      "حصن العقاب"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الزلاقة",
+      "معركة الزلاقة"
+    ]
   },
   {
     "id": "q_0018",
     "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "medium",
-    "question": "في أي عام سقطت بغداد على يد المغول؟",
+    "subCategory": "andalusia",
+    "difficulty": "hard",
+    "question": "من هو الخليفة الأموي في الأندلس الذي أعلن قيام الخلافة الأموية في قرطبة عام 316 هـ / 929 م؟",
     "options": [
-      "648 هـ / 1250 م",
-      "656 هـ / 1258 م",
-      "658 هـ / 1260 م",
-      "670 هـ / 1272 م"
+      "عبد الرحمن الناصر",
+      "عبد الرحمن الداخل",
+      "الحكم المستنصر",
+      "هشام الثاني"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عبد الرحمن الناصر",
+      "عبدالرحمن الناصر",
+      "الناصر لدين الله"
+    ]
   },
   {
     "id": "q_0019",
     "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "hard",
-    "question": "أين تأسست الدولة الفاطمية أولاً قبل انتقالها إلى مصر؟",
+    "subCategory": "andalusia",
+    "difficulty": "medium",
+    "question": "ما اسم المدينة الملكية التي بناها عبد الرحمن الناصر غرب قرطبة؟",
     "options": [
-      "المغرب (إفريقية)",
-      "الشام",
-      "الحجاز",
-      "العراق"
+      "مدينة الزهراء",
+      "قصر الحمراء",
+      "إشبيلية",
+      "مرسية"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مدينة الزهراء",
+      "الزهراء",
+      "قصر الزهراء"
+    ]
   },
   {
     "id": "q_0020",
     "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "hard",
-    "question": "من أنشأ «بيت الحكمة» في بغداد وبلغ ذروة ازدهارها في عهده؟",
+    "subCategory": "andalusia",
+    "difficulty": "medium",
+    "question": "ما اسم الأسرة الحاكمة التي أسست مملكة غرناطة وشيّدت قصر الحمراء؟",
     "options": [
-      "هارون الرشيد",
-      "المأمون",
-      "المنصور",
-      "المعتصم"
+      "بنو الأحمر",
+      "بنو عباد",
+      "بنو هود",
+      "بنو ذي النون"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بنو الأحمر",
+      "بنو الاحمر",
+      "النصريون",
+      "بنو نصر"
+    ]
   },
   {
     "id": "q_0021",
     "category": "history",
-    "subCategory": "modern_history",
-    "difficulty": "easy",
-    "question": "في أي عام بدأت الحرب العالمية الأولى؟",
+    "subCategory": "andalusia",
+    "difficulty": "hard",
+    "question": "في أي عام سقطت غرناطة وانتهى الوجود السياسي للإسلام في الأندلس؟ (رقم)",
     "options": [
-      "1905",
-      "1914",
-      "1918",
-      "1939"
+      "1492",
+      "1453",
+      "1085",
+      "1212"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1492",
+      "1492 م",
+      "897 هـ"
+    ]
   },
   {
     "id": "q_0022",
     "category": "history",
-    "subCategory": "modern_history",
-    "difficulty": "easy",
-    "question": "في أي عام انتهت الحرب العالمية الثانية؟",
+    "subCategory": "andalusia",
+    "difficulty": "hard",
+    "question": "ما اسم المعركة التي انتصر فيها الموحدون بقيادة أبي يوسف يعقوب المنصور على القشتاليين عام 591 هـ / 1195 م؟",
     "options": [
-      "1943",
-      "1944",
-      "1945",
-      "1948"
+      "الأرك",
+      "الزلاقة",
+      "عقاب",
+      "برباط"
     ],
-    "correctIndex": 2
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأرك",
+      "الارك",
+      "معركة الأرك"
+    ]
   },
   {
     "id": "q_0023",
     "category": "history",
-    "subCategory": "modern_history",
-    "difficulty": "medium",
-    "question": "في أي عام سقط جدار برلين؟",
+    "subCategory": "caliphates_states",
+    "difficulty": "easy",
+    "question": "ما اسم المدينة التي اتخذها الأمويون عاصمة لخلافتهم في بلاد الشام؟",
     "options": [
-      "1987",
-      "1989",
-      "1991",
-      "1993"
+      "دمشق",
+      "بغداد",
+      "الكوفة",
+      "القاهرة"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "دمشق",
+      "مدينة دمشق"
+    ]
   },
   {
     "id": "q_0024",
     "category": "history",
-    "subCategory": "modern_history",
-    "difficulty": "medium",
-    "question": "في أي عام هبط الإنسان لأول مرة على سطح القمر؟",
+    "subCategory": "caliphates_states",
+    "difficulty": "easy",
+    "question": "من هو الخليفة العباسي الذي بنى مدينة بغداد لتكون عاصمة الدولة العباسية؟",
     "options": [
-      "1965",
-      "1969",
-      "1972",
-      "1975"
+      "أبو جعفر المنصور",
+      "هارون الرشيد",
+      "المأمون",
+      "السفاح"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أبو جعفر المنصور",
+      "ابو جعفر المنصور",
+      "المنصور"
+    ]
   },
   {
     "id": "q_0025",
     "category": "history",
-    "subCategory": "modern_history",
-    "difficulty": "hard",
-    "question": "في أي عام تأسست الأمم المتحدة؟",
+    "subCategory": "caliphates_states",
+    "difficulty": "medium",
+    "question": "ما اسم المدينة التي اتخذها الخليفة العباسي المعتصم عاصمة جديدة له في العراق؟",
     "options": [
-      "1919",
-      "1945",
-      "1948",
-      "1950"
+      "سامراء",
+      "الكوفة",
+      "واسط",
+      "الموصل"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سامراء",
+      "مدينة سامراء"
+    ]
   },
   {
     "id": "q_0026",
     "category": "history",
-    "subCategory": "andalusia",
+    "subCategory": "caliphates_states",
     "difficulty": "medium",
-    "question": "من الخليفة الأموي في الأندلس الذي اتخذ لقب «الناصر لدين الله»؟",
-    "options": [
-      "عبد الرحمن الداخل",
-      "عبد الرحمن الثالث",
-      "الحكم المستنصر",
-      "هشام المؤيد"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0027",
-    "category": "history",
-    "subCategory": "andalusia",
-    "difficulty": "medium",
-    "question": "من قائد المرابطين في معركة الزلاقة سنة 479 هـ / 1086 م؟",
-    "options": [
-      "يوسف بن تاشفين",
-      "أبو بكر بن عمر",
-      "علي بن يوسف",
-      "عبد المؤمن بن علي"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0028",
-    "category": "history",
-    "subCategory": "andalusia",
-    "difficulty": "hard",
-    "question": "ما السلالة الحاكمة التي حكمت غرناطة حتى سقوطها سنة 897 هـ / 1492 م؟",
-    "options": [
-      "بنو عباد",
-      "بنو هود",
-      "بنو الأحمر (النصريون)",
-      "بنو زيري"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0029",
-    "category": "history",
-    "subCategory": "andalusia",
-    "difficulty": "hard",
-    "question": "في أي عام وقعت معركة الأرك في الأندلس؟",
-    "options": [
-      "576 هـ / 1180 م",
-      "591 هـ / 1195 م",
-      "609 هـ / 1212 م",
-      "625 هـ / 1228 م"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0030",
-    "category": "history",
-    "subCategory": "andalusia",
-    "difficulty": "medium",
-    "question": "ما اسم القصر الأندلسي الشهير في غرناطة؟",
-    "options": [
-      "قصر الزهراء",
-      "قصر الحمراء",
-      "قصر المورق",
-      "قصر البديع"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0031",
-    "category": "history",
-    "subCategory": "islamic_battles",
-    "difficulty": "medium",
-    "question": "في أي عام وقعت معركة بلاط الشهداء؟",
-    "options": [
-      "105 هـ / 723 م",
-      "114 هـ / 732 م",
-      "122 هـ / 740 م",
-      "132 هـ / 750 م"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0032",
-    "category": "history",
-    "subCategory": "islamic_battles",
-    "difficulty": "hard",
-    "question": "في أي عام وقعت معركة ملاذكرد؟",
-    "options": [
-      "447 هـ / 1055 م",
-      "463 هـ / 1071 م",
-      "479 هـ / 1086 م",
-      "492 هـ / 1099 م"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0033",
-    "category": "history",
-    "subCategory": "islamic_battles",
-    "difficulty": "medium",
-    "question": "من قائد السلاجقة في معركة ملاذكرد؟",
-    "options": [
-      "طغرل بك",
-      "ألب أرسلان",
-      "ملكشاه",
-      "سنجر"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0034",
-    "category": "history",
-    "subCategory": "islamic_battles",
-    "difficulty": "hard",
-    "question": "في أي عام فُتح بيت المقدس في عهد عمر بن الخطاب؟",
-    "options": [
-      "13 هـ",
-      "15 هـ",
-      "17 هـ",
-      "20 هـ"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0035",
-    "category": "history",
-    "subCategory": "islamic_battles",
-    "difficulty": "hard",
-    "question": "في أي عام فُتحت مصر بقيادة عمرو بن العاص؟",
-    "options": [
-      "16 هـ",
-      "18 هـ",
-      "20 هـ",
-      "22 هـ"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0036",
-    "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "easy",
-    "question": "في أي عام بدأ تدوين التاريخ الهجري؟",
-    "options": [
-      "10 هـ",
-      "14 هـ",
-      "17 هـ",
-      "20 هـ"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0037",
-    "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "medium",
-    "question": "من الخليفة الذي شجّع التدوين العلمي وجمع الأحاديث في أواخر العصر الأموي؟",
-    "options": [
-      "أبو جعفر المنصور",
-      "عمر بن عبد العزيز",
-      "المهدي",
-      "الواثق"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0038",
-    "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "medium",
-    "question": "ما اسم الدولة التي أسسها صلاح الدين الأيوبي؟",
-    "options": [
-      "الدولة الزنكية",
-      "الدولة الأيوبية",
-      "الدولة المملوكية",
-      "الدولة الطولونية"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0039",
-    "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "hard",
-    "question": "في أي عام انتهى حكم المماليك في مصر والشام على يد العثمانيين؟",
-    "options": [
-      "907 هـ / 1501 م",
-      "923 هـ / 1517 م",
-      "932 هـ / 1526 م",
-      "941 هـ / 1534 م"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0040",
-    "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "medium",
-    "question": "من قائد جيش المسلمين الذي فتح السند؟",
-    "options": [
-      "محمد بن القاسم الثقفي",
-      "قتيبة بن مسلم",
-      "موسى بن نصير",
-      "سليمان بن عبد الملك"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0041",
-    "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "hard",
-    "question": "من القائد المسلم الذي فتح بلاد ما وراء النهر؟",
-    "options": [
-      "قتيبة بن مسلم الباهلي",
-      "طارق بن زياد",
-      "الحجاج بن يوسف",
-      "مسلمة بن عبد الملك"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0042",
-    "category": "history",
-    "subCategory": "ancient_history",
-    "difficulty": "easy",
-    "question": "في أي حضارة قديمة بُنيت الأهرامات الكبرى؟",
-    "options": [
-      "الحضارة الفرعونية",
-      "الحضارة الفينيقية",
-      "الحضارة الإغريقية",
-      "الحضارة الرومانية"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0043",
-    "category": "history",
-    "subCategory": "ancient_history",
-    "difficulty": "medium",
-    "question": "ما اسم الكتابة القديمة التي استخدمها المصريون القدماء؟",
-    "options": [
-      "المسمارية",
-      "الهيروغليفية",
-      "الفينيقية",
-      "الآرامية"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0044",
-    "category": "history",
-    "subCategory": "ancient_history",
-    "difficulty": "medium",
-    "question": "في أي وادي نشأت حضارة بلاد الرافدين القديمة؟",
-    "options": [
-      "النيل",
-      "دجلة والفرات",
-      "السند",
-      "الأردن"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0045",
-    "category": "history",
-    "subCategory": "ancient_history",
-    "difficulty": "hard",
-    "question": "من صاحب شريعة القوانين الشهيرة في بابل القديمة؟",
-    "options": [
-      "حمورابي",
-      "نبوخذ نصر",
-      "سرجون الأكدي",
-      "أشوربانيبال"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0046",
-    "category": "history",
-    "subCategory": "modern_history",
-    "difficulty": "medium",
-    "question": "في أي عام انتهت الحرب العالمية الأولى؟",
-    "options": [
-      "1916",
-      "1917",
-      "1918",
-      "1919"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0047",
-    "category": "history",
-    "subCategory": "modern_history",
-    "difficulty": "medium",
-    "question": "في أي عام بدأت الحرب العالمية الثانية؟",
-    "options": [
-      "1935",
-      "1937",
-      "1939",
-      "1941"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0048",
-    "category": "history",
-    "subCategory": "modern_history",
-    "difficulty": "hard",
-    "question": "في أي عام تفكك الاتحاد السوفيتي رسمياً؟",
-    "options": [
-      "1989",
-      "1990",
-      "1991",
-      "1992"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0049",
-    "category": "history",
-    "subCategory": "modern_history",
-    "difficulty": "medium",
-    "question": "ما اسم الثورة التي أطاحت بالنظام الملكي في فرنسا سنة 1789؟",
-    "options": [
-      "الثورة الصناعية",
-      "الثورة الفرنسية",
-      "الثورة الأمريكية",
-      "الثورة البلشفية"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0050",
-    "category": "history",
-    "subCategory": "modern_history",
-    "difficulty": "medium",
-    "question": "في أي عام افتُتحت قناة السويس للملاحة البحرية؟",
-    "options": [
-      "1859",
-      "1869",
-      "1879",
-      "1889"
-    ],
-   "correctIndex": 1
-}, 
-  {
-    "id": "q_0051",
-    "category": "history",
-    "subCategory": "islamic_battles",
-    "difficulty": "medium",
-    "question": "في أي عام وقعت معركة الجسر؟",
-    "options": [
-      "12 هـ",
-      "13 هـ",
-      "15 هـ",
-      "17 هـ"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0052",
-    "category": "history",
-    "subCategory": "islamic_battles",
-    "difficulty": "hard",
-    "question": "من قائد المسلمين في معركة القادسية؟",
-    "options": [
-      "سعد بن أبي وقاص",
-      "خالد بن الوليد",
-      "المثنى بن حارثة",
-      "النعمان بن مقرن"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0053",
-    "category": "history",
-    "subCategory": "islamic_battles",
-    "difficulty": "medium",
-    "question": "من قائد المسلمين في معركة نهاوند؟",
-    "options": [
-      "النعمان بن مقرن",
-      "سعد بن أبي وقاص",
-      "أبو عبيدة بن الجراح",
-      "عمرو بن العاص"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0054",
-    "category": "history",
-    "subCategory": "islamic_battles",
-    "difficulty": "hard",
-    "question": "في أي عام وقعت معركة عمورية في العصر العباسي؟",
-    "options": [
-      "215 هـ / 830 م",
-      "223 هـ / 838 م",
-      "232 هـ / 847 م",
-      "240 هـ / 854 م"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0055",
-    "category": "history",
-    "subCategory": "islamic_battles",
-    "difficulty": "medium",
-    "question": "من الخليفة العباسي الذي قاد حملة فتح عمورية؟",
-    "options": [
-      "المأمون",
-      "المعتصم بالله",
-      "الواثق بالله",
-      "المتوكل"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0056",
-    "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "easy",
-    "question": "من ثاني الخلفاء الراشدين؟",
-    "options": [
-      "أبو بكر الصديق",
-      "عمر بن الخطاب",
-      "عثمان بن عفان",
-      "علي بن أبي طالب"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0057",
-    "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "easy",
-    "question": "من ثالث الخلفاء الراشدين؟",
-    "options": [
-      "عمر بن الخطاب",
-      "عثمان بن عفان",
-      "علي بن أبي طالب",
-      "طلحة بن عبيد الله"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0058",
-    "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "easy",
-    "question": "من رابع الخلفاء الراشدين؟",
-    "options": [
-      "عثمان بن عفان",
-      "علي بن أبي طالب",
-      "الحسن بن علي",
-      "الزبير بن العوام"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0059",
-    "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "medium",
-    "question": "من مؤسس الدولة الأموية في دمشق؟",
-    "options": [
-      "يزيد بن معاوية",
-      "معاوية بن أبي سفيان",
-      "عبد الملك بن مروان",
-      "الوليد بن عبد الملك"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0060",
-    "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "medium",
-    "question": "من الخليفة الأموي الذي عرّب الدواوين وسكّ العملة الإسلامية؟",
-    "options": [
-      "معاوية بن أبي سفيان",
-      "عبد الملك بن مروان",
-      "الوليد بن عبد الملك",
-      "سليمان بن عبد الملك"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0061",
-    "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "medium",
-    "question": "من مؤسس الدولة العباسية؟",
-    "options": [
-      "أبو جعفر المنصور",
-      "أبو العباس السفاح",
-      "هارون الرشيد",
-      "المأمون"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0062",
-    "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "hard",
-    "question": "في أي عام تأسست مدينة بغداد؟",
-    "options": [
-      "136 هـ / 754 م",
-      "145 هـ / 762 م",
-      "152 هـ / 769 م",
-      "160 هـ / 777 م"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0063",
-    "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "medium",
-    "question": "من السلطان المملوكي الذي هزم المغول في عين جالوت؟",
+    "question": "من هو القائد المملوكي الذي انتصر في معركة عين جالوت عام 658 هـ / 1260 م؟",
     "options": [
       "سيف الدين قطز",
       "الظاهر بيبرس",
       "قلاوون",
       "الأشرف خليل"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سيف الدين قطز",
+      "قطز",
+      "السلطان قطز"
+    ]
+  },
+  {
+    "id": "q_0027",
+    "category": "history",
+    "subCategory": "caliphates_states",
+    "difficulty": "hard",
+    "question": "في أي عام فتح العثمانيون القسطنطينية على يد السلطان محمد الفاتح؟ (رقم)",
+    "options": [
+      "1453",
+      "1492",
+      "1516",
+      "1517"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1453",
+      "1453 م",
+      "857", 
+    ]
+  },
+  {
+  "id": "q_0028",
+  "category": "history",
+  "subCategory": "caliphates_states",
+  "difficulty": "hard",
+  "question": "من هو الخليفة العباسي الذي ازدهر بيت الحكمة في بغداد بعهده ؟",
+  "options": [
+    "المأمون",
+    "الواثق",
+    "المستعصم",
+    "الأمين"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "المأمون",
+    "الخليفة المأمون",
+    "عبد الله المأمون"
+  ]
+  },
+  {
+    "id": "q_0029",
+    "category": "history",
+    "subCategory": "caliphates_states",
+    "difficulty": "medium",
+    "question": "من هو الخليفة الراشدي الذي جمع القرآن الكريم في مصحف واحد؟",
+    "options": [
+      "عثمان بن عفان",
+      "أبو بكر الصديق",
+      "عمر بن الخطاب",
+      "علي بن أبي طالب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عثمان بن عفان",
+      "عثمان",
+      "سيدنا عثمان"
+    ]
+  },
+  {
+    "id": "q_0030",
+    "category": "history",
+    "subCategory": "caliphates_states",
+    "difficulty": "easy",
+    "question": "من هو أول الخلفاء الراشدين رضي الله عنه؟",
+    "options": [
+      "أبو بكر الصديق",
+      "عمر بن الخطاب",
+      "عثمان بن عفان",
+      "علي بن أبي طالب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أبو بكر الصديق",
+      "ابو بكر الصديق",
+      "أبو بكر",
+      "الصديق"
+    ]
+  },
+  {
+    "id": "q_0031",
+    "category": "history",
+    "subCategory": "caliphates_states",
+    "difficulty": "easy",
+    "question": "من هو الخليفة الراشدي الملقب بـ«الفاروق»؟",
+    "options": [
+      "عمر بن الخطاب",
+      "أبو بكر الصديق",
+      "عثمان بن عفان",
+      "علي بن أبي طالب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عمر بن الخطاب",
+      "عمر",
+      "الفاروق"
+    ]
+  },
+  {
+    "id": "q_0032",
+    "category": "history",
+    "subCategory": "caliphates_states",
+    "difficulty": "medium",
+    "question": "من هو الخليفة الأموي الذي اشتهر بالعدل وحسن السيرة ولقّب بخامس الخلفاء الراشدين؟",
+    "options": [
+      "عمر بن عبد العزيز",
+      "معاوية بن أبي سفيان",
+      "عبد الملك بن مروان",
+      "الوليد بن عبد الملك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عمر بن عبد العزيز",
+      "عمر بن عبدالعزيز"
+    ]
+  },
+  {
+    "id": "q_0033",
+    "category": "history",
+    "subCategory": "levant_history",
+    "difficulty": "medium",
+    "question": "بأي مدينة سورية عريقة اشتهرت قلعتها الضخمة التي تقع على تلة وسط المدينة القديمة؟",
+    "options": [
+      "حلب",
+      "حماة",
+      "تدمر",
+      "بصرى"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "حلب",
+      "قلعة حلب"
+    ]
+  },
+  {
+    "id": "q_0034",
+    "category": "history",
+    "subCategory": "levant_history",
+    "difficulty": "hard",
+    "question": "ما اسم المدينة الأثرية الشهيرة في البادية السورية التي عُرفت بـ«عروس الصحراء»؟",
+    "options": [
+      "تدمر",
+      "بصرى الشام",
+      "أفاميا",
+      "ماري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "تدمر",
+      "مدينة تدمر"
+    ]
+  },
+  {
+    "id": "q_0035",
+    "category": "history",
+    "subCategory": "levant_history",
+    "difficulty": "medium",
+    "question": "ما اسم المسجد التاريخي العريق الذي بناه الوليد بن عبد الملك في دمشق؟",
+    "options": [
+      "الجامع الأموي",
+      "مسجد السلطان سليم",
+      "الجامع النوري",
+      "مسجد العادل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الجامع الأموي",
+      "الجامع الاموي",
+      "المسجد الأموي بدمشق"
+    ]
+  },
+  {
+    "id": "q_0036",
+    "category": "history",
+    "subCategory": "levant_history",
+    "difficulty": "hard",
+    "question": "ما اسم الحصن الصليبي الشهير في ريف حمص الذي استعاده الظاهر بيبرس عام 1271 م؟",
+    "options": [
+      "قلعة الحصن",
+      "قلعة صلاح الدين",
+      "قلعة شقيف",
+      "قلعة الكرك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "قلعة الحصن",
+      "حصن الأكراد"
+    ]
+  },
+  {
+    "id": "q_0037",
+    "category": "history",
+    "subCategory": "ancient_history",
+    "difficulty": "easy",
+    "question": "في أي بلد تقع أهرامات الجيزة الثلاثة الشهيرة؟",
+    "options": [
+      "مصر",
+      "العراق",
+      "الأردن",
+      "تونس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مصر",
+      "جمهورية مصر العربية"
+    ]
+  },
+  {
+    "id": "q_0038",
+    "category": "history",
+    "subCategory": "ancient_history",
+    "difficulty": "medium",
+    "question": "ما اسم الحضارة القديمة التي ازدهرت بين نهري دجلة والفرات في بلاد الرافدين؟",
+    "options": [
+      "الحضارة البابلية والآشورية",
+      "الحضارة الفرعونية",
+      "الحضارة الفينيقية",
+      "الحضارة الإغريقية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الحضارة البابلية والآشورية",
+      "البابلية",
+      "الآشورية"
+    ]
+  },
+  {
+    "id": "q_0039",
+    "category": "history",
+    "subCategory": "ancient_history",
+    "difficulty": "medium",
+    "question": "ما اسم المدينة الأثرية المنحوتة في الصخر جنوب الأردن والتي كانت عاصمة الأنباط؟",
+    "options": [
+      "البتراء",
+      "جرش",
+      "أم قيس",
+      "عجلون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البتراء",
+      "مدينة البتراء"
+    ]
+  },
+  {
+    "id": "q_0040",
+    "category": "history",
+    "subCategory": "ancient_history",
+    "difficulty": "hard",
+    "question": "ما اسم الكتابة القديمة التي استخدمها المصريون القدماء واعتمدت على الرموز والصور؟",
+    "options": [
+      "الهيروغليفية",
+      "المسمارية",
+      "الفينيقية",
+      "الآرامية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الهيروغليفية",
+      "الكتابة الهيروغليفية"
+    ]
+  },
+  {
+    "id": "q_0041",
+    "category": "history",
+    "subCategory": "ancient_history",
+    "difficulty": "hard",
+    "question": "ما اسم الكتابة القديمة التي شاعت في بلاد الرافدين وطُبعت بأقلام خاصة على ألواح الطين؟",
+    "options": [
+      "المسمارية",
+      "الهيروغليفية",
+      "التيفيناغ",
+      "اللاتينية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المسمارية",
+      "الكتابة المسمارية"
+    ]
+  },
+  {
+    "id": "q_0042",
+    "category": "history",
+    "subCategory": "ancient_history",
+    "difficulty": "easy",
+    "question": "ما اسم أشهر ملكة حكمت مصر القديمة في نهاية العصر البطلمي؟",
+    "options": [
+      "كليوباترا",
+      "حتشبسوت",
+      "نفرتيتي",
+      "تي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كليوباترا",
+      "كليوباترا السابعة"
+    ]
+  },
+  {
+    "id": "q_0043",
+    "category": "history",
+    "subCategory": "world_history",
+    "difficulty": "easy",
+    "question": "في أي عام ميلادي بدأت الحرب العالمية الثانية؟ (رقم)",
+    "options": [
+      "1939",
+      "1914",
+      "1945",
+      "1918"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1939",
+      "1939 م"
+    ]
+  },
+  {
+    "id": "q_0044",
+    "category": "history",
+    "subCategory": "world_history",
+    "difficulty": "easy",
+    "question": "في أي عام ميلادي بدأت الحرب العالمية الأولى؟ (رقم)",
+    "options": [
+      "1914",
+      "1918",
+      "1939",
+      "1905"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1914",
+      "1914 م"
+    ]
+  },
+  {
+    "id": "q_0045",
+    "category": "history",
+    "subCategory": "world_history",
+    "difficulty": "medium",
+    "question": "في أي عام ميلادي انتهت الحرب العالمية الثانية؟ (رقم)",
+    "options": [
+      "1945",
+      "1939",
+      "1944",
+      "1950"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1945",
+      "1945 م"
+    ]
+  },
+  {
+    "id": "q_0046",
+    "category": "history",
+    "subCategory": "world_history",
+    "difficulty": "medium",
+    "question": "ما اسم الجدار الذي قسّم مدينة برلين من عام 1961 حتى سقوطه عام 1989؟",
+    "options": [
+      "جدار برلين",
+      "سور الصين",
+      "جدار هادريان",
+      "خط ماجينو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جدار برلين",
+      "سور برلين"
+    ]
+  },
+  {
+    "id": "q_0047",
+    "category": "history",
+    "subCategory": "world_history",
+    "difficulty": "hard",
+    "question": "في أي عام ميلادي سقط جدار برلين؟ (رقم)",
+    "options": [
+      "1989",
+      "1991",
+      "1961",
+      "1985"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1989",
+      "1989 م"
+    ]
+  },
+  {
+    "id": "q_0048",
+    "category": "history",
+    "subCategory": "world_history",
+    "difficulty": "medium",
+    "question": "من هو الرحالة العربي الشهير الذي طاف أرجاء العالم الإسلامي وكتب «تحفة النظار في غرائب الأمصار»؟",
+    "options": [
+      "ابن بطوطة",
+      "ابن جبير",
+      "الإدريسي",
+      "ابن فضلان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ابن بطوطة",
+      "محمد بن بطوطة"
+    ]
+  },
+  {
+    "id": "q_0049",
+    "category": "history",
+    "subCategory": "world_history",
+    "difficulty": "hard",
+    "question": "من هو الرحالة صاحب رحلة المشرف والحج في القرن السادس الهجري؟",
+    "options": [
+      "ابن جبير",
+      "ابن بطوطة",
+      "ابن خلدون",
+      "لسان الدين بن الخطيب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ابن جبير",
+      "محمد بن جبير"
+    ]
+  },
+  {
+    "id": "q_0050",
+    "category": "history",
+    "subCategory": "world_history",
+    "difficulty": "hard",
+    "question": "من هو المؤرخ والعلامة الذي وضع علم العمران البشري وكتب «المقدمة»؟",
+    "options": [
+      "ابن خلدون",
+      "الطبري",
+      "ابن الأثير",
+      "المقريزي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ابن خلدون",
+      "عبد الرحمن بن خلدون"
+    ]
+  }, 
+  {
+    "id": "q_0051",
+    "category": "history",
+    "subCategory": "islamic_battles",
+    "difficulty": "easy",
+    "question": "في أي غزوة استُشهد حمزة بن عبد المطلب رضي الله عنه؟",
+    "options": [
+      "أحد",
+      "بدر",
+      "الخندق",
+      "مؤتة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أحد",
+      "احد",
+      "غزوة أحد"
+    ]
+  },
+  {
+    "id": "q_0052",
+    "category": "history",
+    "subCategory": "islamic_battles",
+    "difficulty": "medium",
+    "question": "في أي عام هجري وقعت غزوة مؤتة؟ (رقم)",
+    "options": [
+      "8",
+      "6",
+      "7",
+      "9"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "8",
+      "8 هـ",
+      "ثمانية",
+      "السنة الثامنة للهجرة"
+    ]
+  },
+  {
+    "id": "q_0053",
+    "category": "history",
+    "subCategory": "islamic_battles",
+    "difficulty": "hard",
+    "question": "ما اسم المعركة التي قاد فيها خالد بن الوليد الجيش بعد استشهاد القادة الثلاثة في الشام؟",
+    "options": [
+      "مؤتة",
+      "اليرموك",
+      "فحل",
+      "أجنادين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مؤتة",
+      "غزوة مؤتة",
+      "معركة مؤتة"
+    ]
+  },
+  {
+    "id": "q_0054",
+    "category": "history",
+    "subCategory": "islamic_battles",
+    "difficulty": "medium",
+    "question": "ما اسم الصلح التاريخي الذي عُقد بين المسلمين وقريش في السنة السادسة للهجرة؟",
+    "options": [
+      "الحديبية",
+      "خيبر",
+      "تبوك",
+      "حنين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الحديبية",
+      "صلح الحديبية",
+      "غزوة الحديبية"
+    ]
+  },
+  {
+    "id": "q_0055",
+    "category": "history",
+    "subCategory": "islamic_battles",
+    "difficulty": "hard",
+    "question": "في أي عام هجري وقعت غزوة خيبر؟ (رقم)",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "7",
+      "7 هـ",
+      "سبعة",
+      "السنة السابعة للهجرة"
+    ]
+  },
+  {
+    "id": "q_0056",
+    "category": "history",
+    "subCategory": "islamic_battles",
+    "difficulty": "medium",
+    "question": "ما اسم الغزوة التي وقعت بعد فتح مكة مباشرة في السنة الثامنة للهجرة؟",
+    "options": [
+      "حنين",
+      "تبوك",
+      "مؤتة",
+      "خيبر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "حنين",
+      "غزوة حنين"
+    ]
+  },
+  {
+    "id": "q_0057",
+    "category": "history",
+    "subCategory": "islamic_battles",
+    "difficulty": "hard",
+    "question": "ما اسم المعركة التي وقعت في العراق عام 12 هـ وفتحت باب العراق أمام المسلمين؟",
+    "options": [
+      "ذات السلاسل",
+      "القادسية",
+      "نهاوند",
+      "المدائن"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ذات السلاسل",
+      "معركة ذات السلاسل"
+    ]
+  },
+  {
+    "id": "q_0058",
+    "category": "history",
+    "subCategory": "islamic_battles",
+    "difficulty": "hard",
+    "question": "ما اسم المعركة التي وقعت عام 14 هـ في العراق وقادها المثنى بن حارثة وأبو عبيد الثقفي؟",
+    "options": [
+      "الجسر",
+      "البويب",
+      "الولجة",
+      "المذار"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الجسر",
+      "معركة الجسر",
+      "جسر أبي عبيد"
+    ]
+  },
+  {
+    "id": "q_0059",
+    "category": "history",
+    "subCategory": "islamic_battles",
+    "difficulty": "medium",
+    "question": "ما اسم المدينة التي فُتحت في بلاد الشام عام 15 هـ على يد عمر بن الخطاب صلحاً؟",
+    "options": [
+      "القدس",
+      "حمص",
+      "حلب",
+      "أنطاكية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "القدس",
+      "بيت المقدس",
+      "إيلياء"
+    ]
+  },
+  {
+    "id": "q_0060",
+    "category": "history",
+    "subCategory": "islamic_battles",
+    "difficulty": "hard",
+    "question": "من القائد المسلم الذي فتح مصر في عهد الخليفة عمر بن الخطاب؟",
+    "options": [
+      "عمرو بن العاص",
+      "سعد بن أبي وقاص",
+      "أبو عبيدة بن الجراح",
+      "شرحبيل بن حسنة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عمرو بن العاص",
+      "عمرو بن العاص رضي الله عنه"
+    ]
+  },
+  {
+    "id": "q_0061",
+    "category": "history",
+    "subCategory": "andalusia",
+    "difficulty": "easy",
+    "question": "من القائد الذي عبر مضيق جبل طارق وبدأ فتح الأندلس عام 92 هـ؟",
+    "options": [
+      "طارق بن زياد",
+      "موسى بن نصير",
+      "عقبة بن نافع",
+      "عبد الرحمن الداخل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "طارق بن زياد",
+      "طارق"
+    ]
+  },
+  {
+    "id": "q_0062",
+    "category": "history",
+    "subCategory": "andalusia",
+    "difficulty": "medium",
+    "question": "ما اسم القائد الذي شارك طارق بن زياد في فتح الأندلس وكان والياً على إفريقية؟",
+    "options": [
+      "موسى بن نصير",
+      "حسان بن النعمان",
+      "عقبة بن نافع",
+      "يوسف بن تاشفين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "موسى بن نصير",
+      "موسى"
+    ]
+  },
+  {
+    "id": "q_0063",
+    "category": "history",
+    "subCategory": "andalusia",
+    "difficulty": "medium",
+    "question": "ما اسم العاصمة التاريخية للإمارة والخلافة الأموية في الأندلس؟",
+    "options": [
+      "قرطبة",
+      "غرناطة",
+      "إشبيلية",
+      "طليطلة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "قرطبة",
+      "مدينة قرطبة"
+    ]
   },
   {
     "id": "q_0064",
     "category": "history",
-    "subCategory": "islamic_history",
+    "subCategory": "andalusia",
     "difficulty": "hard",
-    "question": "في أي عام استرد صلاح الدين الأيوبي بيت المقدس؟",
+    "question": "ما اسم الفترة التي تلت سقوط الخلافة الأموية في قرطبة وتجزأت فيها الأندلس إلى دويلات؟",
     "options": [
-      "573 هـ / 1177 م",
-      "583 هـ / 1187 م",
-      "588 هـ / 1192 م",
-      "595 هـ / 1199 م"
+      "عصر ملوك الطوائف",
+      "عصر الموحدين",
+      "عصر الإمارة",
+      "عصر بني الأحمر"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عصر ملوك الطوائف",
+      "ملوك الطوائف",
+      "دولة الطوائف"
+    ]
   },
   {
     "id": "q_0065",
     "category": "history",
-    "subCategory": "ancient_history",
-    "difficulty": "easy",
-    "question": "ما أقدم حضارة عُرفت في بلاد الرافدين؟",
+    "subCategory": "andalusia",
+    "difficulty": "hard",
+    "question": "ما اسم المدينة الأندلسية التي سقطت بيد القشتاليين عام 478 هـ / 1085 م واستنجد أهلها بالمرابطين؟",
     "options": [
-      "الحضارة السومرية",
-      "الحضارة الفينيقية",
-      "الحضارة الإغريقية",
-      "الحضارة الرومانية"
+      "طليطلة",
+      "بلنسية",
+      "قرطبة",
+      "سرقسطة"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "طليطلة",
+      "مدينة طليطلة"
+    ]
   },
   {
     "id": "q_0066",
     "category": "history",
-    "subCategory": "ancient_history",
+    "subCategory": "andalusia",
     "difficulty": "medium",
-    "question": "ما اسم الجزيرة القديمة التي اشتهر أهلها بالملاحة والتجارة في بلاد الشام؟",
+    "question": "من هو قائد المرابطين في معركة الزلاقة عام 479 هـ / 1086 م؟",
     "options": [
-      "فينيقيا",
-      "قرطاج",
-      "أثينا",
-      "إسبرطة"
+      "يوسف بن تاشفين",
+      "علي بن يوسف",
+      "عبد المؤمن بن علي",
+      "يعقوب المنصور"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "يوسف بن تاشفين",
+      "ابن تاشفين"
+    ]
   },
   {
     "id": "q_0067",
     "category": "history",
-    "subCategory": "ancient_history",
-    "difficulty": "medium",
-    "question": "ما اسم المدينة الإغريقية التي اشتهرت بالفلسفة والديمقراطية؟",
+    "subCategory": "andalusia",
+    "difficulty": "hard",
+    "question": "ما اسم الدولة المغربية التي خلفت المرابطين وحكمت المغرب والأندلس في القرن السادس الهجري؟",
     "options": [
-      "إسبرطة",
-      "أثينا",
-      "طروادة",
-      "مقدونيا"
+      "الموحدون",
+      "المرينيون",
+      "الأدارسة",
+      "الزيانيون"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الموحدون",
+      "دولة الموحدين"
+    ]
   },
   {
     "id": "q_0068",
     "category": "history",
-    "subCategory": "ancient_history",
+    "subCategory": "andalusia",
     "difficulty": "hard",
-    "question": "من القائد المقدوني الذي أسس إمبراطورية واسعة امتدت إلى مصر والهند؟",
+    "question": "من مؤسس مملكة غرناطة النصرية في الأندلس؟",
     "options": [
-      "الإسكندر الأكبر",
-      "يوليوس قيصر",
-      "هانيبال",
-      "قورش"
+      "محمد بن يوسف بن الأحمر",
+      "يوسف بن تاشفين",
+      "المعتمد بن عباد",
+      "عبد الرحمن الداخل"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "محمد بن يوسف بن الأحمر",
+      "ابن الأحمر",
+      "محمد بن الأحمر",
+      "الغالب بالله"
+    ]
   },
   {
     "id": "q_0069",
     "category": "history",
-    "subCategory": "ancient_history",
+    "subCategory": "andalusia",
     "difficulty": "medium",
-    "question": "في أي حضارة قديمة نشأت مدينة بابل؟",
+    "question": "ما اسم المعركة التي وقعت عام 92 هـ / 711 م ومهّدت لفتح الأندلس؟",
     "options": [
-      "حضارة بلاد الرافدين",
-      "الحضارة الفرعونية",
-      "الحضارة الصينية",
-      "الحضارة الفارسية"
+      "وادي لكة",
+      "الزلاقة",
+      "الأرك",
+      "بلاط الشهداء"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "وادي لكة",
+      "شذونة",
+      "معركة وادي لكة"
+    ]
   },
   {
     "id": "q_0070",
     "category": "history",
-    "subCategory": "ancient_history",
-    "difficulty": "hard",
-    "question": "ما اسم سور الدفاع الشهير الذي بُني في شمال الصين القديمة؟",
+    "subCategory": "andalusia",
+    "difficulty": "easy",
+    "question": "ما اسم المضيق البحري الذي يفصل المغرب عن الأندلس؟",
     "options": [
-      "سور الصين العظيم",
-      "جدار هدريان",
-      "سور طروادة",
-      "سور بابل"
+      "مضيق جبل طارق",
+      "مضيق البوسفور",
+      "مضيق هرمز",
+      "مضيق صقلية"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مضيق جبل طارق",
+      "جبل طارق"
+    ]
   },
   {
     "id": "q_0071",
     "category": "history",
-    "subCategory": "modern_history",
+    "subCategory": "caliphates_states",
     "difficulty": "easy",
-    "question": "في أي عام أُعلن استقلال الولايات المتحدة الأمريكية؟",
+    "question": "كم استمرت الخلافة الراشدة بالسنوات تقريباً؟ (رقم)",
     "options": [
-      "1776",
-      "1789",
-      "1804",
-      "1812"
+      "30",
+      "20",
+      "40",
+      "50"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "30",
+      "ثلاثون",
+      "30 سنة",
+      "ثلاثين عاما"
+    ]
   },
   {
     "id": "q_0072",
     "category": "history",
-    "subCategory": "modern_history",
+    "subCategory": "caliphates_states",
     "difficulty": "medium",
-    "question": "في أي عام بدأت الثورة الصناعية الأولى تقريباً؟",
+    "question": "من هو مؤسس الدولة الأموية في دمشق عام 41 هـ؟",
     "options": [
-      "منتصف القرن الثامن عشر",
-      "بداية القرن السابع عشر",
-      "منتصف القرن التاسع عشر",
-      "بداية القرن العشرين"
+      "معاوية بن أبي سفيان",
+      "يزيد بن معاوية",
+      "عبد الملك بن مروان",
+      "مروان بن الحكم"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "معاوية بن أبي سفيان",
+      "معاوية",
+      "معاوية بن ابي سفيان"
+    ]
   },
   {
     "id": "q_0073",
     "category": "history",
-    "subCategory": "modern_history",
+    "subCategory": "caliphates_states",
     "difficulty": "medium",
-    "question": "في أي عام وُقّعت معاهدة فرساي بعد الحرب العالمية الأولى؟",
+    "question": "من هو الخليفة الأموي الذي عرّب الدواوين وضرب العملة الإسلامية الخالصة؟",
     "options": [
-      "1918",
-      "1919",
-      "1920",
-      "1921"
+      "عبد الملك بن مروان",
+      "الوليد بن عبد الملك",
+      "سليمان بن عبد الملك",
+      "عمر بن عبد العزيز"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عبد الملك بن مروان",
+      "عبدالملك بن مروان"
+    ]
   },
   {
     "id": "q_0074",
     "category": "history",
-    "subCategory": "modern_history",
+    "subCategory": "caliphates_states",
     "difficulty": "hard",
-    "question": "في أي عام تم اعتماد العملة الأوروبية الموحدة (اليورو) كعملة نقدية ورقية؟",
+    "question": "في أي عام هجري بدأت الدولة العباسية؟ (رقم)",
     "options": [
-      "1999",
-      "2001",
-      "2002",
-      "2004"
+      "132",
+      "120",
+      "145",
+      "150"
     ],
-    "correctIndex": 2
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "132",
+      "132 هـ",
+      "750"
+    ]
   },
   {
     "id": "q_0075",
     "category": "history",
-    "subCategory": "modern_history",
+    "subCategory": "caliphates_states",
     "difficulty": "medium",
-    "question": "في أي عام انطلقت أول رحلة فضائية مأهولة للإنسان؟",
+    "question": "من هو مؤسس الدولة الأيوبية في مصر والشام؟",
     "options": [
-      "1957",
-      "1961",
-      "1965",
-      "1969"
+      "صلاح الدين الأيوبي",
+      "نجم الدين أيوب",
+      "العادل",
+      "الكامل"
     ],
-    "correctIndex": 1
-  }, 
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "صلاح الدين الأيوبي",
+      "صلاح الدين"
+    ]
+  },
   {
     "id": "q_0076",
     "category": "history",
-    "subCategory": "islamic_battles",
-    "difficulty": "medium",
-    "question": "في أي عام وقعت معركة مرج راهط؟",
+    "subCategory": "caliphates_states",
+    "difficulty": "hard",
+    "question": "ما اسم المعركة التي انتصر فيها السلطان العثماني سليم الأول على المماليك عام 1516 م قرب حلب؟",
     "options": [
-      "62 هـ / 682 م",
-      "64 هـ / 684 م",
-      "67 هـ / 686 م",
-      "70 هـ / 689 م"
+      "مرج دابق",
+      "الريدانية",
+      "جالديران",
+      "قونية"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مرج دابق",
+      "معركة مرج دابق"
+    ]
   },
   {
     "id": "q_0077",
     "category": "history",
-    "subCategory": "islamic_battles",
+    "subCategory": "caliphates_states",
     "difficulty": "hard",
-    "question": "في أي عام وقعت معركة الزاب الكبير بين الأمويين والعباسيين؟",
+    "question": "ما اسم المعركة التي انتصر فيها العثمانيون على المماليك في مصر عام 1517 م؟",
     "options": [
-      "125 هـ / 743 م",
-      "130 هـ / 748 م",
-      "132 هـ / 750 م",
-      "135 هـ / 753 م"
+      "الريدانية",
+      "مرج دابق",
+      "عين جالوت",
+      "حطين"
     ],
-    "correctIndex": 2
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الريدانية",
+      "معركة الريدانية"
+    ]
   },
   {
     "id": "q_0078",
     "category": "history",
-    "subCategory": "islamic_battles",
+    "subCategory": "caliphates_states",
     "difficulty": "medium",
-    "question": "من قائد جيش المسلمين الذي فتح قبرص في عهد عثمان بن عفان؟",
+    "question": "من هو القائد الذي فتح القيروان وأسس مدينة القيروان في تونس؟",
     "options": [
-      "معاوية بن أبي سفيان",
-      "عمرو بن العاص",
-      "سعد بن أبي وقاص",
-      "خالد بن الوليد"
+      "عقبة بن نافع",
+      "حسان بن النعمان",
+      "موسى بن نصير",
+      "طارق بن زياد"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عقبة بن نافع",
+      "عقبة"
+    ]
   },
   {
     "id": "q_0079",
     "category": "history",
-    "subCategory": "islamic_battles",
-    "difficulty": "hard",
-    "question": "في أي عام وقعت معركة ذات الصواري البحرية؟",
+    "subCategory": "caliphates_states",
+    "difficulty": "easy",
+    "question": "ما اسم المدينة التي أسسها الفاطميون لتكون عاصمة لهم في مصر؟",
     "options": [
-      "31 هـ",
-      "34 هـ",
-      "37 هـ",
-      "40 هـ"
+      "القاهرة",
+      "الإسكندرية",
+      "الفسطاط",
+      "أسوان"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "القاهرة",
+      "مدينة القاهرة"
+    ]
   },
   {
     "id": "q_0080",
     "category": "history",
-    "subCategory": "islamic_battles",
-    "difficulty": "medium",
-    "question": "في أي عام وقعت معركة أجنادين في بلاد الشام؟",
+    "subCategory": "caliphates_states",
+    "difficulty": "hard",
+    "question": "ما اسم الجامع والمدرسة التاريخية العريقة التي أسسها الفاطميون في القاهرة؟",
     "options": [
-      "12 هـ",
-      "13 هـ",
-      "15 هـ",
-      "17 هـ"
+      "الجامع الأزهر",
+      "الجامع الأموي",
+      "جامع ابن طولون",
+      "الجامع النوري"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الجامع الأزهر",
+      "الأزهر",
+      "الأزهر الشريف"
+    ]
   },
   {
     "id": "q_0081",
     "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "medium",
-    "question": "ما اسم المسجد الجامع الشهير الذي بناه الوليد بن عبد الملك في دمشق؟",
+    "subCategory": "levant_history",
+    "difficulty": "easy",
+    "question": "ما أقدم عاصمة مأهولة باستمرار في التاريخ؟",
     "options": [
-      "الجامع الأموي",
-      "جامع الأزهر",
-      "جامع ابن طولون",
-      "الجامع الكبير بالقيروان"
+      "دمشق",
+      "عمان",
+      "بغداد",
+      "القاهرة"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "دمشق",
+      "مدينة دمشق"
+    ]
   },
   {
     "id": "q_0082",
     "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "hard",
-    "question": "ما المدينة التي اتخذها العباسيون عاصمةً مؤقتة في عهد المعتصم؟",
+    "subCategory": "levant_history",
+    "difficulty": "medium",
+    "question": "ما اسم المدينة السورية المشهورة بنواعيرها الخشبية على نهر العاصي؟",
     "options": [
-      "الكوفة",
-      "سامراء",
-      "الأنبار",
-      "واسط"
+      "حماة",
+      "حمص",
+      "حلب",
+      "إدلب"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "حماة",
+      "مدينة حماة"
+    ]
   },
   {
     "id": "q_0083",
     "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "medium",
-    "question": "من مؤسس الدولة الطولونية في مصر؟",
+    "subCategory": "levant_history",
+    "difficulty": "hard",
+    "question": "ما اسم الملكة التدمرية الشهيرة التي قادت مملكة تدمر في القرن الثالث الميلادي؟",
     "options": [
-      "أحمد بن طولون",
-      "محمد بن طغج الإخشيد",
-      "جوهر الصقلي",
-      "سيف الدولة الحمداني"
+      "زنوبيا",
+      "كليوباترا",
+      "بلقيس",
+      "شجرة الدر"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "زنوبيا",
+      "الزباء"
+    ]
   },
   {
     "id": "q_0084",
     "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "hard",
-    "question": "في أي عام سقطت الدولة العباسية في بغداد على يد هولاكو؟",
+    "subCategory": "levant_history",
+    "difficulty": "medium",
+    "question": "ما اسم الميناء السوري التاريخي القديم الذي عُرف بأهميته البحرية منذ العصور الفينيقية؟",
     "options": [
-      "648 هـ / 1250 م",
-      "656 هـ / 1258 م",
-      "658 هـ / 1260 م",
-      "665 هـ / 1267 م"
+      "أرواد",
+      "طرطوس",
+      "اللاذقية",
+      "جبلة"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أرواد",
+      "جزيرة أرواد",
+      "ارواد"
+    ]
   },
   {
     "id": "q_0085",
     "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "medium",
-    "question": "من السلطان المملوكي الذي فتح أنطاكية سنة 666 هـ / 1268 م؟",
+    "subCategory": "levant_history",
+    "difficulty": "hard",
+    "question": "ما اسم المدينة الأثرية الرومانية الشهيرة في جنوب سورية التي تضم مدرجاً رومانياً محفوظاً؟",
     "options": [
-      "الظاهر بيبرس",
-      "سيف الدين قطز",
-      "المنصور قلاوون",
-      "الأشرف خليل"
+      "بصرى",
+      "تدمر",
+      "أفاميا",
+      "دورا أوروبوس"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بصرى",
+      "بصرى الشام"
+    ]
   },
   {
     "id": "q_0086",
     "category": "history",
-    "subCategory": "islamic_history",
-    "difficulty": "hard",
-    "question": "في أي عام وقعت معركة مرج دابق بين العثمانيين والمماليك؟",
+    "subCategory": "ancient_history",
+    "difficulty": "easy",
+    "question": "ما اسم النهر الذي قامت على ضفافه الحضارة المصرية القديمة؟",
     "options": [
-      "915 هـ / 1509 م",
-      "922 هـ / 1516 م",
-      "923 هـ / 1517 م",
-      "928 هـ / 1522 م"
+      "النيل",
+      "الفرات",
+      "دجلة",
+      "الأردن"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النيل",
+      "نهر النيل"
+    ]
   },
   {
     "id": "q_0087",
     "category": "history",
-    "subCategory": "islamic_history",
+    "subCategory": "ancient_history",
     "difficulty": "medium",
-    "question": "من الخليفة العباسي الذي اشتهر بعصره الذهبي وتبادل السفارات مع شارلمان؟",
+    "question": "ما اسم الملك البابلي صاحب شريعة القوانين الشهيرة المنقوشة على حجر بازلت؟",
     "options": [
-      "أبو جعفر المنصور",
-      "هارون الرشيد",
-      "المأمون",
-      "الرشيد بالله"
+      "حمورابي",
+      "نبوخذ نصر",
+      "سرجون",
+      "آشور بانيبال"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "حمورابي",
+      "قوانين حمورابي"
+    ]
   },
   {
     "id": "q_0088",
     "category": "history",
     "subCategory": "ancient_history",
-    "difficulty": "medium",
-    "question": "ما اسم الحجر الشهير الذي ساعد في فك رموز الكتابة الهيروغليفية؟",
+    "difficulty": "hard",
+    "question": "ما اسم الحجر الذي ساعد شامبليون على فك رموز الكتابة الهيروغليفية عام 1822 م؟",
     "options": [
       "حجر رشيد",
+      "حجر ميشع",
       "مسلة حمورابي",
-      "لوح بهستون",
-      "قرص فايستوس"
+      "لوح بيستون"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "حجر رشيد",
+      "رشيد"
+    ]
   },
   {
     "id": "q_0089",
     "category": "history",
     "subCategory": "ancient_history",
-    "difficulty": "hard",
-    "question": "ما اسم المدينة التاريخية التي اشتهرت بعمارتها المنحوتة في الصخر في الأردن؟",
+    "difficulty": "medium",
+    "question": "ما اسم المدينة القديمة في شمال أفريقيا التي كانت مركزاً للحضارة القرطاجية؟",
     "options": [
-      "البتراء",
-      "تدمر",
-      "جرش",
-      "بعلبك"
+      "قرطاج",
+      "الإسكندرية",
+      "قيصرية",
+      "فولوبليس"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "قرطاج",
+      "مدينة قرطاج"
+    ]
   },
   {
-    "id": "q_0090",
-    "category": "history",
-    "subCategory": "ancient_history",
-    "difficulty": "medium",
-    "question": "من القائد القرطاجي الشهير الذي عبر جبال الألب بجيشه لمحاربة الرومان؟",
-    "options": [
-      "هانيبال برقا",
-      "يوليوس قيصر",
-      "الإسكندر الأكبر",
-      "سكيبيو"
-    ],
-    "correctIndex": 0
+  "id": "q_0090",
+  "category": "history",
+  "subCategory": "ancient_history",
+  "difficulty": "easy",
+  "question": "ما اسم الطريق التجاري التاريخي الذي ربط الصين بالبحر المتوسط قديماً؟",
+  "options": [
+    "طريق الحرير",
+    "طريق البخور",
+    "طريق التوابل",
+    "طريق الذهب"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "طريق الحرير",
+    "الحرير"
+  ]
   },
   {
     "id": "q_0091",
     "category": "history",
-    "subCategory": "ancient_history",
-    "difficulty": "hard",
-    "question": "ما اسم المدينة الأثرية السورية الشهيرة في البادية والتي لُقّبت بعروس الصحراء؟",
+    "subCategory": "world_history",
+    "difficulty": "easy",
+    "question": "في أي عام ميلادي هبط أول إنسان على سطح القمر؟ (رقم)",
     "options": [
-      "تدمر",
-      "إيبلا",
-      "ماري",
-      "أوغاريت"
+      "1969",
+      "1961",
+      "1973",
+      "1957"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1969",
+      "1969 م"
+    ]
   },
   {
     "id": "q_0092",
     "category": "history",
-    "subCategory": "ancient_history",
+    "subCategory": "world_history",
     "difficulty": "medium",
-    "question": "في أي إمبراطورية قديمة اشتهر «الكولوسيوم» المدرج الروماني؟",
+    "question": "من هو رائد الفضاء الذي كان أول من مشى على سطح القمر عام 1969 م؟",
     "options": [
-      "الإمبراطورية الرومانية",
-      "الإمبراطورية الفارسية",
-      "الإمبراطورية المقدونية",
-      "الدولة البابلية"
+      "نيل أرمسترونغ",
+      "يوري غاغارين",
+      "باز ألدرين",
+      "مايكل كولينز"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نيل أرمسترونغ",
+      "ارمسترونغ",
+      "نيل ارمسترونغ"
+    ]
   },
   {
-    "id": "q_0093",
-    "category": "history",
-    "subCategory": "modern_history",
-    "difficulty": "easy",
-    "question": "في أي عام بدأت الحرب الباردة تقريباً بعد الحرب العالمية الثانية؟",
-    "options": [
-      "1945",
-      "1947",
-      "1955",
-      "1962"
-    ],
-    "correctIndex": 1
-  },
+  "id": "q_0093",
+  "category": "history",
+  "subCategory": "world_history",
+  "difficulty": "hard",
+  "question": "ما اسم الحصن والمنفى الذي أُرسل إليه نابليون بونابرت بعد هزيمته النهائية في واترلو؟",
+  "options": [
+    "سانت هيلينا",
+    "إلبا",
+    "كورسيكا",
+    "مالطا"
+  ],
+  "correctIndex": 0,
+  "acceptedAnswers": [
+    "سانت هيلينا",
+    "جزيرة سانت هيلينا",
+    "سانت هيلانة"
+  ]
+  }, 
   {
     "id": "q_0094",
     "category": "history",
-    "subCategory": "modern_history",
-    "difficulty": "medium",
-    "question": "في أي عام وُقّع ميثاق تأسيس جامعة الدول العربية؟",
+    "subCategory": "world_history",
+    "difficulty": "hard",
+    "question": "في أي عام ميلادي انهار الاتحاد السوفيتي رسمياً؟ (رقم)",
     "options": [
-      "1943",
-      "1945",
-      "1948",
-      "1952"
+      "1991",
+      "1989",
+      "1985",
+      "1993"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1991",
+      "1991 م"
+    ]
   },
   {
     "id": "q_0095",
     "category": "history",
-    "subCategory": "modern_history",
+    "subCategory": "world_history",
     "difficulty": "medium",
-    "question": "في أي عام أُعيد توحيد ألمانيا رسمياً؟",
+    "question": "من هو العالم الجغرافي العربي الذي رسم خريطة للعالم في كتاب «نزهة المشتاق في اختراق الآفاق»؟",
     "options": [
-      "1989",
-      "1990",
-      "1991",
-      "1992"
+      "الأدريسي",
+      "ابن بطوطة",
+      "البيروني",
+      "المسعودي"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأدريسي",
+      "الإدريسي",
+      "الشريف الإدريسي"
+    ]
   },
   {
     "id": "q_0096",
     "category": "history",
-    "subCategory": "modern_history",
+    "subCategory": "world_history",
     "difficulty": "hard",
-    "question": "في أي عام تم إطلاق القمر الصناعي «سبوتنيك 1»؟",
+    "question": "من هو المؤرخ العربي صاحب كتاب «تاريخ الأمم والملوك» ؟",
     "options": [
-      "1954",
-      "1957",
-      "1961",
-      "1969"
+      "الطبري",
+      "ابن الأثير",
+      "ابن خلدون",
+      "المسعودي"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الطبري",
+      "محمد بن جرير الطبري"
+    ]
   },
   {
     "id": "q_0097",
     "category": "history",
-    "subCategory": "modern_history",
-    "difficulty": "medium",
-    "question": "في أي عام اكتشف ألكسندر فليمنغ «البنسلين»؟",
+    "subCategory": "world_history",
+    "difficulty": "hard",
+    "question": "من هو المؤرخ صاحب موسوعة «الكامل في التاريخ»؟",
     "options": [
-      "1918",
-      "1928",
-      "1935",
-      "1942"
+      "ابن الأثير",
+      "الطبري",
+      "الذهبي",
+      "ابن كثير"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ابن الأثير",
+      "عز الدين بن الأثير"
+    ]
   },
   {
     "id": "q_0098",
     "category": "history",
-    "subCategory": "modern_history",
-    "difficulty": "hard",
-    "question": "في أي عام أُعلن تأسيس جمهورية الصين الشعبية؟",
+    "subCategory": "world_history",
+    "difficulty": "medium",
+    "question": "ما اسم القارة التي تضم أكبر عدد من الدول المستقلة في العالم؟",
     "options": [
-      "1945",
-      "1949",
-      "1953",
-      "1960"
+      "أفريقيا",
+      "آسيا",
+      "أوروبا",
+      "أمريكا الجنوبية"
     ],
-    "correctIndex": 1
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أفريقيا",
+      "افريقيا",
+      "إفريقيا"
+    ]
   },
   {
     "id": "q_0099",
     "category": "history",
-    "subCategory": "modern_history",
-    "difficulty": "medium",
-    "question": "في أي عام دخلت أول عملة ورقية أوروبية موحدة (اليورو) حيز التداول الفعلي؟",
+    "subCategory": "world_history",
+    "difficulty": "hard",
+    "question": "ما اسم المعاهدة التي أنهت الحرب العالمية الأولى عام 1919 م؟",
     "options": [
-      "1999",
-      "2000",
-      "2002",
-      "2005"
+      "معاهدة فرساي",
+      "معاهدة وستفاليا",
+      "معاهدة لوزان",
+      "معاهدة يالطا"
     ],
-    "correctIndex": 2
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "معاهدة فرساي",
+      "فرساي"
+    ]
   },
   {
     "id": "q_0100",
     "category": "history",
-    "subCategory": "modern_history",
-    "difficulty": "hard",
-    "question": "في أي عام افتُتح نفق المانش الرابط بين بريطانيا وفرنسا؟",
-    "options": [
-      "1988",
-      "1991",
-      "1994",
-      "1998"
-    ],
-    "correctIndex": 2
-  }, 
-  {
-    "id": "q_0101",
-    "category": "sports",
-    "subCategory": "football",
+    "subCategory": "world_history",
     "difficulty": "easy",
-    "question": "كم عدد لاعبي فريق كرة القدم داخل الملعب؟",
+    "question": "كم عدد السنوات في القرن الواحد؟ (رقم)",
     "options": [
-      "9",
+      "100",
+      "50",
       "10",
-      "11",
-      "12"
+      "1000"
     ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0102",
-    "category": "sports",
-    "subCategory": "football",
-    "difficulty": "easy",
-    "question": "كم دقيقة مدة شوطي مباراة كرة القدم الأساسيين؟",
-    "options": [
-      "60 دقيقة",
-      "80 دقيقة",
-      "90 دقيقة",
-      "100 دقيقة"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0103",
-    "category": "sports",
-    "subCategory": "football",
-    "difficulty": "medium",
-    "question": "ما أكثر منتخب فوزاً بكأس العالم؟",
-    "options": [
-      "ألمانيا",
-      "إيطاليا",
-      "البرازيل",
-      "الأرجنتين"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0104",
-    "category": "sports",
-    "subCategory": "football",
-    "difficulty": "medium",
-    "question": "في أي عام استضافت قطر كأس العالم؟",
-    "options": [
-      "2018",
-      "2020",
-      "2022",
-      "2024"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0105",
-    "category": "sports",
-    "subCategory": "football",
-    "difficulty": "easy",
-    "question": "ما اسم البطولة الأوروبية الأهم للأندية في كرة القدم؟",
-    "options": [
-      "الدوري الأوروبي",
-      "دوري أبطال أوروبا",
-      "كأس السوبر الأوروبي",
-      "دوري المؤتمر الأوروبي"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0106",
-    "category": "sports",
-    "subCategory": "football",
-    "difficulty": "medium",
-    "question": "ما النادي الأكثر تتويجاً بلقب دوري أبطال أوروبا؟",
-    "options": [
-      "إيه سي ميلان",
-      "بايرن ميونخ",
-      "ريال مدريد",
-      "ليفربول"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0107",
-    "category": "sports",
-    "subCategory": "football",
-    "difficulty": "hard",
-    "question": "في أي عام أُقيمت أول بطولة لكأس العالم لكرة القدم؟",
-    "options": [
-      "1926",
-      "1930",
-      "1934",
-      "1938"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0108",
-    "category": "sports",
-    "subCategory": "football",
-    "difficulty": "medium",
-    "question": "ما اسم الملعب التاريخي لنادي ريال مدريد في مدريد؟",
-    "options": [
-      "سانتياغو برنابيو",
-      "ميتروبوليتانو",
-      "فيسنتي كالديرون",
-      "دي ستيفانو"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0109",
-    "category": "sports",
-    "subCategory": "football",
-    "difficulty": "easy",
-    "question": "أي بطاقة تُشهر للاعب لطرده المباشر في كرة القدم؟",
-    "options": [
-      "البطاقة الصفراء",
-      "البطاقة الحمراء",
-      "البطاقة الخضراء",
-      "البطاقة الزرقاء"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0110",
-    "category": "sports",
-    "subCategory": "football",
-    "difficulty": "hard",
-    "question": "كم مرة توّج منتخب البرازيل بكأس العالم حتى عام 2022؟",
-    "options": [
-      "3 مرات",
-      "4 مرات",
-      "5 مرات",
-      "6 مرات"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0111",
-    "category": "sports",
-    "subCategory": "basketball",
-    "difficulty": "easy",
-    "question": "كم عدد لاعبي كل فريق داخل ملعب كرة السلة؟",
-    "options": [
-      "4",
-      "5",
-      "6",
-      "7"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0112",
-    "category": "sports",
-    "subCategory": "basketball",
-    "difficulty": "medium",
-    "question": "كم دقيقة مدة الربع الواحد في كرة السلة وفق نظام FIBA؟",
-    "options": [
-      "8 دقائق",
-      "10 دقائق",
-      "12 دقيقة",
-      "15 دقيقة"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0113",
-    "category": "sports",
-    "subCategory": "basketball",
-    "difficulty": "easy",
-    "question": "كم نقطة تُحتسب للرمية الحرة الناجحة في كرة السلة؟",
-    "options": [
-      "نقطة واحدة",
-      "نقطتان",
-      "3 نقاط",
-      "4 نقاط"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0114",
-    "category": "sports",
-    "subCategory": "basketball",
-    "difficulty": "medium",
-    "question": "كم نقطة تُحتسب للتسديدة الناجحة من خارج قوس الثلاث نقاط؟",
-    "options": [
-      "نقطتان",
-      "3 نقاط",
-      "4 نقاط",
-      "5 نقاط"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0115",
-    "category": "sports",
-    "subCategory": "basketball",
-    "difficulty": "hard",
-    "question": "كم عدد الأرباع الأساسية في مباراة كرة السلة؟",
-    "options": [
-      "ربعان",
-      "3 أرباع",
-      "4 أرباع",
-      "5 أرباع"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0116",
-    "category": "sports",
-    "subCategory": "basketball",
-    "difficulty": "medium",
-    "question": "ما اسم أشهر دوري احترافي لكرة السلة في أمريكا الشمالية؟",
-    "options": [
-      "NBA",
-      "EuroLeague",
-      "FIBA Cup",
-      "NCAA"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0117",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "easy",
-    "question": "في أي رياضة يُستخدم مصطلح «الضربة القاضية»؟",
-    "options": [
-      "المبارزة",
-      "الملاكمة",
-      "التنس",
-      "الجمباز"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0118",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "easy",
-    "question": "كم عدد نقاط الشوط العادي في التنس للفوز دون تعادل؟",
-    "options": [
-      "3",
-      "4",
-      "5",
-      "6"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0119",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "medium",
-    "question": "كم عدد لاعبي فريق كرة الطائرة داخل الملعب؟",
-    "options": [
-      "5",
-      "6",
-      "7",
-      "8"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0120",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "medium",
-    "question": "كم عدد لاعبي فريق كرة اليد داخل الملعب (شاملاً الحارس)؟",
-    "options": [
-      "5",
-      "6",
-      "7",
-      "8"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0121",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "medium",
-    "question": "ما اسم البطولات الأربع الكبرى في التنس؟",
-    "options": [
-      "غراند سلام (Grand Slam)",
-      "ماسترز 1000",
-      "كأس ديفيز",
-      "البطولة الختامية"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0122",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "hard",
-    "question": "كل كم سنة تُقام الألعاب الأولمبية الصيفية عادةً؟",
-    "options": [
-      "كل سنتين",
-      "كل 3 سنوات",
-      "كل 4 سنوات",
-      "كل 5 سنوات"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0123",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "hard",
-    "question": "في أي رياضة يُستخدم مضرب صغير وكرة بلاستيكية خفيفة على طاولة؟",
-    "options": [
-      "تنس الطاولة",
-      "الريشة الطائرة",
-      "الاسكواش",
-      "التنس الأرضي"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0124",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "medium",
-    "question": "ما اسم سباقات السيارات الأسرع والأشهر عالمياً؟",
-    "options": [
-      "فورمولا 1 (Formula 1)",
-      "موتو جي بي",
-      "رالي داكار",
-      "ناسكار"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0125",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "hard",
-    "question": "كم عدد ثقوب كرة الغولف القياسية غالباً؟",
-    "options": [
-      "216 ثقب",
-      "284 ثقب",
-      "336 ثقب",
-      "400 ثقب"
-    ],
-    "correctIndex": 2
-  }, 
-  {
-    "id": "q_0126",
-    "category": "sports",
-    "subCategory": "football",
-    "difficulty": "easy",
-    "question": "كم مدة كل شوط إضافي في كرة القدم؟",
-    "options": [
-      "10 دقائق",
-      "15 دقيقة",
-      "20 دقيقة",
-      "25 دقيقة"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0127",
-    "category": "sports",
-    "subCategory": "football",
-    "difficulty": "medium",
-    "question": "في أي عام فازت إسبانيا بأول كأس عالم في تاريخها؟",
-    "options": [
-      "2006",
-      "2010",
-      "2014",
-      "2018"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0128",
-    "category": "sports",
-    "subCategory": "football",
-    "difficulty": "medium",
-    "question": "كم عدد اللاعبين الذين يبدأون المباراة أساسياً لكل فريق في كرة القدم؟",
-    "options": [
-      "10 لاعبين",
-      "11 لاعباً",
-      "12 لاعباً",
-      "13 لاعباً"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0129",
-    "category": "sports",
-    "subCategory": "football",
-    "difficulty": "hard",
-    "question": "في أي عام فازت فرنسا بكأس العالم للمرة الثانية؟",
-    "options": [
-      "2010",
-      "2014",
-      "2018",
-      "2022"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0130",
-    "category": "sports",
-    "subCategory": "football",
-    "difficulty": "medium",
-    "question": "ما اسم البطولة القارية للمنتخبات في أمريكا الجنوبية؟",
-    "options": [
-      "كوبا أمريكا",
-      "كأس الكونكاكاف الذهبية",
-      "كأس الأمم الأوروبية",
-      "كأس القارات"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0131",
-    "category": "sports",
-    "subCategory": "football",
-    "difficulty": "hard",
-    "question": "في أي عام استضافت البرازيل كأس العالم للمرة الثانية؟",
-    "options": [
-      "1998",
-      "2006",
-      "2014",
-      "2018"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0132",
-    "category": "sports",
-    "subCategory": "football",
-    "difficulty": "medium",
-    "question": "ما اسم البطولة القارية للأندية في أمريكا الجنوبية؟",
-    "options": [
-      "كوبا ليبرتادوريس",
-      "كوبا سود أمريكانا",
-      "دوري أبطال الكونكاكاف",
-      "كأس العالم للأندية"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0133",
-    "category": "sports",
-    "subCategory": "football",
-    "difficulty": "easy",
-    "question": "من أي جزء من الجسم يُمنع لمس الكرة عمداً للاعب غير الحارس داخل اللعب؟",
-    "options": [
-      "الرأس",
-      "الصدر",
-      "الذراع أو اليد",
-      "الركبة"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0134",
-    "category": "sports",
-    "subCategory": "basketball",
-    "difficulty": "easy",
-    "question": "ما ارتفاع حلقة السلة القياسي عن سطح الأرض في كرة السلة؟",
-    "options": [
-      "2.75 متر",
-      "3.05 متر",
-      "3.25 متر",
-      "3.50 متر"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0135",
-    "category": "sports",
-    "subCategory": "basketball",
-    "difficulty": "medium",
-    "question": "كم عدد الأخطاء الشخصية التي تؤدي لإخراج اللاعب من المباراة في نظام FIBA؟",
-    "options": [
-      "4 أخطاء",
-      "5 أخطاء",
-      "6 أخطاء",
-      "7 أخطاء"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0136",
-    "category": "sports",
-    "subCategory": "basketball",
-    "difficulty": "hard",
-    "question": "كم ثانية تُمنح للفريق لمحاولة التسديد على السلة في الهجمة الواحدة وفق FIBA؟",
-    "options": [
-      "14 ثانية",
-      "20 ثانية",
-      "24 ثانية",
-      "30 ثانية"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0137",
-    "category": "sports",
-    "subCategory": "basketball",
-    "difficulty": "medium",
-    "question": "ما اسم البطولة القارية الأبرز لأندية كرة السلة في أوروبا؟",
-    "options": [
-      "NBA",
-      "EuroLeague",
-      "BCL",
-      "ABA League"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0138",
-    "category": "sports",
-    "subCategory": "basketball",
-    "difficulty": "easy",
-    "question": "كيف يُستأنف اللعب في بداية مباراة كرة السلة عادةً؟",
-    "options": [
-      "رمية تماس من المنتصف",
-      "كرة قفز في دائرة المنتصف",
-      "رمية حرة",
-      "ركلة بداية"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0139",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "easy",
-    "question": "كم عدد اللاعبين في كل فريق في لعبة شد الحبل القياسية؟",
-    "options": [
-      "6 لاعبين",
-      "8 لاعبين",
-      "10 لاعبين",
-      "12 لاعباً"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0140",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "medium",
-    "question": "في أي رياضة يُستخدم مصطلح «إيس» (Ace) عند تسجيل نقطة مباشرة من الإرسال؟",
-    "options": [
-      "التنس",
-      "السباحة",
-      "الجودو",
-      "الرماية"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0141",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "medium",
-    "question": "كم عدد النقاط المطلوبة للفوز بشوط عادي في كرة الطائرة (بفارق نقطتين)؟",
-    "options": [
-      "15 نقطة",
-      "21 نقطة",
-      "25 نقطة",
-      "30 نقطة"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0142",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "hard",
-    "question": "ما طول مسبح الأولمبياد القياسي؟",
-    "options": [
-      "25 متراً",
-      "50 متراً",
-      "75 متراً",
-      "100 متر"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0143",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "easy",
-    "question": "ما اسم سباق الجري لمسافة 42.195 كيلومتر تقريباً؟",
-    "options": [
-      "سباق التتابع",
-      "الماراثون",
-      "سباق الحواجز",
-      "سباق 10 آلاف متر"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0144",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "medium",
-    "question": "في أي رياضة قتالية تُمنح الأحزمة الملونة مثل الأسود؟",
-    "options": [
-      "الكاراتيه أو الجودو",
-      "المبارزة",
-      "التجديف",
-      "الرماية بالقوس"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0145",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "hard",
-    "question": "كم عدد الحلقات المتشابكة في شعار الألعاب الأولمبية؟",
-    "options": [
-      "4 حلقات",
-      "5 حلقات",
-      "6 حلقات",
-      "7 حلقات"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0146",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "medium",
-    "question": "ما اسم إحدى بطولات الغراند سلام الأربع التي تُقام على العشب؟",
-    "options": [
-      "ويمبلدون",
-      "رولان غاروس",
-      "أستراليا المفتوحة",
-      "أمريكا المفتوحة"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0147",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "hard",
-    "question": "على أي أرضية تُقام بطولة رولان غاروس للتنس؟",
-    "options": [
-      "العشبية",
-      "الترابية",
-      "الصلبة الداخلية",
-      "الخشبية"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "q_0148",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "medium",
-    "question": "كم عدد لاعبي فريق كرة الماء داخل الملعب (مع الحارس)؟",
-    "options": [
-      "5 لاعبين",
-      "6 لاعبين",
-      "7 لاعبين",
-      "8 لاعبين"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "q_0149",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "hard",
-    "question": "ما اسم سباق الدراجات الهوائية الأشهر في فرنسا؟",
-    "options": [
-      "طواف فرنسا (Tour de France)",
-      "طواف إيطاليا",
-      "طواف إسبانيا",
-      "باريس - نيس"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "q_0150",
-    "category": "sports",
-    "subCategory": "other_sports",
-    "difficulty": "medium",
-    "question": "كم عدد جولات مباراة الملاكمة الاحترافية الكاملة في معظم النزالات الكبرى؟",
-    "options": [
-      "8 جولات",
-      "10 جولات",
-      "12 جولة",
-      "15 جولة"
-    ],
-    "correctIndex": 2
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "100",
+      "مائة",
+      "مئة",
+      "100 سنة"
+    ]
   }
 ]
  
