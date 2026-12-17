@@ -23,6 +23,7 @@ jobs:
       - name: Configure Firebase Android plugin
         run: |
           python3 <<'PY'
+          import re
           from pathlib import Path
 
           settings = Path("android/settings.gradle.kts")
@@ -36,6 +37,14 @@ jobs:
 
           app_gradle = Path("android/app/build.gradle.kts")
           text = app_gradle.read_text()
+          text, replacements = re.subn(
+              r'applicationId\s*=\s*"[^"]+"',
+              'applicationId = "com.mohammadarour.questiongame"',
+              text,
+              count=1,
+          )
+          if replacements != 1:
+              raise SystemExit("Failed to set the Firebase Android package name")
           if 'id("com.google.gms.google-services")' not in text:
               text = text.replace(
                   'plugins {\n',
