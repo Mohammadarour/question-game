@@ -1,3 +1,5 @@
+import 'dart:async';
+import 'dart:math';
 import 'package:flutter/material.dart';
 import '../logic/anti_cheat_bot_logic.dart';
 import '../logic/game_round_logic.dart';
@@ -26,20 +28,30 @@ class GameRoundScreen extends StatefulWidget {
 
 class _GameRoundScreenState extends State<GameRoundScreen>
     with WidgetsBindingObserver {
+  Timer? _countdownTimer;
   final TextEditingController _fakeAnswerController = TextEditingController();
   String? _selectedOptionId;
   int? _lastSyncedRoundIndex;
   GamePhase? _lastSyncedPhase;
   bool _isSubmitting = false;
+  int _expiryHandledTimestamp = 0;
+  int _expiryInProgressTimestamp = 0;
 
   @override
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
+    _countdownTimer = Timer.periodic(
+      const Duration(seconds: 1),
+      (_) {
+        if (mounted) setState(() {});
+      },
+    );
   }
 
   @override
   void dispose() {
+    _countdownTimer?.cancel();
     WidgetsBinding.instance.removeObserver(this);
     _fakeAnswerController.dispose();
     super.dispose();
@@ -87,7 +99,8 @@ class _GameRoundScreenState extends State<GameRoundScreen>
 
   QuestionItem? _currentQuestion(RoomModel room) {
     if (widget.roundQuestions.isEmpty) return null;
-    final safeIndex = room.currentRoundIndex.clamp(0, widget.roundQuestions.length - 1);
+    final safeIndex =
+        room.currentRoundIndex.clamp(0, widget.roundQuestions.length - 1).toInt();
     return widget.roundQuestions[safeIndex];
   }
 
@@ -145,6 +158,8 @@ class _GameRoundScreenState extends State<GameRoundScreen>
         roomCode: widget.roomCode,
         phase: GamePhase.voting,
         currentQuestionId: question.id,
+        phaseEndTimestamp:
+            DateTime.now().millisecondsSinceEpoch + 30 * 1000,
       );
     } finally {
       if (mounted) setState(() => _isSubmitting = false);
@@ -172,7 +187,7 @@ class _GameRoundScreenState extends State<GameRoundScreen>
     if (_isSubmitting) return;
     setState(() => _isSubmitting = true);
     try {
-      final submissions = <PlayerFakeSubmission>[];
+      final submissions = <FakeSubmission>[];
       for (final player in room.activePlayers) {
         final fakeText = (player.currentFakeAnswer?.trim().isNotEmpty == true)
             ? player.currentFakeAnswer!.trim()
@@ -181,9 +196,10 @@ class _GameRoundScreenState extends State<GameRoundScreen>
                 correctAnswer: question.correctAnswer,
               );
         submissions.add(
-          PlayerFakeSubmission(
-            playerId: player.id,
-            fakeAnswer: fakeText,
+          FakeSubmission(
+            authorId: player.id,
+            authorName: player.nickname,
+            text: fakeText,
           ),
         );
       }
@@ -196,10 +212,19 @@ class _GameRoundScreenState extends State<GameRoundScreen>
         }
       }
 
-      final evaluation = GameRoundLogic.evaluateRound(
-        correctAnswerText: question.correctAnswer,
-        submissions: submissions,
+      final options = GameRoundLogic.buildVotingOptions(
+        correctAnswer: question.correctAnswer,
+        playerSubmissions: submissions,
+        fallbackFakes: question.fallbackFakes,
+        random: Random(_stableHash('${room.roomCode}:${question.id}')),
+      );
+      final evaluation = GameRoundLogic.evaluateVotes(
+        options: options,
         votesByPlayerId: votes,
+        playerNamesById: {
+          for (final player in room.activePlayers)
+            player.id: player.nickname,
+        },
       );
 
       final isFinalRound = (room.currentRoundIndex + 1) >= room.totalRounds;
@@ -220,7 +245,8 @@ class _GameRoundScreenState extends State<GameRoundScreen>
     try {
       final nextIndex = room.currentRoundIndex + 1;
       final nextQuestion = widget.roundQuestions.isNotEmpty
-          ? widget.roundQuestions[nextIndex.clamp(0, widget.roundQuestions.length - 1)]
+          ? widget.roundQuestions[
+              nextIndex.clamp(0, widget.roundQuestions.length - 1).toInt()]
           : null;
 
       await widget.roomService.updateRoundPhase(
@@ -228,9 +254,39 @@ class _GameRoundScreenState extends State<GameRoundScreen>
         phase: GamePhase.writing,
         currentRoundIndex: nextIndex,
         currentQuestionId: nextQuestion?.id,
+        phaseEndTimestamp:
+            DateTime.now().millisecondsSinceEpoch + 30 * 1000,
       );
     } finally {
       if (mounted) setState(() => _isSubmitting = false);
+    }
+  }
+
+  int _stableHash(String value) {
+    var hash = 0;
+    for (final codeUnit in value.codeUnits) {
+      hash = ((hash << 5) - hash + codeUnit) & 0x7fffffff;
+    }
+    return hash == 0 ? 1 : hash;
+  }
+
+  Future<void> _handleExpiredPhase(
+    RoomModel room,
+    QuestionItem question,
+  ) async {
+    try {
+      if (room.phase == GamePhase.writing) {
+        await _handleMoveToVoting(room, question);
+      } else if (room.phase == GamePhase.voting) {
+        await _handleEvaluateRound(room, question);
+      }
+      if (mounted) {
+        _expiryHandledTimestamp = room.phaseEndTimestamp;
+      }
+    } catch (_) {
+      if (mounted) {
+        _expiryInProgressTimestamp = 0;
+      }
     }
   }
 
@@ -263,6 +319,20 @@ class _GameRoundScreenState extends State<GameRoundScreen>
               );
             }
 
+            if (isHost &&
+                room.phaseEndTimestamp > 0 &&
+                DateTime.now().millisecondsSinceEpoch >=
+                    room.phaseEndTimestamp &&
+                _expiryHandledTimestamp != room.phaseEndTimestamp &&
+                _expiryInProgressTimestamp != room.phaseEndTimestamp &&
+                (room.phase == GamePhase.writing ||
+                    room.phase == GamePhase.voting)) {
+              _expiryInProgressTimestamp = room.phaseEndTimestamp;
+              WidgetsBinding.instance.addPostFrameCallback((_) {
+                if (mounted) _handleExpiredPhase(room, question);
+              });
+            }
+
             return SingleChildScrollView(
               padding: const EdgeInsets.all(16),
               child: Column(
@@ -290,6 +360,14 @@ class _GameRoundScreenState extends State<GameRoundScreen>
   }
 
   Widget _buildTopBar(RoomModel room, QuestionItem question, bool isSpectator) {
+    final remainingSeconds = room.phaseEndTimestamp == 0
+        ? 0
+        : ((room.phaseEndTimestamp -
+                    DateTime.now().millisecondsSinceEpoch) /
+                1000)
+            .ceil()
+            .clamp(0, 99);
+
     return Card(
       child: Padding(
         padding: const EdgeInsets.all(12),
@@ -298,6 +376,27 @@ class _GameRoundScreenState extends State<GameRoundScreen>
           children: [
             Text('الجولة ${room.currentRoundIndex + 1} / ${room.totalRounds}'),
             Text('المرحلة: ${room.phase.name}'),
+            if (room.phase == GamePhase.writing ||
+                room.phase == GamePhase.voting)
+              Container(
+                padding:
+                    const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                decoration: BoxDecoration(
+                  color: remainingSeconds <= 10
+                      ? Colors.red.shade50
+                      : Colors.indigo.shade50,
+                  borderRadius: BorderRadius.circular(20),
+                ),
+                child: Text(
+                  'الوقت: $remainingSeconds ث',
+                  style: TextStyle(
+                    color: remainingSeconds <= 10
+                        ? Colors.red
+                        : Colors.indigo,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+              ),
             Text(isSpectator ? 'مشاهد' : 'لاعب'),
           ],
         ),
@@ -345,6 +444,8 @@ class _GameRoundScreenState extends State<GameRoundScreen>
                           phase: GamePhase.writing,
                           currentRoundIndex: 0,
                           currentQuestionId: question.id,
+                          phaseEndTimestamp:
+                              DateTime.now().millisecondsSinceEpoch + 30 * 1000,
                         ),
                 child: const Text('بدء الجولة الأولى (كتابة الإجابات الوهمية)'),
               ),
@@ -408,9 +509,10 @@ class _GameRoundScreenState extends State<GameRoundScreen>
   ) {
     final submissions = room.activePlayers
         .map(
-          (p) => PlayerFakeSubmission(
-            playerId: p.id,
-            fakeAnswer: (p.currentFakeAnswer?.trim().isNotEmpty == true)
+          (p) => FakeSubmission(
+            authorId: p.id,
+            authorName: p.nickname,
+            text: (p.currentFakeAnswer?.trim().isNotEmpty == true)
                 ? p.currentFakeAnswer!.trim()
                 : AntiCheatBotLogic.generateBotFakeAnswer(
                     fallbackFakes: question.fallbackFakes,
@@ -420,9 +522,11 @@ class _GameRoundScreenState extends State<GameRoundScreen>
         )
         .toList();
 
-    final options = GameRoundLogic.buildShuffledOptions(
-      correctAnswerText: question.correctAnswer,
-      submissions: submissions,
+    final options = GameRoundLogic.buildVotingOptions(
+      correctAnswer: question.correctAnswer,
+      playerSubmissions: submissions,
+      fallbackFakes: question.fallbackFakes,
+      random: Random(_stableHash('${room.roomCode}:${question.id}')),
     );
 
     return Card(
@@ -438,7 +542,7 @@ class _GameRoundScreenState extends State<GameRoundScreen>
             const SizedBox(height: 10),
             ...options.map(
               (opt) => RadioListTile<String>(
-                value: opt.optionId,
+                value: opt.id,
                 groupValue: _selectedOptionId,
                 onChanged: isSpectator || _isSubmitting
                     ? null

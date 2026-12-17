@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "73554855981",
+    "firebase_url": "https://question-game-333ea-default-rtdb.firebaseio.com",
+    "project_id": "question-game-333ea",
+    "storage_bucket": "question-game-333ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:73554855981:android:62051942474c611ad790a4",
+        "android_client_info": {
+          "package_name": "com.mohammadarour.questiongame"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzXpxaqThgI-aoBP5AWCK1hfpPrJ-iPKo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

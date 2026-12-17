@@ -44,7 +44,7 @@ class QuestionItem {
 
       final safeIndex = rawOptions.isEmpty
           ? 0
-          : parsedIndex.clamp(0, rawOptions.length - 1);
+          : parsedIndex.clamp(0, rawOptions.length - 1).toInt();
 
       final correct = rawOptions.isNotEmpty
           ? rawOptions[safeIndex]
@@ -116,8 +116,9 @@ class QuestionLoaderService {
             : const []);
 
     final items = list
-        .whereType()
-        .map((e) => QuestionItem.fromJson(Map<String, dynamic>.from(e)))
+        .whereType<Map>()
+        .map((e) => Map<String, dynamic>.from(e))
+        .map(QuestionItem.fromJson)
         .where((q) => q.id.isNotEmpty && q.question.isNotEmpty && q.correctAnswer.isNotEmpty)
         .toList();
 

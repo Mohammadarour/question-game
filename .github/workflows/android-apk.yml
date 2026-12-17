@@ -1,0 +1,63 @@
+name: Build Android APK
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Generate Android project
+        run: flutter create --platforms=android --org com.mohammadarour --project-name question_game .
+
+      - name: Configure Firebase Android plugin
+        run: |
+          python3 <<'PY'
+          from pathlib import Path
+
+          settings = Path("android/settings.gradle.kts")
+          text = settings.read_text()
+          needle = '    id("org.jetbrains.kotlin.android") version "{{kotlinVersion}}" apply false\n'
+          if needle in text:
+              text = text.replace(
+                  needle,
+                  needle + '    id("com.google.gms.google-services") version "4.4.2" apply false\n',
+              )
+          else:
+              text = text.replace(
+                  '    id("org.jetbrains.kotlin.android")',
+                  '    id("com.google.gms.google-services") version "4.4.2" apply false\n    id("org.jetbrains.kotlin.android")',
+              )
+          settings.write_text(text)
+
+          app_gradle = Path("android/app/build.gradle.kts")
+          text = app_gradle.read_text()
+          needle = '    id("kotlin-android")\n'
+          text = text.replace(
+              needle,
+              needle + '    id("com.google.gms.google-services")\n',
+          )
+          app_gradle.write_text(text)
+          PY
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Build release APK
+        run: flutter build apk --release
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: question-game-apk
+          path: build/app/outputs/flutter-apk/app-release.apk

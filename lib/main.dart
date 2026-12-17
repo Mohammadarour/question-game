@@ -1,13 +1,21 @@
 import 'package:flutter/material.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'screens/game_round_screen.dart';
 import 'screens/lobby_screen.dart';
 import 'services/firebase_room_service.dart';
 import 'services/question_loader_service.dart';
 
 const String kQuestionsAssetPath = 'assets/questions/questions.json';
+bool kFirebaseInitialized = false;
 
-void main() {
+Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  try {
+    await Firebase.initializeApp();
+    kFirebaseInitialized = true;
+  } catch (_) {
+    kFirebaseInitialized = false;
+  }
   runApp(const KallikTriviaApp());
 }
 
@@ -16,6 +24,43 @@ class KallikTriviaApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (!kFirebaseInitialized) {
+      return MaterialApp(
+        debugShowCheckedModeBanner: false,
+        theme: ThemeData(
+          colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
+          useMaterial3: true,
+        ),
+        home: const Directionality(
+          textDirection: TextDirection.rtl,
+          child: Scaffold(
+            body: Center(
+              child: Padding(
+                padding: EdgeInsets.all(24),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Icon(Icons.cloud_off, size: 56),
+                    SizedBox(height: 16),
+                    Text(
+                      'Firebase غير جاهز',
+                      style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
+                      textAlign: TextAlign.center,
+                    ),
+                    SizedBox(height: 8),
+                    Text(
+                      'أضف إعدادات Firebase للمشروع ثم شغّل التطبيق مجدداً.',
+                      textAlign: TextAlign.center,
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ),
+      );
+    }
+
     return MaterialApp(
       title: 'Kallik Trivia',
       debugShowCheckedModeBanner: false,
