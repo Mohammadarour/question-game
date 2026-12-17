@@ -27,26 +27,23 @@ jobs:
 
           settings = Path("android/settings.gradle.kts")
           text = settings.read_text()
-          needle = '    id("org.jetbrains.kotlin.android") version "{{kotlinVersion}}" apply false\n'
-          if needle in text:
-              text = text.replace(
-                  needle,
-                  needle + '    id("com.google.gms.google-services") version "4.4.2" apply false\n',
-              )
-          else:
-              text = text.replace(
-                  '    id("org.jetbrains.kotlin.android")',
-                  '    id("com.google.gms.google-services") version "4.4.2" apply false\n    id("org.jetbrains.kotlin.android")',
-              )
+          settings_plugin = '    id("com.google.gms.google-services") version "4.4.2" apply false\n'
+          if 'id("com.google.gms.google-services")' not in text:
+              text = text.replace('plugins {\n', 'plugins {\n' + settings_plugin, 1)
+          if 'id("com.google.gms.google-services")' not in text:
+              raise SystemExit("Failed to configure Firebase Gradle plugin")
           settings.write_text(text)
 
           app_gradle = Path("android/app/build.gradle.kts")
           text = app_gradle.read_text()
-          needle = '    id("kotlin-android")\n'
-          text = text.replace(
-              needle,
-              needle + '    id("com.google.gms.google-services")\n',
-          )
+          if 'id("com.google.gms.google-services")' not in text:
+              text = text.replace(
+                  'plugins {\n',
+                  'plugins {\n    id("com.google.gms.google-services")\n',
+                  1,
+              )
+          if 'id("com.google.gms.google-services")' not in text:
+              raise SystemExit("Failed to apply Firebase Gradle plugin")
           app_gradle.write_text(text)
           PY
 

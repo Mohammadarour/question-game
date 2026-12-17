@@ -7,14 +7,26 @@ import 'services/question_loader_service.dart';
 
 const String kQuestionsAssetPath = 'assets/questions/questions.json';
 bool kFirebaseInitialized = false;
+String? kFirebaseInitializationError;
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   try {
-    await Firebase.initializeApp();
+    await Firebase.initializeApp(
+      options: const FirebaseOptions(
+        apiKey: 'AIzaSyBzXpxaqThgI-aoBP5AWCK1hfpPrJ-iPKo',
+        appId: '1:73554855981:android:62051942474c611ad790a4',
+        messagingSenderId: '73554855981',
+        projectId: 'question-game-333ea',
+        databaseURL:
+            'https://question-game-333ea-default-rtdb.firebaseio.com',
+        storageBucket: 'question-game-333ea.firebasestorage.app',
+      ),
+    );
     kFirebaseInitialized = true;
-  } catch (_) {
+  } catch (error) {
     kFirebaseInitialized = false;
+    kFirebaseInitializationError = error.toString();
   }
   runApp(const KallikTriviaApp());
 }
@@ -49,7 +61,7 @@ class KallikTriviaApp extends StatelessWidget {
                     ),
                     SizedBox(height: 8),
                     Text(
-                      'أضف إعدادات Firebase للمشروع ثم شغّل التطبيق مجدداً.',
+                      'تعذر تهيئة Firebase:\n$kFirebaseInitializationError',
                       textAlign: TextAlign.center,
                     ),
                   ],
