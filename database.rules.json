@@ -1,0 +1,35 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "rooms": {
+      "$roomCode": {
+        ".read": "auth != null",
+        ".write": "auth != null && !data.exists() && newData.child('host_id').val() == auth.uid && newData.child('participants').child(auth.uid).exists()",
+        "phase": {
+          ".write": "auth != null && auth.uid == root.child('rooms').child($roomCode).child('host_id').val()"
+        },
+        "current_round_index": {
+          ".write": "auth != null && auth.uid == root.child('rooms').child($roomCode).child('host_id').val()"
+        },
+        "current_question_id": {
+          ".write": "auth != null && auth.uid == root.child('rooms').child($roomCode).child('host_id').val()"
+        },
+        "phase_end_timestamp": {
+          ".write": "auth != null && auth.uid == root.child('rooms').child($roomCode).child('host_id').val()"
+        },
+        "active_category": {
+          ".write": "auth != null && auth.uid == root.child('rooms').child($roomCode).child('host_id').val()"
+        },
+        "active_sub_category": {
+          ".write": "auth != null && auth.uid == root.child('rooms').child($roomCode).child('host_id').val()"
+        },
+        "participants": {
+          "$playerId": {
+            ".write": "auth != null && (auth.uid == $playerId || auth.uid == root.child('rooms').child($roomCode).child('host_id').val())"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'screens/game_round_screen.dart';
 import 'screens/lobby_screen.dart';
@@ -23,6 +24,7 @@ Future<void> main() async {
         storageBucket: 'question-game-333ea.firebasestorage.app',
       ),
     );
+    await FirebaseAuth.instance.signInAnonymously();
     kFirebaseInitialized = true;
   } catch (error) {
     kFirebaseInitialized = false;
@@ -93,7 +95,7 @@ class RootFlowScreen extends StatefulWidget {
 }
 
 class _RootFlowScreenState extends State<RootFlowScreen> {
-  final String _currentUserId = 'user_${DateTime.now().millisecondsSinceEpoch}';
+  final String _currentUserId = FirebaseAuth.instance.currentUser!.uid;
   final FirebaseRoomService _roomService = FirebaseRoomService();
   final QuestionLoaderService _questionLoader = QuestionLoaderService();
 
