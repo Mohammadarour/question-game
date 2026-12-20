@@ -1,0 +1,40 @@
+name: Fix Questions JSON
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix-questions:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Debug files
+        run: |
+          pwd
+          ls -la
+          ls -la assets/questions || true
+
+      - name: Run fixer script
+        run: python fix_questions.py
+
+      - name: Commit changes if any
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add assets/questions/questions.json
+            git commit -m "Auto-fix Arabic digits and BiDi text in questions JSON"
+            git push origin HEAD:main
+          else
+            echo "No changes needed."
+          fi
