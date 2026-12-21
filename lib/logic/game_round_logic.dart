@@ -64,7 +64,7 @@ class RoundEvaluationResult {
 
 class GameRoundLogic {
   static const String correctAnswerWarning =
-     ' مبروك إجابتك صحيحة ، والآن اكتب إجابة أخرى للخداع ';
+      'مبروك لقد عثرت على الإجابة الصحيحة، والآن اكتب إجابة خاطئة كي تخدع أصدقاءك';
 
   static const String _arabicDigits = '٠١٢٣٤٥٦٧٨٩';
   static const String _persianDigits = '۰۱۲۳۴۵۶۷۸۹';
