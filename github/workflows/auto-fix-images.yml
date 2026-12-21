@@ -1,0 +1,96 @@
+name: Auto Fix Broken Images
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix-images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+
+      - name: Find and replace broken images
+        run: |
+          python3 - << 'EOF'
+          import json, re, time
+          from pathlib import Path
+          import requests
+
+          p = Path("assets/questions/questions.json")
+          data = json.loads(p.read_text(encoding="utf-8"))
+          UA = {"User-Agent": "QuestionGameBot/1.0 (https://github.com/Mohammadarour/question-game)"}
+          session = requests.Session()
+          session.headers.update(UA)
+
+          def check_url(url):
+              try:
+                  r = session.head(url, allow_redirects=True, timeout=15)
+                  return r.status_code == 200
+              except Exception:
+                  return False
+
+          def search_image(query):
+              # نبحث عن صورة في Wikimedia Commons باستخدام API
+              api = "https://commons.wikimedia.org/w/api.php"
+              params = {
+                  "action": "query",
+                  "format": "json",
+                  "generator": "search",
+                  "gsrsearch": query,
+                  "gsrnamespace": 6,
+                  "gsrlimit": 1,
+                  "prop": "imageinfo",
+                  "iiprop": "url",
+                  "iiurlwidth": 400,
+              }
+              try:
+                  r = session.get(api, params=params, timeout=20)
+                  res = r.json()
+                  pages = res.get("query", {}).get("pages", {})
+                  for page in pages.values():
+                      info = page.get("imageinfo", [{}])[0]
+                      return info.get("thumburl") or info.get("url")
+              except Exception:
+                  pass
+              return None
+
+          fixed_count = 0
+          for q in data:
+              url = q.get("imageUrl")
+              if not url:
+                  continue
+              if not check_url(url):
+                  name = q.get("acceptedAnswers", [""])[0] or q.get("subCategory", "person")
+                  print(f"Broken: {q['id']} -> searching for {name}")
+                  new_url = search_image(name)
+                  if new_url:
+                      q["imageUrl"] = new_url
+                      fixed_count += 1
+                      print(f"  Fixed: {new_url}")
+                  else:
+                      print(f"  Could not find replacement for {q['id']}")
+                  time.sleep(0.3)
+
+          if fixed_count > 0:
+              p.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+              print(f"Total fixed: {fixed_count}")
+          else:
+              print("No fixes applied.")
+          EOF
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add assets/questions/questions.json
+            git commit -m "Auto-fix broken image URLs"
+            git push origin HEAD:main
+          fi
