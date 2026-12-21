@@ -64,52 +64,175 @@ class RoundEvaluationResult {
 
 class GameRoundLogic {
   static const String correctAnswerWarning =
-      'مبروك لقد عثرت على الإجابة الصحيحة، والآن اكتب إجابة خاطئة كي تخدع أصدقاءك';
+     ' مبروك إجابتك صحيحة ، والآن اكتب إجابة أخرى للخداع ';
+
+  static const String _arabicDigits = '٠١٢٣٤٥٦٧٨٩';
+  static const String _persianDigits = '۰۱۲۳۴۵۶۷۸۹';
+
+  static const Map<String, String> _numberWords = {
+    'الاول': '1', 'اول': '1', 'واحد': '1', 'الواحدة': '1', 'واحدة': '1', 'واحده': '1',
+    'الثاني': '2', 'ثاني': '2', 'اثنان': '2', 'اثنين': '2', 'الثانية': '2', 'الثانيه': '2', 'اثنتين': '2',
+    'الثالث': '3', 'ثالث': '3', 'ثلاثة': '3', 'ثلاثه': '3', 'ثلاث': '3', 'الثالثة': '3', 'الثالثه': '3',
+    'الرابع': '4', 'رابع': '4', 'اربعة': '4', 'اربعه': '4', 'اربع': '4', 'الرابعة': '4', 'الرابعه': '4',
+    'الخامس': '5', 'خامس': '5', 'خمسة': '5', 'خمسه': '5', 'خمس': '5', 'الخامسة': '5', 'الخامسه': '5',
+    'السادس': '6', 'سادس': '6', 'ستة': '6', 'سته': '6', 'ست': '6', 'السادسة': '6', 'السادسه': '6',
+    'السابع': '7', 'سابع': '7', 'سبعة': '7', 'سبعه': '7', 'سبع': '7', 'السابعة': '7', 'السابعه': '7',
+    'الثامن': '8', 'ثامن': '8', 'ثمانية': '8', 'ثمانيه': '8', 'ثماني': '8', 'ثمان': '8',
+    'الثامنة': '8', 'الثامنه': '8', 'ثامنة': '8', 'ثامنه': '8',
+    'التاسع': '9', 'تاسع': '9', 'تسعة': '9', 'تسعه': '9', 'تسع': '9', 'التاسعة': '9', 'التاسعه': '9',
+    'العاشر': '10', 'عاشر': '10', 'عشرة': '10', 'عشره': '10', 'عشر': '10', 'العاشرة': '10', 'العاشره': '10',
+  };
+
+  static const Set<String> _fillerWords = {
+    'عام', 'سنه', 'السنه', 'في', 'يوم', 'شهر', 'بن', 'ابن', 'ابو', 'أبو',
+  };
 
   /// تطبيع النصوص للمقارنة ومنع تكرار الكذبات المتشابهة
   static String normalizeText(String input) {
     var text = input.trim().toLowerCase();
-    // إزالة التشكيل العربي
-    text = text.replaceAll(RegExp(r'[\u064B-\u065F\u0670]'), '');
-    // توحيد الألف والهمزات والتاء المربوطة والألف المقصورة
+
+    // 1) تحويل الأرقام العربية والفارسية إلى لاتينية
+    for (var i = 0; i < 10; i++) {
+      text = text.replaceAll(_arabicDigits[i], '$i');
+      text = text.replaceAll(_persianDigits[i], '$i');
+    }
+
+    // 2) إزالة التشكيل العربي والتطويل والمحارف الخفية
+    text = text.replaceAll(
+      RegExp(r'[\u064B-\u065F\u0670\u0640\u200e\u200f\u202a-\u202e\u2066-\u2069]'),
+      '',
+    );
+
+    // 3) توحيد الألف والهمزات والتاء المربوطة والألف المقصورة
     text = text
-        .replaceAll(RegExp(r'[إأآا]'), 'ا')
+        .replaceAll(RegExp(r'[أإآٱ]'), 'ا')
         .replaceAll('ى', 'ي')
         .replaceAll('ة', 'ه')
         .replaceAll('ؤ', 'و')
         .replaceAll('ئ', 'ي');
-    // إزالة المسافات الزائدة وعلامات الترقيم البسيطة
-    text = text.replaceAll(RegExp(r'[^\w\s\u0600-\u06FF]'), '');
+
+    // 4) إزالة علامات الترقيم والرموز
+    text = text.replaceAll(RegExp(r'[؟?!.,،:;()\[\]{}"\'\-_/\\]'), ' ');
     text = text.replaceAll(RegExp(r'\s+'), ' ').trim();
-    return text;
+
+    // 5) معالجة الاختصارات
+    text = text.replaceAll('هجريه', 'هجري');
+    text = text.replaceAll('ميلاديه', 'ميلادي');
+
+    // 6) تقسيم وتنظيف الكلمات
+    final rawTokens = text.split(RegExp(r'\s+')).where((t) => t.isNotEmpty).toList();
+    final cleaned = <String>[];
+
+    for (var token in rawTokens) {
+      if (_fillerWords.contains(token)) continue;
+
+      String mapped;
+      if (_numberWords.containsKey(token)) {
+        mapped = _numberWords[token]!;
+      } else if (token.startsWith('ال') && token.length > 2) {
+        final stripped = token.substring(2);
+        if (_fillerWords.contains(stripped)) continue;
+        mapped = _numberWords[stripped] ?? stripped;
+      } else {
+        mapped = token;
+      }
+
+      if (mapped.isNotEmpty) {
+        if (cleaned.isNotEmpty && cleaned.last == mapped) continue;
+        cleaned.add(mapped);
+      }
+    }
+
+    return cleaned.join(' ').trim();
   }
 
-  /// التحقق مما إذا كانت الإجابة المدخلة تطابق الإجابة الصحيحة
-  static bool isSameAsCorrectAnswer(String candidate, String correctAnswer) {
+  static String _compact(String s) => s.replaceAll(' ', '');
+
+  static List<String> _toAcceptedList(Object correctOrList) {
+    if (correctOrList is List) {
+      return correctOrList
+          .map((e) => e.toString().trim())
+          .where((e) => e.isNotEmpty)
+          .toList();
+    }
+    final single = correctOrList.toString().trim();
+    return single.isEmpty ? const [] : [single];
+  }
+
+  /// التحقق مما إذا كانت الإجابة المدخلة تطابق أي إجابة صحيحة مقبولة
+  static bool isSameAsCorrectAnswer(String candidate, Object correctAnswer) {
+    final acceptedList = _toAcceptedList(correctAnswer);
+    if (acceptedList.isEmpty) return false;
+
     final normCandidate = normalizeText(candidate);
-    final normCorrect = normalizeText(correctAnswer);
     if (normCandidate.isEmpty) return false;
-    return normCandidate == normCorrect;
+
+    final compactCandidate = _compact(normCandidate);
+    if (compactCandidate.isEmpty) return false;
+
+    final candidateTokens =
+        normCandidate.split(' ').where((e) => e.isNotEmpty).toSet();
+
+    for (final accepted in acceptedList) {
+      final normAccepted = normalizeText(accepted);
+      if (normAccepted.isEmpty) continue;
+
+      final compactAccepted = _compact(normAccepted);
+      if (compactAccepted.isEmpty) continue;
+
+      // 1) تطابق كامل أو بدون مسافات (عبدالرحمن = عبد الرحمن)
+      if (normCandidate == normAccepted || compactCandidate == compactAccepted) {
+        return true;
+      }
+
+      final acceptedTokens =
+          normAccepted.split(' ').where((e) => e.isNotEmpty).toSet();
+      if (acceptedTokens.isEmpty) continue;
+
+      // 2) تطابق جزئي ذكي (مثلاً "عبد الرحمن" مع "عبد الرحمن الداخل")
+      if (candidateTokens.containsAll(acceptedTokens)) return true;
+      if (acceptedTokens.containsAll(candidateTokens)) return true;
+    }
+
+    return false;
   }
 
   /// بناء قائمة خيارات التصويت (من 4 إلى 6 خيارات: 1 صحيح + 3 إلى 5 خاطئة)
   static List<VotingOption> buildVotingOptions({
-    required String correctAnswer,
+    required Object correctAnswer,
+    List<String> acceptedAnswers = const [],
     required List<FakeSubmission> playerSubmissions,
     required List<String> fallbackFakes,
     Random? random,
   }) {
     final rng = random ?? Random();
-    final normCorrect = normalizeText(correctAnswer);
 
-    // 1. دمج الكذبات المتشابهة مع استبعاد أي كذبة تطابق الإجابة الصحيحة
+    final acceptedList = <String>[
+      ..._toAcceptedList(correctAnswer),
+      ...acceptedAnswers.map((e) => e.trim()).where((e) => e.isNotEmpty),
+    ];
+
+    // إزالة التكرار في قائمة الإجابات المقبولة (حسب التطبيع)
+    final uniqueAccepted = <String>[];
+    final seenAcceptedNorm = <String>{};
+    for (final ans in acceptedList) {
+      final norm = normalizeText(ans);
+      if (norm.isEmpty || seenAcceptedNorm.contains(norm)) continue;
+      seenAcceptedNorm.add(norm);
+      uniqueAccepted.add(ans);
+    }
+
+    final displayCorrect =
+        uniqueAccepted.isNotEmpty ? uniqueAccepted.first : correctAnswer.toString().trim();
+
+    // 1. دمج الكذبات المتشابهة مع استبعاد أي كذبة تطابق أي إجابة صحيحة مقبولة
     final Map<String, List<FakeSubmission>> groupedFakes = {};
     for (final sub in playerSubmissions) {
       final cleanText = sub.text.trim();
       final normKey = normalizeText(cleanText);
-      if (cleanText.isEmpty || normKey.isEmpty || normKey == normCorrect) {
-        continue;
-      }
+      if (cleanText.isEmpty || normKey.isEmpty) continue;
+      if (isSameAsCorrectAnswer(cleanText, uniqueAccepted)) continue;
+
       groupedFakes.putIfAbsent(normKey, () => []).add(sub);
     }
 
@@ -137,7 +260,7 @@ class GameRoundLogic {
 
     // 2. إكمال الخيارات الخاطئة من fallbackFakes إذا كان العدد أقل من 3
     final usedNorms = <String>{
-      normCorrect,
+      ...uniqueAccepted.map(normalizeText),
       ...fakeOptions.map((o) => normalizeText(o.text)),
     };
 
@@ -149,6 +272,8 @@ class GameRoundLogic {
       if (cleanFb.isEmpty || normFb.isEmpty || usedNorms.contains(normFb)) {
         continue;
       }
+      if (isSameAsCorrectAnswer(cleanFb, uniqueAccepted)) continue;
+
       usedNorms.add(normFb);
       fakeOptions.add(
         VotingOption(
@@ -162,11 +287,11 @@ class GameRoundLogic {
       );
     }
 
-    // 3. إضافة الإجابة الصحيحة وخلط كل الخيارات (الناتج دائماً بين 4 و 6 خيارات)
+    // 3. إضافة الإجابة الصحيحة وخلط كل الخيارات
     final allOptions = <VotingOption>[
       VotingOption(
         id: 'correct_answer',
-        text: correctAnswer.trim(),
+        text: displayCorrect,
         isCorrect: true,
       ),
       ...fakeOptions,
@@ -177,8 +302,6 @@ class GameRoundLogic {
   }
 
   /// حساب النقاط وتفاصيل الخداع بعد انتهاء التصويت
-  /// votesByPlayerId: خريطة تربط معرّف اللاعب بمعرّف الخيار الذي صوّت له
-  /// playerNamesById: خريطة تربط معرّف اللاعب باسمه المستعار الحالي
   static RoundEvaluationResult evaluateVotes({
     required List<VotingOption> options,
     required Map<String, String> votesByPlayerId,
@@ -204,7 +327,6 @@ class GameRoundLogic {
       } else if (!chosenOption.isFallback && chosenOption.authorIds.isNotEmpty) {
         for (var i = 0; i < chosenOption.authorIds.length; i++) {
           final authorId = chosenOption.authorIds[i];
-          // منع احتساب نقطة خداع لنفس الكاتب إذا صوّت لكذبته
           if (authorId == voterId) continue;
 
           final authorName = i < chosenOption.authorNames.length
