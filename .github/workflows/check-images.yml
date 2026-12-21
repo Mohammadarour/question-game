@@ -1,0 +1,91 @@
+name: Check Question Images
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check-images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate image URLs
+        run: |
+          python3 - << 'EOF'
+          import json, re, urllib.parse, urllib.request
+          from pathlib import Path
+
+          path = Path("assets/questions/questions.json")
+          data = json.loads(path.read_text(encoding="utf-8").lstrip("\ufeff"))
+
+          urls = []
+          for q in data:
+              url = q.get("imageUrl")
+              if url and isinstance(url, str):
+                  urls.append((q.get("id", "unknown"), url.strip()))
+
+          print(f"Total image URLs: {len(urls)}")
+
+          # استخراج أسماء الملفات من روابط Special:FilePath
+          titles = {}
+          other_urls = []
+          for qid, u in urls:
+              m = re.search(r"Special:FilePath/([^?]+)", u)
+              if m:
+                  fname = urllib.parse.unquote(m.group(1))
+                  titles[qid] = f"File:{fname}"
+              else:
+                  other_urls.append((qid, u))
+
+          missing = []
+
+          # فحص عبر Wikimedia API على دفعات (50 عنوان لكل طلب)
+          keys = list(titles.keys())
+          for i in range(0, len(keys), 50):
+              chunk = keys[i:i+50]
+              batch_titles = "|".join(titles[k] for k in chunk)
+              api = (
+                  "https://commons.wikimedia.org/w/api.php?"
+                  "action=query&format=json&titles="
+                  + urllib.parse.quote(batch_titles)
+              )
+              req = urllib.request.Request(
+                  api,
+                  headers={"User-Agent": "QuestionGameChecker/1.0 (GitHub Actions)"}
+              )
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  res = json.loads(resp.read().decode("utf-8"))
+
+              pages = res.get("query", {}).get("pages", {})
+              missing_titles = {p.get("title") for p in pages.values() if "missing" in p}
+
+              for qid in chunk:
+                  if titles[qid] in missing_titles or not any(
+                      p.get("title") == titles[qid] for p in pages.values()
+                  ):
+                      missing.append((qid, urls_dict[qid] if False else titles[qid]))
+
+          # فحص الروابط اللي مو Special:FilePath مباشرة
+          for qid, u in other_urls:
+              try:
+                  req = urllib.request.Request(
+                      u, method="HEAD",
+                      headers={"User-Agent": "QuestionGameChecker/1.0"}
+                  )
+                  with urllib.request.urlopen(req, timeout=20) as r:
+                      if r.status >= 400:
+                          missing.append((qid, u))
+              except Exception:
+                  missing.append((qid, u))
+
+          if missing:
+              print(f"\n❌ Missing/broken images ({len(missing)}):")
+              for qid, title in missing:
+                  print(f"  - {qid}: {title}")
+          else:
+              print("\n✅ All image URLs are valid!")
+          EOF
