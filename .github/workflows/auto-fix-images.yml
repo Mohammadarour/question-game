@@ -1,0 +1,186 @@
+name: Auto Fix Broken Images
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix-images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+
+      - name: Fix personality images via Wikipedia API
+        run: |
+          python3 - << 'EOF'
+          import json, re, time
+          from pathlib import Path
+          import requests
+
+          p = Path("assets/questions/questions.json")
+          data = json.loads(p.read_text(encoding="utf-8"))
+          session = requests.Session()
+          session.headers.update({
+              "User-Agent": "QuestionGameImageFixer/1.0 (https://github.com/Mohammadarour/question-game)"
+          })
+
+          def is_arabic(s):
+              return bool(re.search(r'[\u0600-\u06FF]', s))
+
+          def is_latin(s):
+              return bool(re.search(r'[A-Za-z]', s))
+
+          def resolve_title(title, norm_map, redir_map):
+              t = norm_map.get(title, title)
+              return redir_map.get(t, t)
+
+          def batch_pageimages(host, titles_dict):
+              results = {}
+              items = list(titles_dict.items())
+              for i in range(0, len(items), 20):
+                  chunk = items[i:i+20]
+                  titles_joined = "|".join(t for _, t in chunk)
+                  params = {
+                      "action": "query",
+                      "format": "json",
+                      "prop": "pageimages",
+                      "piprop": "thumbnail",
+                      "pithumbsize": 400,
+                      "redirects": 1,
+                      "titles": titles_joined,
+                  }
+                  try:
+                      r = session.post(f"https://{host}/w/api.php", data=params, timeout=30)
+                      res = r.json()
+                  except Exception as e:
+                      print(f"API error on {host}: {e}")
+                      time.sleep(1)
+                      continue
+
+                  q = res.get("query", {})
+                  norm_map = {n["from"]: n["to"] for n in q.get("normalized", [])}
+                  redir_map = {rr["from"]: rr["to"] for rr in q.get("redirects", [])}
+                  pages = q.get("pages", {})
+
+                  for qid, original_title in chunk:
+                      resolved = resolve_title(original_title, norm_map, redir_map)
+                      page = pages.get(str(resolved)) or next((pg for pg in pages.values() if pg.get("title") == resolved), None)
+                      if page and "thumbnail" in page:
+                          results[qid] = page["thumbnail"]["source"]
+              return results
+
+          # جمع الشخصيات وتحديد اسم عربي وإنجليزي لكل سؤال
+          ar_map = {}
+          en_map = {}
+          fallback_search = []
+
+          for q in data:
+              if q.get("category") != "personalities":
+                  continue
+              qid = q.get("id")
+              accepted = q.get("acceptedAnswers", [])
+              options = q.get("options", [])
+
+              # الاسم العربي: أول عنصر فيه حروف عربية
+              ar_name = next((a for a in accepted if is_arabic(a)), None)
+              if not ar_name:
+                  ar_name = next((o for o in options if is_arabic(o)), None)
+              if not ar_name:
+                  ar_name = q.get("question", "")
+
+              # الاسم الإنجليزي: أطول عنصر فيه حروف لاتينية
+              en_candidates = [a for a in accepted if is_latin(a)]
+              en_name = max(en_candidates, key=len) if en_candidates else None
+
+              if ar_name:
+                  ar_map[qid] = ar_name
+              if en_name:
+                  en_map[qid] = en_name
+              fallback_search.append((qid, ar_name, en_name))
+
+          print(f"Personalities count: {len(fallback_search)}")
+
+          found = {}
+          # 1) ويكيبيديا العربية
+          found.update(batch_pageimages("ar.wikipedia.org", ar_map))
+          print(f"Found via Arabic Wikipedia: {len(found)}")
+
+          # 2) ويكيبيديا الإنجليزية للباقي
+          remaining_en = {qid: t for qid, t in en_map.items() if qid not in found}
+          if remaining_en:
+              found.update(batch_pageimages("en.wikipedia.org", remaining_en))
+              print(f"Total found after English Wikipedia: {len(found)}")
+
+          # 3) بحث احتياطي لأي شخصية لسا ما إلها صورة
+          missing_ids = [qid for qid, _, _ in fallback_search if qid not in found]
+          for qid in missing_ids:
+              _, ar_name, en_name = next(x for x in fallback_search if x[0] == qid)
+              for host, query in [("en.wikipedia.org", en_name or ar_name), ("ar.wikipedia.org", ar_name or en_name)]:
+                  if not query:
+                      continue
+                  try:
+                      params = {
+                          "action": "query",
+                          "format": "json",
+                          "list": "search",
+                          "srsearch": query,
+                          "srlimit": 1,
+                      }
+                      r = session.get(f"https://{host}/w/api.php", params=params, timeout=20)
+                      sr = r.json().get("query", {}).get("search", [])
+                      if sr:
+                          best_title = sr[0]["title"]
+                          thumb_res = batch_pageimages(host, {qid: best_title})
+                          if qid in thumb_res:
+                              found[qid] = thumb_res[qid]
+                              print(f"Search fallback found {qid}: {best_title}")
+                              break
+                  except Exception as e:
+                      print(f"Search error {qid}: {e}")
+                  time.sleep(0.4)
+
+          updated = 0
+          not_found = []
+
+          for q in data:
+              if q.get("category") != "personalities":
+                  continue
+              qid = q.get("id")
+              if qid in found:
+                  new_url = found[qid]
+                  if q.get("imageUrl") != new_url:
+                      q["imageUrl"] = new_url
+                      updated += 1
+              else:
+                  not_found.append(qid)
+
+          if updated > 0:
+              p.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+              print(f"✅ Updated {updated} image URLs.")
+          else:
+              print("No URLs updated.")
+
+          if not_found:
+              print(f"\n⚠️ Still without image ({len(not_found)}): {', '.join(not_found)}")
+          else:
+              print("\n🎉 All personality questions have verified images!")
+          EOF
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add assets/questions/questions.json
+            git commit -m "Auto-fix personality image URLs via Wikipedia API"
+            git push origin HEAD:main
+            echo "Committed updates."
+          else
+            echo "No changes to commit."
+          fi
