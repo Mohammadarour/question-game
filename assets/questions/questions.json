@@ -3750,1606 +3750,3103 @@
       "اثنتا عشرة",
       "12 جولة"
     ]
-}, 
-{
-  "id": "p_001",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lionel_Messi_20180626.jpg?width=400",
-  "options": ["ليونيل ميسي", "كريستيانو رونالدو", "نيمار", "كيليان مبابي"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["ليونيل ميسي", "ميسي", "Lionel Messi", "Messi"]
-},
-{
-  "id": "p_002",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Cristiano_Ronaldo_2018.jpg?width=400",
-  "options": ["كريستيانو رونالدو", "ليونيل ميسي", "لوكا مودريتش", "روبرت ليفاندوفسكي"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["كريستيانو رونالدو", "رونالدو", "كريستيانو", "Cristiano Ronaldo", "Ronaldo"]
-},
-{
-  "id": "p_003",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohamed_Salah_2018.jpg?width=400",
-  "options": ["محمد صلاح", "محمد أبو تريكة", "أحمد حسن", "عمر مرموش"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["محمد صلاح", "صلاح", "Mo Salah", "Mohamed Salah", "Salah"]
-},
-{
-  "id": "p_004",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Neymar_Jr._2018.jpg?width=400",
-  "options": ["نيمار", "رونالدينيو", "ريتشارليسون", "فينيسيوس جونيور"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["نيمار", "نيمار جونيور", "Neymar", "Neymar Jr"]
-},
-{
-  "id": "p_005",
-  "category": "personalities",
-  "subCategory": "basketball",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Jordan_in_2014.jpg?width=400",
-  "options": ["مايكل جوردان", "كوبي براينت", "ليبرون جيمس", "شاكيل أونيل"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["مايكل جوردان", "جوردان", "Michael Jordan", "Jordan"]
-},
-{
-  "id": "p_006",
-  "category": "personalities",
-  "subCategory": "science",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Einstein_Head.jpg?width=400",
-  "options": ["ألبرت أينشتاين", "إسحاق نيوتن", "نيكولا تسلا", "ستيفن هوكينغ"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["ألبرت أينشتاين", "اينشتاين", "أينشتاين", "Einstein", "Albert Einstein"]
-},
-{
-  "id": "p_007",
-  "category": "personalities",
-  "subCategory": "technology",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Steve_Jobs_Headshot_2010-CROP_(cropped_2).jpg?width=400",
-  "options": ["ستيف جوبز", "بيل غيتس", "إيلون ماسك", "مارك زوكربيرغ"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["ستيف جوبز", "جوبز", "Steve Jobs", "Jobs"]
-},
-{
-  "id": "p_008",
-  "category": "personalities",
-  "subCategory": "basketball",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kobe_Bryant_2014.jpg?width=400",
-  "options": ["كوبي براينت", "مايكل جوردان", "ليبرون جيمس", "كيفن دورانت"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["كوبي براينت", "كوبي", "Kobe Bryant", "Kobe"]
-},
-{
-  "id": "p_009",
-  "category": "personalities",
-  "subCategory": "basketball",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/LeBron_James_2018.jpg?width=400",
-  "options": ["ليبرون جيمس", "مايكل جوردان", "كوبي براينت", "ستيفن كاري"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["ليبرون جيمس", "ليبرون", "LeBron James", "LeBron"]
-},
-{
-  "id": "p_010",
-  "category": "personalities",
-  "subCategory": "technology",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bill_Gates_2017_(cropped).jpg?width=400",
-  "options": ["بيل غيتس", "ستيف جوبز", "إيلون ماسك", "جيف بيزوس"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["بيل غيتس", "غيتس", "Bill Gates", "Gates"]
-},
-{
-  "id": "p_011",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kylian_Mbapp%C3%A9_2018.jpg?width=400",
-  "options": ["كيليان مبابي", "أنطوان غريزمان", "عثمان ديمبيلي", "كريم بنزيما"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["كيليان مبابي", "مبابي", "Kylian Mbappe", "Mbappe", "Mbappé"]
-},
-{
-  "id": "p_012",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Lewandowski_2018.jpg?width=400",
-  "options": ["روبرت ليفاندوفسكي", "لوكا مودريتش", "توماس مولر", "مانويل نوير"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["روبرت ليفاندوفسكي", "ليفاندوفسكي", "Robert Lewandowski", "Lewandowski"]
-},
-{
-  "id": "p_013",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Luka_Modri%C4%87_2018.jpg?width=400",
-  "options": ["لوكا مودريتش", "إيفان راكيتيتش", "ماتيو كوفاتشيتش", "دافور سوكر"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["لوكا مودريتش", "مودريتش", "Luka Modric", "Modric", "Modrić"]
-},
-{
-  "id": "p_014",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Karim_Benzema_2018.jpg?width=400",
-  "options": ["كريم بنزيما", "تييري هنري", "زين الدين زيدان", "فلوران مالودا"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["كريم بنزيما", "بنزيما", "Karim Benzema", "Benzema"]
-},
-{
-  "id": "p_015",
-  "category": "personalities",
-  "subCategory": "technology",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Elon_Musk_Royal_Society_(crop2).jpg?width=400",
-  "options": ["إيلون ماسك", "بيل غيتس", "جيف بيزوس", "مارك زوكربيرغ"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["إيلون ماسك", "ايلون ماسك", "ماسك", "Elon Musk", "Musk"]
-},
-{
-  "id": "p_016",
-  "category": "personalities",
-  "subCategory": "technology",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Zuckerberg_F8_2019_Keynote_(32830578717)_(cropped).jpg?width=400",
-  "options": ["مارك زوكربيرغ", "إيلون ماسك", "بيل غيتس", "جاك دورسي"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["مارك زوكربيرغ", "زوكربيرغ", "Mark Zuckerberg", "Zuckerberg"]
-},
-{
-  "id": "p_017",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ronaldinho_2019.jpg?width=400",
-  "options": ["رونالدينيو", "ريفالدو", "كاكا", "رونالدو الظاهرة"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["رونالدينيو", "Ronaldinho"]
-},
-{
-  "id": "p_018",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zlatan_Ibrahimovi%C4%87_2018.jpg?width=400",
-  "options": ["زلاتان إبراهيموفيتش", "هنريك لارسون", "ألفريدو موريل", "ألكسندر إيزاك"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["زلاتان إبراهيموفيتش", "زلاتان", "Zlatan Ibrahimovic", "Ibrahimovic"]
-},
-{
-  "id": "p_019",
-  "category": "personalities",
-  "subCategory": "basketball",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephen_Curry_2016.jpg?width=400",
-  "options": ["ستيفن كاري", "كيلي تومسون", "درايموند غرين", "كيفن دورانت"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["ستيفن كاري", "كاري", "Stephen Curry", "Curry"]
-},
-{
-  "id": "p_020",
-  "category": "personalities",
-  "subCategory": "science",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephen_Hawking.StarChild.jpg?width=400",
-  "options": ["ستيفن هوكينغ", "ألبرت أينشتاين", "ريتشارد فاينمان", "نيلز بور"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["ستيفن هوكينغ", "هوكينغ", "Stephen Hawking", "Hawking"]
-},
-{
-  "id": "p_021",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Xavi_Hernandez_2012.jpg?width=400",
-  "options": ["تشافي هيرنانديز", "أندريس إنييستا", "سيرجيو بوسكيتس", "سيسك فابريغاس"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["تشافي هيرنانديز", "تشافي", "Xavi", "Xavi Hernandez"]
-},
-{
-  "id": "p_022",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9s_Iniesta_2018.jpg?width=400",
-  "options": ["أندريس إنييستا", "تشافي هيرنانديز", "دافيد فيا", "فرناندو توريس"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["أندريس إنييستا", "إنييستا", "انييستا", "Andres Iniesta", "Iniesta"]
-},
-{
-  "id": "p_023",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Iker_Casillas_2012.jpg?width=400",
-  "options": ["إيكر كاسياس", "فيكتور فالديس", "بيبي رينا", "دافيد دي خيا"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["إيكر كاسياس", "كاسياس", "Iker Casillas", "Casillas"]
-},
-{
-  "id": "p_024",
-  "category": "personalities",
-  "subCategory": "science",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nikola_Tesla%2C_with_his_equipment%2C_Colorado_Springs%2C_December_1899.jpg?width=400",
-  "options": ["نيكولا تسلا", "توماس إديسون", "أليساندرو فولتا", "مايكل فاراداي"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["نيكولا تسلا", "تسلا", "Nikola Tesla", "Tesla"]
-},
-{
-  "id": "p_025",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diego_Maradona_2012.jpg?width=400",
-  "options": ["دييغو مارادونا", "ليونيل ميسي", "غابرييل باتيستوتا", "خوان رومان ريكيلمي"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["دييغو مارادونا", "مارادونا", "Diego Maradona", "Maradona"]
-}, 
-{
-  "id": "p_026",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom_Cruise_by_Gage_Skidmore_2.jpg?width=400",
-  "options": ["توم كروز", "براد بيت", "جوني ديب", "ويل سميث"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["توم كروز", "كروز", "Tom Cruise", "Cruise"]
-},
-{
-  "id": "p_027",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonardo_DiCaprio_2014.jpg?width=400",
-  "options": ["ليوناردو دي كابريو", "براد بيت", "مات ديمون", "جوني ديب"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["ليوناردو دي كابريو", "دي كابريو", "ليوناردو", "Leonardo DiCaprio", "DiCaprio"]
-},
-{
-  "id": "p_028",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jackie_Chan_2019_by_Glenn_Francis.jpg?width=400",
-  "options": ["جاكي شان", "بروس لي", "جيت لي", "دوني ين"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["جاكي شان", "شان", "Jackie Chan"]
-},
-{
-  "id": "p_029",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rowan_Atkinson_2011.jpg?width=400",
-  "options": ["روان أتكينسون", "هيو غرانت", "كولين فيرث", "بن ستيلر"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["روان أتكينسون", "أتكينسون", "Rowan Atkinson"]
-},
-{
-  "id": "p_030",
-  "category": "personalities",
-  "subCategory": "athletics",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Usain_Bolt_2013.jpg?width=400",
-  "options": ["يوسين بولت", "كارل لويس", "تيسون غاي", "جاستن غاتلين"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["يوسين بولت", "بولت", "Usain Bolt", "Bolt"]
-},
-{
-  "id": "p_031",
-  "category": "personalities",
-  "subCategory": "tennis",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Roger_Federer_2012.jpg?width=400",
-  "options": ["روجر فيدرر", "رافاييل نادال", "نوفاك ديوكوفيتش", "أندي موراي"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["روجر فيدرر", "فيدرر", "Roger Federer", "Federer"]
-},
-{
-  "id": "p_032",
-  "category": "personalities",
-  "subCategory": "tennis",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rafael_Nadal_2011.jpg?width=400",
-  "options": ["رافاييل نادال", "روجر فيدرر", "نوفاك ديوكوفيتش", "ستان فافرينكا"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["رافاييل نادال", "نادال", "Rafael Nadal", "Nadal"]
-},
-{
-  "id": "p_033",
-  "category": "personalities",
-  "subCategory": "tennis",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Serena_Williams_2013.jpg?width=400",
-  "options": ["سيرينا ويليامز", "ماريا شارابوفا", "فينوس ويليامز", "سيمونا هاليب"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["سيرينا ويليامز", "سيرينا", "Serena Williams"]
-},
-{
-  "id": "p_034",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruce_Lee_1973.jpg?width=400",
-  "options": ["بروس لي", "جاكي شان", "جيت لي", "إيب مان"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["بروس لي", "بروس", "Bruce Lee"]
-},
-{
-  "id": "p_035",
-  "category": "personalities",
-  "subCategory": "boxing",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Muhammad_Ali_NYWTS.jpg?width=400",
-  "options": ["محمد علي كلاي", "مايك تايسون", "جو فريزر", "فلويد مايويذر"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["محمد علي كلاي", "محمد علي", "علي كلاي", "Muhammad Ali", "Cassius Clay"]
-},
-{
-  "id": "p_036",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Zinedine_Zidane_2014.jpg?width=400",
-  "options": ["زين الدين زيدان", "تييري هنري", "ميشيل بلاتيني", "باتريك فييرا"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["زين الدين زيدان", "زيدان", "Zinedine Zidane", "Zidane"]
-},
-{
-  "id": "p_037",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Thierry_Henry_2012.jpg?width=400",
-  "options": ["تييري هنري", "دافيد تريزيغيه", "روبرت بيريس", "نيكولا أنيلكا"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["تييري هنري", "هنري", "Thierry Henry", "Henry"]
-},
-{
-  "id": "p_038",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Didier_Drogba_2012.jpg?width=400",
-  "options": ["ديدييه دروغبا", "صامويل إيتو", "يايا توريه", "نيكولا بيبي"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["ديدييه دروغبا", "دروغبا", "Didier Drogba", "Drogba"]
-},
-{
-  "id": "p_039",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dwayne_Johnson_2014_(cropped).jpg?width=400",
-  "options": ["دوين جونسون", "جون سينا", "فين ديزل", "أرنولد شوارزنيغر"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["دوين جونسون", "الصخرة", "ذا روك", "Dwayne Johnson", "The Rock"]
-},
-{
-  "id": "p_040",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Downey_Jr_2014_Comic_Con_(cropped).jpg?width=400",
-  "options": ["روبرت داوني جونيور", "كريس إيفانز", "كريس همسوورث", "مارك رافالو"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["روبرت داوني جونيور", "روبرت داوني", "Robert Downey Jr", "Iron Man"]
-},
-{
-  "id": "p_041",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Emma_Watson_2013.jpg?width=400",
-  "options": ["إيما واتسون", "إيما ستون", "كيرا نايتلي", "ناتالي بورتمان"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["إيما واتسون", "واتسون", "Emma Watson"]
-},
-{
-  "id": "p_042",
-  "category": "personalities",
-  "subCategory": "music",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shakira_2012.jpg?width=400",
-  "options": ["شاكيرا", "جينيفر لوبيز", "إنريكي إغليسياس", "ريكي مارتن"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["شاكيرا", "Shakira"]
-},
-{
-  "id": "p_043",
-  "category": "personalities",
-  "subCategory": "music",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Taylor_Swift_2019.jpg?width=400",
-  "options": ["تايلور سويفت", "أريانا غراندي", "سيلينا غوميز", "بيلي إيليش"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["تايلور سويفت", "تايلور", "Taylor Swift"]
-},
-{
-  "id": "p_044",
-  "category": "personalities",
-  "subCategory": "music",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Jackson_1988.jpg?width=400",
-  "options": ["مايكل جاكسون", "إلفيس بريسلي", "برينس", "فريدي ميركوري"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["مايكل جاكسون", "جاكسون", "Michael Jackson"]
-},
-{
-  "id": "p_045",
-  "category": "personalities",
-  "subCategory": "music",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Freddie_Mercury_1977.jpg?width=400",
-  "options": ["فريدي ميركوري", "جون لينون", "ديفيد بوي", "ميك جاغر"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["فريدي ميركوري", "ميركوري", "Freddie Mercury"]
-},
-{
-  "id": "p_046",
-  "category": "personalities",
-  "subCategory": "science",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie_Curie_c._1920s.jpg?width=400",
-  "options": ["ماري كوري", "روزاليند فرانكلين", "ليز مايتنر", "أدا لوفلايس"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["ماري كوري", "كوري", "Marie Curie"]
-},
-{
-  "id": "p_047",
-  "category": "personalities",
-  "subCategory": "science",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Edison2.jpg?width=400",
-  "options": ["توماس إديسون", "نيكولا تسلا", "ألكسندر غراهام بيل", "جورج وستنغهاوس"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["توماس إديسون", "اديسون", "إديسون", "Thomas Edison", "Edison"]
-},
-{
-  "id": "p_048",
-  "category": "personalities",
-  "subCategory": "science",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Neil_Armstrong_pose.jpg?width=400",
-  "options": ["نيل أرمسترونغ", "باز ألدرين", "يوري غاغارين", "مايكل كولينز"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["نيل أرمسترونغ", "أرمسترونغ", "ارمسترونغ", "Neil Armstrong", "Armstrong"]
-},
-{
-  "id": "p_049",
-  "category": "personalities",
-  "subCategory": "racing",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Michael_Schumacher_2010.jpg?width=400",
-  "options": ["مايكل شوماخر", "لويس هاميلتون", "سباستيان فيتل", "فرناندو ألونسو"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["مايكل شوماخر", "شوماخر", "Michael Schumacher", "Schumacher"]
-},
-{
-  "id": "p_050",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charlie_Chaplin_portrait.jpg?width=400",
-  "options": ["تشارلي شابلن", "باستر كيتون", "ستان لوريل", "ستيف هارفي"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["تشارلي شابلن", "شابلن", "Charlie Chaplin", "Chaplin"]
-}, 
-{
-  "id": "p_051",
-  "category": "personalities",
-  "subCategory": "politics",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Official_portrait_of_Barack_Obama.jpg?width=400",
-  "options": ["باراك أوباما", "دونالد ترامب", "جو بايدن", "بيل كلينتون"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["باراك أوباما", "أوباما", "Obama", "Barack Obama"]
-},
-{
-  "id": "p_052",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pele_Con_74_(cropped).jpg?width=400",
-  "options": ["بيليه", "دييغو مارادونا", "رونالدو", "زيكو"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["بيليه", "Pelé", "Pele"]
-},
-{
-  "id": "p_053",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Beckham_Nov_2014.jpg?width=400",
-  "options": ["ديفيد بيكهام", "ستيفن جيرارد", "فرانك لامبارد", "واين روني"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["ديفيد بيكهام", "بيكهام", "David Beckham", "Beckham"]
-},
-{
-  "id": "p_054",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Brad_Pitt_2019_by_Glenn_Francis.jpg?width=400",
-  "options": ["براد بيت", "جوني ديب", "توم كروز", "مات ديمون"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["براد بيت", "بيت", "Brad Pitt", "Pitt"]
-},
-{
-  "id": "p_055",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Johnny_Depp_2020.jpg?width=400",
-  "options": ["جوني ديب", "براد بيت", "روبرت داوني جونيور", "أورلاندو بلوم"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["جوني ديب", "ديب", "Johnny Depp", "Depp"]
-},
-{
-  "id": "p_056",
-  "category": "personalities",
-  "subCategory": "music",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Adele_2016.jpg?width=400",
-  "options": ["أديل", "تايلور سويفت", "بيونسيه", "ريهانا"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["أديل", "Adele"]
-},
-{
-  "id": "p_057",
-  "category": "personalities",
-  "subCategory": "royalty",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen_Elizabeth_II_in_March_2015.jpg?width=400",
-  "options": ["الملكة إليزابيث الثانية", "الأميرة ديانا", "الملكة فيكتوريا", "الملكة رانيا"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الملكة إليزابيث الثانية", "إليزابيث الثانية", "إليزابيث", "Elizabeth II", "Queen Elizabeth"]
-},
-{
-  "id": "p_058",
-  "category": "personalities",
-  "subCategory": "business",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Walt_Disney_1946.JPG?width=400",
-  "options": ["والت ديزني", "ستيف جوبز", "تشارلي شابلن", "هنري فورد"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["والت ديزني", "ديزني", "Walt Disney", "Disney"]
-},
-{
-  "id": "p_059",
-  "category": "personalities",
-  "subCategory": "music",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Rihanna_Fenty_2018.png?width=400",
-  "options": ["ريهانا", "بيونسيه", "نيكي ميناج", "جينيفر لوبيز"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["ريهانا", "ريانا", "Rihanna"]
-},
-{
-  "id": "p_060",
-  "category": "personalities",
-  "subCategory": "music",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beyonce_Knowles_at_Wango_Tango_2016.jpg?width=400",
-  "options": ["بيونسيه", "ريهانا", "ليدي غاغا", "كيتي بيري"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["بيونسيه", "Beyonce", "Beyoncé"]
-},
-{
-  "id": "p_061",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Will_Smith_2_(cropped).jpg?width=400",
-  "options": ["ويل سميث", "إيدي مورفي", "دواين جونسون", "دينزل واشنطن"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["ويل سميث", "سميث", "Will Smith"]
-},
-{
-  "id": "p_062",
-  "category": "personalities",
-  "subCategory": "tennis",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Novak_Djokovic_2016.jpg?width=400",
-  "options": ["نوفاك ديوكوفيتش", "روجر فيدرر", "رافاييل نادال", "أندي موراي"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["نوفاك ديوكوفيتش", "ديوكوفيتش", "Novak Djokovic", "Djokovic"]
-},
-{
-  "id": "p_063",
-  "category": "personalities",
-  "subCategory": "racing",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lewis_Hamilton_2016_Malaysia_2.jpg?width=400",
-  "options": ["لويس هاميلتون", "مايكل شوماخر", "سباستيان فيتل", "فرناندو ألونسو"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["لويس هاميلتون", "هاميلتون", "Lewis Hamilton", "Hamilton"]
-},
-{
-  "id": "p_064",
-  "category": "personalities",
-  "subCategory": "music",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Billie_Eilish_2019_by_Glenn_Francis.jpg?width=400",
-  "options": ["بيلي إيليش", "أريانا غراندي", "سيلينا غوميز", "دوا ليبا"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["بيلي إيليش", "بيلي ايليش", "Billie Eilish"]
-},
-{
-  "id": "p_065",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Angelina_Jolie_2_June_2014_(cropped).jpg?width=400",
-  "options": ["أنجلينا جولي", "سكارليت جوهانسون", "جينيفر أنيستون", "مونيكا بيلوتشي"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["أنجلينا جولي", "انجلينا جولي", "أنجلينا", "Angelina Jolie", "Jolie"]
-},
-{
-  "id": "p_066",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold_Schwarzenegger_by_Gage_Skidmore_4.jpg?width=400",
-  "options": ["أرنولد شوارزنيغر", "سيلفستر ستالون", "جان كلود فان دام", "دولف لاندغرين"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["أرنولد شوارزنيغر", "شوارزنيغر", "Arnold Schwarzenegger"]
-},
-{
-  "id": "p_067",
-  "category": "personalities",
-  "subCategory": "historical",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Che_Guevara_-_Guerrillero_Heroico.jpg?width=400",
-  "options": ["تشي غيفارا", "فيدل كاسترو", "سيمون بوليفار", "بابلو نيرودا"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["تشي غيفارا", "غيفارا", "تشي", "Che Guevara", "Guevara"]
-},
-{
-  "id": "p_068",
-  "category": "personalities",
-  "subCategory": "historical",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Winston_Churchill_-_19086236948.jpg?width=400",
-  "options": ["ونستون تشرشل", "شارل ديغول", "فرانكلين روزفلت", "جوزيف ستالين"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["ونستون تشرشل", "تشرشل", "Winston Churchill", "Churchill"]
-},
-{
-  "id": "p_069",
-  "category": "personalities",
-  "subCategory": "historical",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahatma-Gandhi,_studio,_1931.jpg?width=400",
-  "options": ["المهاتما غاندي", "جواهر لال نهرو", "محمد علي جناح", "باغات سينغ"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["المهاتما غاندي", "غاندي", "Mahatma Gandhi", "Gandhi"]
-},
-{
-  "id": "p_070",
-  "category": "personalities",
-  "subCategory": "royalty",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Diana,_Princess_of_Wales_1997.jpg?width=400",
-  "options": ["الأميرة ديانا", "الملكة إليزابيث الثانية", "الملكة رانيا", "غريس كيلي"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الأميرة ديانا", "ديانا", "Princess Diana", "Diana"]
-},
-{
-  "id": "p_071",
-  "category": "personalities",
-  "subCategory": "painting",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Pablo_picasso_1.jpg?width=400",
-  "options": ["بابلو بيكاسو", "سالفادور دالي", "فينسنت فان غوخ", "كلود مونيه"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["بابلو بيكاسو", "بيكاسو", "Pablo Picasso", "Picasso"]
-},
-{
-  "id": "p_072",
-  "category": "personalities",
-  "subCategory": "painting",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Salvador_Dal%C3%AD_1939.jpg?width=400",
-  "options": ["سالفادور دالي", "بابلو بيكاسو", "هنري ماتيس", "مارك شاغال"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["سالفادور دالي", "دالي", "Salvador Dali", "Dali", "Dalí"]
-},
-{
-  "id": "p_073",
-  "category": "personalities",
-  "subCategory": "civil_rights",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin_Luther_King,_Jr..jpg?width=400",
-  "options": ["مارتن لوثر كينغ", "نيلسون مانديلا", "مالكوم إكس", "باراك أوباما"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["مارتن لوثر كينغ", "مارتن لوثر كينج", "Martin Luther King"]
-},
-{
-  "id": "p_074",
-  "category": "personalities",
-  "subCategory": "politics",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John_F._Kennedy,_White_House_color_photo_portrait.jpg?width=400",
-  "options": ["جون كينيدي", "ريتشارد نيكسون", "ليندون جونسون", "فرانكلين روزفلت"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["جون كينيدي", "كينيدي", "John F. Kennedy", "JFK", "Kennedy"]
-},
-{
-  "id": "p_075",
-  "category": "personalities",
-  "subCategory": "science",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Alan_Turing_Aged_16.jpg?width=400",
-  "options": ["آلان تورينغ", "جون فون نيومان", "تشارلز باباج", "كلود شانون"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["آلان تورينغ", "تورينغ", "Alan Turing", "Turing"]
-}, 
-{
-  "id": "p_076",
-  "category": "personalities",
-  "subCategory": "politics",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Donald_Trump_official_portrait.jpg?width=400",
-  "options": ["دونالد ترامب", "جو بايدن", "باراك أوباما", "بيل كلينتون"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["دونالد ترامب", "ترامب", "Donald Trump", "Trump"]
-},
-{
-  "id": "p_077",
-  "category": "personalities",
-  "subCategory": "music",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jennifer_Lopez_2019.jpg?width=400",
-  "options": ["جينيفر لوبيز", "شاكيرا", "بيونسيه", "ريهانا"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["جينيفر لوبيز", "لوبيز", "Jennifer Lopez", "JLo"]
-},
-{
-  "id": "p_078",
-  "category": "personalities",
-  "subCategory": "music",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ariana_Grande_2013.jpg?width=400",
-  "options": ["أريانا غراندي", "سيلينا غوميز", "تايلور سويفت", "ديمي لوفاتو"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["أريانا غراندي", "أريانا", "Ariana Grande"]
-},
-{
-  "id": "p_079",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vin_Diesel_by_Gage_Skidmore_3.jpg?width=400",
-  "options": ["فين ديزل", "دوين جونسون", "جيسون ستاثام", "بول ووكر"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["فين ديزل", "ديزل", "Vin Diesel"]
-},
-{
-  "id": "p_080",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom_Holland_2018.jpg?width=400",
-  "options": ["توم هولاند", "أندرو غارفيلد", "توبي ماغواير", "روبرت باتينسون"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["توم هولاند", "هولاند", "Tom Holland"]
-},
-{
-  "id": "p_081",
-  "category": "personalities",
-  "subCategory": "football",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Luis_Su%C3%A1rez_2018.jpg?width=400",
-  "options": ["لويس سواريز", "سيرجيو أغويرو", "إدينسون كافاني", "دييغو فورلان"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["لويس سواريز", "سواريز", "Luis Suarez", "Suarez", "Suárez"]
-},
-{
-  "id": "p_082",
-  "category": "personalities",
-  "subCategory": "youtube",
-  "difficulty": "easy",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MrBeast_2023.jpg?width=400",
-  "options": ["مستر بيست", "بيودي باي", "ماركيبلاير", "دود بيرفكت"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["مستر بيست", "مستر بيست جيمي دونالدسون", "MrBeast", "Jimmy Donaldson"]
-},
-{
-  "id": "p_083",
-  "category": "personalities",
-  "subCategory": "basketball",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kevin_Durant_2019.jpg?width=400",
-  "options": ["كيفن دورانت", "كيلي تومسون", "درايموند غرين", "راسل ويستبروك"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["كيفن دورانت", "دورانت", "Kevin Durant", "Durant"]
-},
-{
-  "id": "p_084",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Keanu_Reeves_2014.jpg?width=400",
-  "options": ["كيانو ريفز", "توم كروز", "توم هاردي", "ليام نيسون"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["كيانو ريفز", "كيانو", "Keanu Reeves", "Reeves"]
-},
-{
-  "id": "p_085",
-  "category": "personalities",
-  "subCategory": "music",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Celine_Dion_2017.jpg?width=400",
-  "options": ["سيلين ديون", "مارايا كاري", "ويتني هيوستن", "شير"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["سيلين ديون", "سيلين", "Celine Dion"]
-},
-{
-  "id": "p_086",
-  "category": "personalities",
-  "subCategory": "music",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eminem_2014.jpg?width=400",
-  "options": ["إيمينيم", "دكتور دري", "سنوب دوغ", "جاي زي"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["إيمينيم", "ايمينيم", "Eminem"]
-},
-{
-  "id": "p_087",
-  "category": "personalities",
-  "subCategory": "mma",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Conor_McGregor_2015.jpg?width=400",
-  "options": ["كونور ماكغريغور", "خابيب نورمحمدوف", "مايك تايسون", "فلويد مايويذر"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["كونور ماكغريغور", "كونور", "Conor McGregor", "McGregor"]
-},
-{
-  "id": "p_088",
-  "category": "personalities",
-  "subCategory": "business",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Warren_Buffett_KU_H_1.jpg?width=400",
-  "options": ["وارن بافيت", "بيل غيتس", "جيف بيزوس", "جاك ما"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["وارن بافيت", "بافيت", "Warren Buffett", "Buffett"]
-},
-{
-  "id": "p_089",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "medium",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sylvester_Stallone_2014.jpg?width=400",
-  "options": ["سيلفستر ستالون", "أرنولد شوارزنيغر", "جان كلود فان دام", "دولف لاندغرين"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["سيلفستر ستالون", "ستالون", "Sylvester Stallone", "Stallone"]
-},
-{
-  "id": "p_090",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Robert_De_Niro_2016.jpg?width=400",
-  "options": ["روبرت دي نيرو", "آل باتشينو", "جاك نيكلسون", "داستن هوفمان"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["روبرت دي نيرو", "دي نيرو", "Robert De Niro", "De Niro"]
-},
-{
-  "id": "p_091",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Scarlett_Johansson_2014.jpg?width=400",
-  "options": ["سكارليت جوهانسون", "أنجلينا جولي", "ناتالي بورتمان", "آن هاثاواي"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["سكارليت جوهانسون", "سكارليت", "Scarlett Johansson", "Johansson"]
-},
-{
-  "id": "p_092",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Claude_Van_Damme_2012.jpg?width=400",
-  "options": ["جان كلود فان دام", "ستيفن سيغال", "تشاك نوريس", "دولف لاندغرين"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["جان كلود فان دام", "فان دام", "Jean-Claude Van Damme", "Van Damme"]
-},
-{
-  "id": "p_093",
-  "category": "personalities",
-  "subCategory": "historical",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Vladimir_Lenin.jpg?width=400",
-  "options": ["فلاديمير لينين", "جوزيف ستالين", "ليون تروتسكي", "كارل ماركس"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["فلاديمير لينين", "لينين", "Vladimir Lenin", "Lenin"]
-},
-{
-  "id": "p_094",
-  "category": "personalities",
-  "subCategory": "politics",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Nelson_Mandela_1994.jpg?width=400",
-  "options": ["نيلسون مانديلا", "مارتن لوثر كينغ", "ديزموند توتو", "مالكوم إكس"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["نيلسون مانديلا", "مانديلا", "Nelson Mandela", "Mandela"]
-},
-{
-  "id": "p_095",
-  "category": "personalities",
-  "subCategory": "racing",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayrton_Senna_2.jpg?width=400",
-  "options": ["أيرتون سينا", "مايكل شوماخر", "ألان بروست", "نيكي لاودا"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["أيرتون سينا", "سينا", "Ayrton Senna", "Senna"]
-},
-{
-  "id": "p_096",
-  "category": "personalities",
-  "subCategory": "acting",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Jet_Li_2006.jpg?width=400",
-  "options": ["جيت لي", "بروس لي", "جاكي شان", "دوني ين"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["جيت لي", "جيت", "Jet Li"]
-},
-{
-  "id": "p_097",
-  "category": "personalities",
-  "subCategory": "science",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles_Darwin_seated_crop.jpg?width=400",
-  "options": ["تشارلز داروين", "غريغور مندل", "لويس باستور", "ألفريد والاس"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["تشارلز داروين", "داروين", "Charles Darwin", "Darwin"]
-},
-{
-  "id": "p_098",
-  "category": "personalities",
-  "subCategory": "science",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg?width=400",
-  "options": ["سيغموند فرويد", "كارل يونغ", "إيفان بافلوف", "جان بياجيه"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["سيغموند فرويد", "فرويد", "Sigmund Freud", "Freud"]
-},
-{
-  "id": "p_099",
-  "category": "personalities",
-  "subCategory": "writing",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Agatha_Christie.png?width=400",
-  "options": ["أغاثا كريستي", "فرجينيا وولف", "جين أوستن", "ماري شيللي"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["أغاثا كريستي", "اغاثا كريستي", "Agatha Christie", "Christie"]
-},
-{
-  "id": "p_100",
-  "category": "personalities",
-  "subCategory": "music",
-  "difficulty": "hard",
-  "question": "من الشخص الظاهر في الصورة؟",
-  "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Lennon_1969_(cropped).jpg?width=400",
-  "options": ["جون لينون", "بول مكارتني", "ميك جاغر", "فريدي ميركوري"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["جون لينون", "لينون", "John Lennon", "Lennon"]
-}, 
-{
-  "id": "s_001",
-  "category": "science",
-  "subCategory": "biology",
-  "difficulty": "easy",
-  "question": "كم عدد عظام جسم الإنسان البالغ؟",
-  "options": ["206", "205", "208", "300"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["206", "مئتان وستة", "مئتين وستة", "مئتان وست", "206 عظمة"]
-},
-{
-  "id": "s_002",
-  "category": "science",
-  "subCategory": "astronomy",
-  "difficulty": "easy",
-  "question": "ما هو الكوكب المعروف بالكوكب الأحمر؟",
-  "options": ["المريخ", "الزهرة", "المشتري", "عطارد"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["المريخ", "مريخ", "Mars"]
-},
-{
-  "id": "s_003",
-  "category": "science",
-  "subCategory": "chemistry",
-  "difficulty": "easy",
-  "question": "ما هو الغاز الذي يحتاجه الإنسان للتنفس؟",
-  "options": ["الأكسجين", "النيتروجين", "ثاني أكسيد الكربون", "الهيدروجين"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الأكسجين", "اكسجين", "Oxygen", "O2"]
-},
-{
-  "id": "s_004",
-  "category": "science",
-  "subCategory": "biology",
-  "difficulty": "easy",
-  "question": "ما هو العضو المسؤول عن ضخ الدم في جسم الإنسان؟",
-  "options": ["القلب", "الرئة", "الكبد", "الدماغ"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["القلب", "قلب", "Heart"]
-},
-{
-  "id": "s_005",
-  "category": "science",
-  "subCategory": "biology",
-  "difficulty": "easy",
-  "question": "ما هو أكبر عضو في جسم الإنسان؟",
-  "options": ["الجلد", "الكبد", "الرئة", "الدماغ"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الجلد", "جلد", "Skin"]
-},
-{
-  "id": "s_006",
-  "category": "science",
-  "subCategory": "chemistry",
-  "difficulty": "easy",
-  "question": "ما هو الرمز الكيميائي للماء؟",
-  "options": ["H2O", "CO2", "O2", "NaCl"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["H2O", "h2o", "H2o", "H₂O"]
-},
-{
-  "id": "s_007",
-  "category": "science",
-  "subCategory": "astronomy",
-  "difficulty": "easy",
-  "question": "ما هو أقرب كوكب إلى الشمس؟",
-  "options": ["عطارد", "الزهرة", "الأرض", "المريخ"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["عطارد", "Mercury"]
-},
-{
-  "id": "s_008",
-  "category": "science",
-  "subCategory": "biology",
-  "difficulty": "easy",
-  "question": "كم عدد الأسنان الكاملة عند الإنسان البالغ؟",
-  "options": ["32", "28", "30", "36"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["32", "اثنان وثلاثون", "اثنين وثلاثين", "32 سن"]
-},
-{
-  "id": "s_009",
-  "category": "science",
-  "subCategory": "earth_science",
-  "difficulty": "easy",
-  "question": "ما هو أكبر محيط في العالم؟",
-  "options": ["المحيط الهادئ", "المحيط الأطلسي", "المحيط الهندي", "المحيط المتجمد الشمالي"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["المحيط الهادئ", "الهادئ", "المحيط الهادي", "Pacific"]
-},
-{
-  "id": "s_010",
-  "category": "science",
-  "subCategory": "physics",
-  "difficulty": "easy",
-  "question": "ما هي وحدة قياس القوة في النظام الدولي؟",
-  "options": ["النيوتن", "الجول", "الواط", "الباسكال"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["النيوتن", "نيوتن", "Newton", "N"]
-},
-{
-  "id": "s_011",
-  "category": "science",
-  "subCategory": "biology",
-  "difficulty": "medium",
-  "question": "ما هو العضو المسؤول عن إفراز هرمون الأنسولين في جسم الإنسان؟",
-  "options": ["البنكرياس", "الكبد", "الكلية", "الطحال"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["البنكرياس", "بنكرياس", "Pancreas"]
-},
-{
-  "id": "s_012",
-  "category": "science",
-  "subCategory": "chemistry",
-  "difficulty": "medium",
-  "question": "ما هو الغاز الأكثر وفرة في الغلاف الجوي للأرض؟",
-  "options": ["النيتروجين", "الأكسجين", "الأرجون", "ثاني أكسيد الكربون"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["النيتروجين", "نيتروجين", "Nitrogen", "N2"]
-},
-{
-  "id": "s_013",
-  "category": "science",
-  "subCategory": "astronomy",
-  "difficulty": "medium",
-  "question": "كم دقيقة يستغرق ضوء الشمس تقريباً للوصول إلى الأرض؟",
-  "options": ["8 دقائق", "1 دقيقة", "15 دقيقة", "30 ثانية"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["8", "8 دقائق", "8 دقايق", "ثماني دقائق", "ثمانية دقائق", "8 د", "8 minutes"]
-},
-{
-  "id": "s_014",
-  "category": "science",
-  "subCategory": "physics",
-  "difficulty": "medium",
-  "question": "من هو العالم الذي وضع قوانين الحركة الثلاثة؟",
-  "options": ["إسحاق نيوتن", "ألبرت أينشتاين", "غاليليو غاليلي", "نيكولا تسلا"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["إسحاق نيوتن", "اسحاق نيوتن", "نيوتن", "Isaac Newton", "Newton"]
-},
-{
-  "id": "s_015",
-  "category": "science",
-  "subCategory": "chemistry",
-  "difficulty": "medium",
-  "question": "ما هو الرقم الهيدروجيني للماء النقي عند 25 درجة مئوية؟",
-  "options": ["7", "0", "14", "5"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["7", "سبعة", "7 pH", "pH 7"]
-},
-{
-  "id": "s_016",
-  "category": "science",
-  "subCategory": "biology",
-  "difficulty": "medium",
-  "question": "ما هي أكبر خلية في جسم الإنسان من حيث الحجم؟",
-  "options": ["البويضة", "الخلية العصبية", "خلية العضلة", "كرية الدم الحمراء"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["البويضة", "بويضة", "الخلية البيضية", "Ovum", "Egg cell"]
-},
-{
-  "id": "s_017",
-  "category": "science",
-  "subCategory": "earth_science",
-  "difficulty": "medium",
-  "question": "ما هو أصلب معدن طبيعي معروف؟",
-  "options": ["الألماس", "الكوارتز", "الحديد", "الغرانيت"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الألماس", "الماس", "الماظ", "Diamond"]
-},
-{
-  "id": "s_018",
-  "category": "science",
-  "subCategory": "biology",
-  "difficulty": "medium",
-  "question": "ما هو الغاز الناتج عن عملية البناء الضوئي في النبات؟",
-  "options": ["الأكسجين", "ثاني أكسيد الكربون", "النيتروجين", "الميثان"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الأكسجين", "اكسجين", "Oxygen", "O2"]
-},
-{
-  "id": "s_019",
-  "category": "science",
-  "subCategory": "astronomy",
-  "difficulty": "medium",
-  "question": "ما هو الكوكب الأكبر في المجموعة الشمسية؟",
-  "options": ["المشتري", "زحل", "أورانوس", "نبتون"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["المشتري", "مشتري", "Jupiter"]
-},
-{
-  "id": "s_020",
-  "category": "science",
-  "subCategory": "physics",
-  "difficulty": "medium",
-  "question": "ما هي وحدة قياس الطاقة أو الشغل في النظام الدولي؟",
-  "options": ["الجول", "النيوتن", "الواط", "الأمبير"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الجول", "جول", "Joule", "J"]
-},
-{
-  "id": "s_021",
-  "category": "science",
-  "subCategory": "chemistry",
-  "difficulty": "hard",
-  "question": "ما هو العنصر الكيميائي الذي رمزه Fe؟",
-  "options": ["الحديد", "الفلور", "الفرانسيوم", "الفوسفور"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الحديد", "حديد", "Iron", "Fe"]
-},
-{
-  "id": "s_022",
-  "category": "science",
-  "subCategory": "biology",
-  "difficulty": "hard",
-  "question": "كم عدد الكروموسومات في الخلية الجسدية البشرية الطبيعية؟",
-  "options": ["46", "23", "44", "48"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["46", "ستة وأربعون", "ست واربعون", "46 كروموسوم", "23 زوج"]
-},
-{
-  "id": "s_023",
-  "category": "science",
-  "subCategory": "physics",
-  "difficulty": "hard",
-  "question": "من هي العالمة التي اكتشفت عنصري الراديوم والبولونيوم مع زوجها؟",
-  "options": ["ماري كوري", "روزاليند فرانكلين", "ليز مايتنر", "أدا لوفلايس"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["ماري كوري", "ماري كورى", "مدام كوري", "كوري", "Marie Curie", "Curie"]
-},
-{
-  "id": "s_024",
-  "category": "science",
-  "subCategory": "astronomy",
-  "difficulty": "hard",
-  "question": "ما اسم المجرة التي تقع فيها الأرض؟",
-  "options": ["درب التبانة", "أندروميدا", "المرأة المسلسلة", "سحابة ماجلان"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["درب التبانة", "درب التبانه", "مجرة درب التبانة", "مجرة الطريق اللبني", "Milky Way"]
-},
-{
-  "id": "s_025",
-  "category": "science",
-  "subCategory": "chemistry",
-  "difficulty": "hard",
-  "question": "ما هو الغاز الخامل الأكثر وفرة في الغلاف الجوي للأرض؟",
-  "options": ["الأرجون", "النيون", "الهيليوم", "الكريبتون"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الأرجون", "ارجون", "Argon", "Ar"]
-}, 
-{
-  "id": "s_026",
-  "category": "science",
-  "subCategory": "astronomy",
-  "difficulty": "easy",
-  "question": "ما هو الكوكب الشهير بحلقاته الجميلة؟",
-  "options": ["زحل", "المشتري", "نبتون", "أورانوس"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["زحل", "Saturn"]
-},
-{
-  "id": "s_027",
-  "category": "science",
-  "subCategory": "chemistry",
-  "difficulty": "easy",
-  "question": "ما هو المعدن الوحيد السائل في درجة حرارة الغرفة؟",
-  "options": ["الزئبق", "الحديد", "الذهب", "الألمنيوم"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الزئبق", "زئبق", "Mercury"]
-},
-{
-  "id": "s_028",
-  "category": "science",
-  "subCategory": "biology",
-  "difficulty": "easy",
-  "question": "ما هو أكبر حيوان على وجه الأرض؟",
-  "options": ["الحوت الأزرق", "الفيل الأفريقي", "القروش البيضاء", "الزرافة"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الحوت الأزرق", "حوت ازرق", "الحوت الازرق", "Blue whale"]
-},
-{
-  "id": "s_029",
-  "category": "science",
-  "subCategory": "physics",
-  "difficulty": "easy",
-  "question": "ما هو الجزء الموجود في مركز الذرة؟",
-  "options": ["النواة", "الإلكترون", "البروتون الحر", "الغلاف الخارجي"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["النواة", "نواة", "Nucleus"]
-},
-{
-  "id": "s_030",
-  "category": "science",
-  "subCategory": "biology",
-  "difficulty": "easy",
-  "question": "ما اسم العملية التي يصنع بها النبات غذاءه؟",
-  "options": ["البناء الضوئي", "التنفس الخلوي", "النتح", "الهضم"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["البناء الضوئي", "البناء الضوئى", "بناء ضوئي", "Photosynthesis"]
-},
-{
-  "id": "s_031",
-  "category": "science",
-  "subCategory": "chemistry",
-  "difficulty": "easy",
-  "question": "ما هو الغاز الذي تمتصه النباتات من الهواء لصنع غذائها؟",
-  "options": ["ثاني أكسيد الكربون", "الأكسجين", "النيتروجين", "الهيليوم"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["ثاني اكسيد الكربون", "ثاني أكسيد الكربون", "CO2", "Carbon dioxide"]
-},
-{
-  "id": "s_032",
-  "category": "science",
-  "subCategory": "biology",
-  "difficulty": "easy",
-  "question": "ما هو العلم الذي يدرس الكائنات الحية؟",
-  "options": ["علم الأحياء", "علم الفلك", "علم الكيمياء", "علم الأرض"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["علم الاحياء", "علم الأحياء", "الاحياء", "الأحياء", "Biology"]
-},
-{
-  "id": "s_033",
-  "category": "science",
-  "subCategory": "health",
-  "difficulty": "easy",
-  "question": "ما هو الفيتامين الذي يصنعه الجسم عند التعرض لأشعة الشمس؟",
-  "options": ["فيتامين د", "فيتامين سي", "فيتامين أ", "فيتامين ب"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["فيتامين د", "فيتامين D", "فيتامين دي", "Vitamin D", "د"]
-},
-{
-  "id": "s_034",
-  "category": "science",
-  "subCategory": "biology",
-  "difficulty": "easy",
-  "question": "ما هو العضو المسؤول عن تنقية الدم من السموم وتكوين البول؟",
-  "options": ["الكلية", "الرئة", "المعدة", "القلب"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الكلية", "الكلى", "كليه", "كلى", "Kidney", "Kidneys"]
-},
-{
-  "id": "s_035",
-  "category": "science",
-  "subCategory": "astronomy",
-  "difficulty": "easy",
-  "question": "ما هو الكوكب المعروف بتوأم الأرض؟",
-  "options": ["الزهرة", "المريخ", "عطارد", "المشتري"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الزهرة", "زهره", "Venus"]
-},
-{
-  "id": "s_036",
-  "category": "science",
-  "subCategory": "chemistry",
-  "difficulty": "medium",
-  "question": "من هو العالم الذي رتب العناصر الكيميائية في الجدول الدوري؟",
-  "options": ["مندليف", "أينشتاين", "نيوتن", "داروين"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["مندليف", "مندلييف", "منليف", "Mendeleev", "Mendeleyev"]
-},
-{
-  "id": "s_037",
-  "category": "science",
-  "subCategory": "physics",
-  "difficulty": "medium",
-  "question": "ما هي القوة التي تجذب الأجسام نحو مركز الأرض؟",
-  "options": ["الجاذبية", "المغناطيسية", "الاحتكاك", "القصور الذاتي"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الجاذبية", "جاذبيه", "جاذبية الارض", "Gravity"]
-},
-{
-  "id": "s_038",
-  "category": "science",
-  "subCategory": "chemistry",
-  "difficulty": "medium",
-  "question": "ما هو الرمز الكيميائي لعنصر الذهب؟",
-  "options": ["Au", "Ag", "Go", "Gd"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["Au", "au", "AU", "الذهب"]
-},
-{
-  "id": "s_039",
-  "category": "science",
-  "subCategory": "biology",
-  "difficulty": "medium",
-  "question": "ما هو الجزيء الذي يحمل الصفات الوراثية في الكائنات الحية؟",
-  "options": ["DNA", "RNA", "ATP", "H2O"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["DNA", "الحمض النووي", "الحمض النووي dna", "dna", "دي ان ايه"]
-},
-{
-  "id": "s_040",
-  "category": "science",
-  "subCategory": "biology",
-  "difficulty": "medium",
-  "question": "ما هو أكبر عضو داخلي في جسم الإنسان؟",
-  "options": ["الكبد", "الدماغ", "القلب", "المعدة"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الكبد", "كبد", "Liver"]
-},
-{
-  "id": "s_041",
-  "category": "science",
-  "subCategory": "biology",
-  "difficulty": "medium",
-  "question": "ما هو الجزء المسؤول عن إنتاج الطاقة في الخلية؟",
-  "options": ["الميتوكوندريا", "النواة", "الرايبوسوم", "الفجوة"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الميتوكوندريا", "ميتوكوندريا", "المتقدرة", "Mitochondria"]
-},
-{
-  "id": "s_042",
-  "category": "science",
-  "subCategory": "medicine",
-  "difficulty": "medium",
-  "question": "من هو العالم الذي اكتشف البنسلين؟",
-  "options": ["ألكسندر فلمنج", "لويس باستور", "ماري كوري", "إدوارد جينر"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الكسندر فلمنج", "ألكسندر فلمنج", "فلمنج", "Alexander Fleming", "Fleming"]
-},
-{
-  "id": "s_043",
-  "category": "science",
-  "subCategory": "chemistry",
-  "difficulty": "medium",
-  "question": "ما هو أكثر معدن وفرة في القشرة الأرضية؟",
-  "options": ["الألمنيوم", "الحديد", "النحاس", "الذهب"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الالمنيوم", "الألمنيوم", "الالومنيوم", "الألومنيوم", "Aluminum", "Aluminium"]
-},
-{
-  "id": "s_044",
-  "category": "science",
-  "subCategory": "physics",
-  "difficulty": "medium",
-  "question": "ما هي وحدة قياس المقاومة الكهربائية؟",
-  "options": ["الأوم", "الفولت", "الأمبير", "الواط"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الاوم", "الأوم", "اوم", "أوم", "Ohm"]
-},
-{
-  "id": "s_045",
-  "category": "science",
-  "subCategory": "astronomy",
-  "difficulty": "medium",
-  "question": "ما هي الظاهرة التي ينتج عنها قوس قزح في السماء؟",
-  "options": ["انكسار الضوء", "انعكاس الصوت", "الخسوف", "الكسوف"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["انكسار الضوء", "انكسار ضوء", "تشتت الضوء", "Refraction"]
-},
-{
-  "id": "s_046",
-  "category": "science",
-  "subCategory": "chemistry",
-  "difficulty": "hard",
-  "question": "ما هو العنصر الكيميائي الأخف والأكثر وفرة في الكون؟",
-  "options": ["الهيدروجين", "الهيليوم", "الأكسجين", "الكربون"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الهيدروجين", "هيدروجين", "Hydrogen"]
-},
-{
-  "id": "s_047",
-  "category": "science",
-  "subCategory": "physics",
-  "difficulty": "hard",
-  "question": "من هو العالم الذي اكتشف الإلكترون؟",
-  "options": ["جوزيف طومسون", "نيلز بور", "أرنست رذرفورد", "جيمس شادويك"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["جوزيف طومسون", "طومسون", "J.J. Thomson", "Thomson"]
-},
-{
-  "id": "s_048",
-  "category": "science",
-  "subCategory": "earth_science",
-  "difficulty": "hard",
-  "question": "ما هو العلم الذي يدرس الأحافير وبقايا الكائنات القديمة؟",
-  "options": ["علم الأحافير", "علم الأحياء", "علم الفلك", "علم النفس"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["علم الاحافير", "علم الأحافير", "علم الحفريات", "الاحافير", "Paleontology"]
-},
-{
-  "id": "s_049",
-  "category": "science",
-  "subCategory": "physics",
-  "difficulty": "hard",
-  "question": "ما هي الجسيمات ذات الشحنة الكهربائية السالبة في الذرة؟",
-  "options": ["الإلكترون", "البروتون", "النيوترون", "الكوارك"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الالكترون", "الإلكترون", "الكترون", "Electron"]
-},
-{
-  "id": "s_050",
-  "category": "science",
-  "subCategory": "medicine",
-  "difficulty": "hard",
-  "question": "ما هو المرض الناتج عن نقص فيتامين سي في الجسم؟",
-  "options": ["الإسقربوط", "الكساح", "الأنيميا", "السكري"],
-  "correctIndex": 0,
-  "acceptedAnswers": ["الاسقربوط", "الإسقربوط", "اسقربوط", "داء الاسقربوط", "Scurvy"]
-}
+  },
+  {
+    "id": "p_001",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/500px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "ليونيل ميسي",
+      "كريستيانو رونالدو",
+      "نيمار",
+      "كيليان مبابي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ليونيل ميسي",
+      "ميسي",
+      "Lionel Messi",
+      "Messi"
+    ]
+  },
+  {
+    "id": "p_002",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/500px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "كريستيانو رونالدو",
+      "ليونيل ميسي",
+      "لوكا مودريتش",
+      "روبرت ليفاندوفسكي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كريستيانو رونالدو",
+      "رونالدو",
+      "كريستيانو",
+      "Cristiano Ronaldo",
+      "Ronaldo"
+    ]
+  },
+  {
+    "id": "p_003",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_%28cropped%29.jpg/500px-Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "محمد صلاح",
+      "محمد أبو تريكة",
+      "أحمد حسن",
+      "عمر مرموش"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "محمد صلاح",
+      "صلاح",
+      "Mo Salah",
+      "Mohamed Salah",
+      "Salah"
+    ]
+  },
+  {
+    "id": "p_004",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg/500px-Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "نيمار",
+      "رونالدينيو",
+      "ريتشارليسون",
+      "فينيسيوس جونيور"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نيمار",
+      "نيمار جونيور",
+      "Neymar",
+      "Neymar Jr"
+    ]
+  },
+  {
+    "id": "p_005",
+    "category": "personalities",
+    "subCategory": "basketball",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Michael_Jordan_in_2014.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "options": [
+      "مايكل جوردان",
+      "كوبي براينت",
+      "ليبرون جيمس",
+      "شاكيل أونيل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مايكل جوردان",
+      "جوردان",
+      "Michael Jordan",
+      "Jordan"
+    ]
+  },
+  {
+    "id": "p_006",
+    "category": "personalities",
+    "subCategory": "science",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Einstein_1921_by_F_Schmutzer_-_restoration.jpg/500px-Einstein_1921_by_F_Schmutzer_-_restoration.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "ألبرت أينشتاين",
+      "إسحاق نيوتن",
+      "نيكولا تسلا",
+      "ستيفن هوكينغ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ألبرت أينشتاين",
+      "اينشتاين",
+      "أينشتاين",
+      "Einstein",
+      "Albert Einstein"
+    ]
+  },
+  {
+    "id": "p_007",
+    "category": "personalities",
+    "subCategory": "technology",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Steve_Jobs_Headshot_2010.JPG/500px-Steve_Jobs_Headshot_2010.JPG?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "ستيف جوبز",
+      "بيل غيتس",
+      "إيلون ماسك",
+      "مارك زوكربيرغ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ستيف جوبز",
+      "جوبز",
+      "Steve Jobs",
+      "Jobs"
+    ]
+  },
+  {
+    "id": "p_008",
+    "category": "personalities",
+    "subCategory": "basketball",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Kobe_Bryant_7144_adjusted.jpg/500px-Kobe_Bryant_7144_adjusted.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "كوبي براينت",
+      "مايكل جوردان",
+      "ليبرون جيمس",
+      "كيفن دورانت"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كوبي براينت",
+      "كوبي",
+      "Kobe Bryant",
+      "Kobe"
+    ]
+  },
+  {
+    "id": "p_009",
+    "category": "personalities",
+    "subCategory": "basketball",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/LeBron_James_-_51959723161_%28cropped%29.jpg/500px-LeBron_James_-_51959723161_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "ليبرون جيمس",
+      "مايكل جوردان",
+      "كوبي براينت",
+      "ستيفن كاري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ليبرون جيمس",
+      "ليبرون",
+      "LeBron James",
+      "LeBron"
+    ]
+  },
+  {
+    "id": "p_010",
+    "category": "personalities",
+    "subCategory": "technology",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_%28cropped%29.jpg/500px-Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "بيل غيتس",
+      "ستيف جوبز",
+      "إيلون ماسك",
+      "جيف بيزوس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بيل غيتس",
+      "غيتس",
+      "Bill Gates",
+      "Gates"
+    ]
+  },
+  {
+    "id": "p_011",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg/500px-Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "كيليان مبابي",
+      "أنطوان غريزمان",
+      "عثمان ديمبيلي",
+      "كريم بنزيما"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كيليان مبابي",
+      "مبابي",
+      "Kylian Mbappe",
+      "Mbappe",
+      "Mbappé"
+    ]
+  },
+  {
+    "id": "p_012",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg/500px-Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "روبرت ليفاندوفسكي",
+      "لوكا مودريتش",
+      "توماس مولر",
+      "مانويل نوير"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "روبرت ليفاندوفسكي",
+      "ليفاندوفسكي",
+      "Robert Lewandowski",
+      "Lewandowski"
+    ]
+  },
+  {
+    "id": "p_013",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg/500px-Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "لوكا مودريتش",
+      "إيفان راكيتيتش",
+      "ماتيو كوفاتشيتش",
+      "دافور سوكر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "لوكا مودريتش",
+      "مودريتش",
+      "Luka Modric",
+      "Modric",
+      "Modrić"
+    ]
+  },
+  {
+    "id": "p_014",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Karim_Benzema_wearing_Real_Madrid_home_kit_2021-2022.jpg/500px-Karim_Benzema_wearing_Real_Madrid_home_kit_2021-2022.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "كريم بنزيما",
+      "تييري هنري",
+      "زين الدين زيدان",
+      "فلوران مالودا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كريم بنزيما",
+      "بنزيما",
+      "Karim Benzema",
+      "Benzema"
+    ]
+  },
+  {
+    "id": "p_015",
+    "category": "personalities",
+    "subCategory": "technology",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Elon_Musk_%2854816836217%29_%28cropped_2%29_%28b%29.jpg/500px-Elon_Musk_%2854816836217%29_%28cropped_2%29_%28b%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "إيلون ماسك",
+      "بيل غيتس",
+      "جيف بيزوس",
+      "مارك زوكربيرغ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إيلون ماسك",
+      "ايلون ماسك",
+      "ماسك",
+      "Elon Musk",
+      "Musk"
+    ]
+  },
+  {
+    "id": "p_016",
+    "category": "personalities",
+    "subCategory": "technology",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/P20260929DT-1655_%2855561811540%29_%28cropped_2%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "options": [
+      "مارك زوكربيرغ",
+      "إيلون ماسك",
+      "بيل غيتس",
+      "جاك دورسي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مارك زوكربيرغ",
+      "زوكربيرغ",
+      "Mark Zuckerberg",
+      "Zuckerberg"
+    ]
+  },
+  {
+    "id": "p_017",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2019_-_Press_conferences_-_Day_1_ENX_6950_%2849019873887%29_%28cropped%29.jpg/500px-2019_-_Press_conferences_-_Day_1_ENX_6950_%2849019873887%29_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "رونالدينيو",
+      "ريفالدو",
+      "كاكا",
+      "رونالدو الظاهرة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "رونالدينيو",
+      "Ronaldinho"
+    ]
+  },
+  {
+    "id": "p_018",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Zlatan_Ibrahimovi%C4%87_nyc.jpg/500px-Zlatan_Ibrahimovi%C4%87_nyc.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "زلاتان إبراهيموفيتش",
+      "هنريك لارسون",
+      "ألفريدو موريل",
+      "ألكسندر إيزاك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "زلاتان إبراهيموفيتش",
+      "زلاتان",
+      "Zlatan Ibrahimovic",
+      "Ibrahimovic"
+    ]
+  },
+  {
+    "id": "p_019",
+    "category": "personalities",
+    "subCategory": "basketball",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/TechCrunch_Disrupt_2019_%2848834853256%29_%281%29.jpg/500px-TechCrunch_Disrupt_2019_%2848834853256%29_%281%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "ستيفن كاري",
+      "كيلي تومسون",
+      "درايموند غرين",
+      "كيفن دورانت"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ستيفن كاري",
+      "كاري",
+      "Stephen Curry",
+      "Curry"
+    ]
+  },
+  {
+    "id": "p_020",
+    "category": "personalities",
+    "subCategory": "science",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Stephen_Hawking.StarChild.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "options": [
+      "ستيفن هوكينغ",
+      "ألبرت أينشتاين",
+      "ريتشارد فاينمان",
+      "نيلز بور"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ستيفن هوكينغ",
+      "هوكينغ",
+      "Stephen Hawking",
+      "Hawking"
+    ]
+  },
+  {
+    "id": "p_021",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Xavi%2C_Persepolis_vs._Al_Sadd%2C_20190520_02_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "options": [
+      "تشافي هيرنانديز",
+      "أندريس إنييستا",
+      "سيرجيو بوسكيتس",
+      "سيسك فابريغاس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "تشافي هيرنانديز",
+      "تشافي",
+      "Xavi",
+      "Xavi Hernandez"
+    ]
+  },
+  {
+    "id": "p_022",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_%28cropped%29.jpg/500px-Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "أندريس إنييستا",
+      "تشافي هيرنانديز",
+      "دافيد فيا",
+      "فرناندو توريس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أندريس إنييستا",
+      "إنييستا",
+      "انييستا",
+      "Andres Iniesta",
+      "Iniesta"
+    ]
+  },
+  {
+    "id": "p_023",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Iker-Casillas-SportsTrade-2021-cropped.jpg/500px-Iker-Casillas-SportsTrade-2021-cropped.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "إيكر كاسياس",
+      "فيكتور فالديس",
+      "بيبي رينا",
+      "دافيد دي خيا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إيكر كاسياس",
+      "كاسياس",
+      "Iker Casillas",
+      "Casillas"
+    ]
+  },
+  {
+    "id": "p_024",
+    "category": "personalities",
+    "subCategory": "science",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Tesla_circa_1890.jpeg/500px-Tesla_circa_1890.jpeg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "نيكولا تسلا",
+      "توماس إديسون",
+      "أليساندرو فولتا",
+      "مايكل فاراداي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نيكولا تسلا",
+      "تسلا",
+      "Nikola Tesla",
+      "Tesla"
+    ]
+  },
+  {
+    "id": "p_025",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Argentina_celebrando_copa_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "options": [
+      "دييغو مارادونا",
+      "ليونيل ميسي",
+      "غابرييل باتيستوتا",
+      "خوان رومان ريكيلمي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "دييغو مارادونا",
+      "مارادونا",
+      "Diego Maradona",
+      "Maradona"
+    ]
+  },
+  {
+    "id": "p_026",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg/500px-Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "توم كروز",
+      "براد بيت",
+      "جوني ديب",
+      "ويل سميث"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "توم كروز",
+      "كروز",
+      "Tom Cruise",
+      "Cruise"
+    ]
+  },
+  {
+    "id": "p_027",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Leonardo_DiCaprio_-_BFI_Southbank.jpg/500px-Leonardo_DiCaprio_-_BFI_Southbank.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "ليوناردو دي كابريو",
+      "براد بيت",
+      "مات ديمون",
+      "جوني ديب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ليوناردو دي كابريو",
+      "دي كابريو",
+      "ليوناردو",
+      "Leonardo DiCaprio",
+      "DiCaprio"
+    ]
+  },
+  {
+    "id": "p_028",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Jackie_Chan_July_2016.jpg/500px-Jackie_Chan_July_2016.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "جاكي شان",
+      "بروس لي",
+      "جيت لي",
+      "دوني ين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جاكي شان",
+      "شان",
+      "Jackie Chan"
+    ]
+  },
+  {
+    "id": "p_029",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Rowan_Atkinson_2011_2_cropped.jpg/500px-Rowan_Atkinson_2011_2_cropped.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "روان أتكينسون",
+      "هيو غرانت",
+      "كولين فيرث",
+      "بن ستيلر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "روان أتكينسون",
+      "أتكينسون",
+      "Rowan Atkinson"
+    ]
+  },
+  {
+    "id": "p_030",
+    "category": "personalities",
+    "subCategory": "athletics",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_%28cropped%29.jpg/500px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "يوسين بولت",
+      "كارل لويس",
+      "تيسون غاي",
+      "جاستن غاتلين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "يوسين بولت",
+      "بولت",
+      "Usain Bolt",
+      "Bolt"
+    ]
+  },
+  {
+    "id": "p_031",
+    "category": "personalities",
+    "subCategory": "tennis",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Roger_Federer_2015_%28cropped%29.jpg/500px-Roger_Federer_2015_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "روجر فيدرر",
+      "رافاييل نادال",
+      "نوفاك ديوكوفيتش",
+      "أندي موراي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "روجر فيدرر",
+      "فيدرر",
+      "Roger Federer",
+      "Federer"
+    ]
+  },
+  {
+    "id": "p_032",
+    "category": "personalities",
+    "subCategory": "tennis",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Rafael_Nadal_en_2024_%28cropped%29.jpg/500px-Rafael_Nadal_en_2024_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "رافاييل نادال",
+      "روجر فيدرر",
+      "نوفاك ديوكوفيتش",
+      "ستان فافرينكا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "رافاييل نادال",
+      "نادال",
+      "Rafael Nadal",
+      "Nadal"
+    ]
+  },
+  {
+    "id": "p_033",
+    "category": "personalities",
+    "subCategory": "tennis",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Serena_Williams_2012_Wimbledon.jpg/500px-Serena_Williams_2012_Wimbledon.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "سيرينا ويليامز",
+      "ماريا شارابوفا",
+      "فينوس ويليامز",
+      "سيمونا هاليب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سيرينا ويليامز",
+      "سيرينا",
+      "Serena Williams"
+    ]
+  },
+  {
+    "id": "p_034",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bruce_Lee_1973_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "options": [
+      "بروس لي",
+      "جاكي شان",
+      "جيت لي",
+      "إيب مان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بروس لي",
+      "بروس",
+      "Bruce Lee"
+    ]
+  },
+  {
+    "id": "p_035",
+    "category": "personalities",
+    "subCategory": "boxing",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Muhammad_Ali_NYWTS.jpg/500px-Muhammad_Ali_NYWTS.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "محمد علي كلاي",
+      "مايك تايسون",
+      "جو فريزر",
+      "فلويد مايويذر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "محمد علي كلاي",
+      "محمد علي",
+      "علي كلاي",
+      "Muhammad Ali",
+      "Cassius Clay"
+    ]
+  },
+  {
+    "id": "p_036",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Zinedine_Zidane_by_Tasnim_03.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "options": [
+      "زين الدين زيدان",
+      "تييري هنري",
+      "ميشيل بلاتيني",
+      "باتريك فييرا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "زين الدين زيدان",
+      "زيدان",
+      "Zinedine Zidane",
+      "Zidane"
+    ]
+  },
+  {
+    "id": "p_037",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Thierry_Henry_%2851649035951%29_%28cropped%29.jpg/500px-Thierry_Henry_%2851649035951%29_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "تييري هنري",
+      "دافيد تريزيغيه",
+      "روبرت بيريس",
+      "نيكولا أنيلكا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "تييري هنري",
+      "هنري",
+      "Thierry Henry",
+      "Henry"
+    ]
+  },
+  {
+    "id": "p_038",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Didier_Drogba_%282019%29_%28cropped2%29.jpg/500px-Didier_Drogba_%282019%29_%28cropped2%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "ديدييه دروغبا",
+      "صامويل إيتو",
+      "يايا توريه",
+      "نيكولا بيبي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ديدييه دروغبا",
+      "دروغبا",
+      "Didier Drogba",
+      "Drogba"
+    ]
+  },
+  {
+    "id": "p_039",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Dwayne_Johnson-1764_%284x5_cropped_with_moderate_headroom%29.jpg/500px-Dwayne_Johnson-1764_%284x5_cropped_with_moderate_headroom%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "دوين جونسون",
+      "جون سينا",
+      "فين ديزل",
+      "أرنولد شوارزنيغر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "دوين جونسون",
+      "الصخرة",
+      "ذا روك",
+      "Dwayne Johnson",
+      "The Rock"
+    ]
+  },
+  {
+    "id": "p_040",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg/500px-RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "روبرت داوني جونيور",
+      "كريس إيفانز",
+      "كريس همسوورث",
+      "مارك رافالو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "روبرت داوني جونيور",
+      "روبرت داوني",
+      "Robert Downey Jr",
+      "Iron Man"
+    ]
+  },
+  {
+    "id": "p_041",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Emma_Watson_interview_in_2017.jpg/500px-Emma_Watson_interview_in_2017.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "إيما واتسون",
+      "إيما ستون",
+      "كيرا نايتلي",
+      "ناتالي بورتمان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إيما واتسون",
+      "واتسون",
+      "Emma Watson"
+    ]
+  },
+  {
+    "id": "p_042",
+    "category": "personalities",
+    "subCategory": "music",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/2023-11-16_Gala_de_los_Latin_Grammy%2C_03_%28cropped%2901.jpg/500px-2023-11-16_Gala_de_los_Latin_Grammy%2C_03_%28cropped%2901.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "شاكيرا",
+      "جينيفر لوبيز",
+      "إنريكي إغليسياس",
+      "ريكي مارتن"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "شاكيرا",
+      "Shakira"
+    ]
+  },
+  {
+    "id": "p_043",
+    "category": "personalities",
+    "subCategory": "music",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%282%29_%28cropped%29.png/500px-Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%282%29_%28cropped%29.png?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "تايلور سويفت",
+      "أريانا غراندي",
+      "سيلينا غوميز",
+      "بيلي إيليش"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "تايلور سويفت",
+      "تايلور",
+      "Taylor Swift"
+    ]
+  },
+  {
+    "id": "p_044",
+    "category": "personalities",
+    "subCategory": "music",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg/500px-Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "مايكل جاكسون",
+      "إلفيس بريسلي",
+      "برينس",
+      "فريدي ميركوري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مايكل جاكسون",
+      "جاكسون",
+      "Michael Jackson"
+    ]
+  },
+  {
+    "id": "p_045",
+    "category": "personalities",
+    "subCategory": "music",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg/500px-Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "فريدي ميركوري",
+      "جون لينون",
+      "ديفيد بوي",
+      "ميك جاغر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فريدي ميركوري",
+      "ميركوري",
+      "Freddie Mercury"
+    ]
+  },
+  {
+    "id": "p_046",
+    "category": "personalities",
+    "subCategory": "science",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Mariecurie.jpg/500px-Mariecurie.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "ماري كوري",
+      "روزاليند فرانكلين",
+      "ليز مايتنر",
+      "أدا لوفلايس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ماري كوري",
+      "كوري",
+      "Marie Curie"
+    ]
+  },
+  {
+    "id": "p_047",
+    "category": "personalities",
+    "subCategory": "science",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Thomas_Edison2.jpg/500px-Thomas_Edison2.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "توماس إديسون",
+      "نيكولا تسلا",
+      "ألكسندر غراهام بيل",
+      "جورج وستنغهاوس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "توماس إديسون",
+      "اديسون",
+      "إديسون",
+      "Thomas Edison",
+      "Edison"
+    ]
+  },
+  {
+    "id": "p_048",
+    "category": "personalities",
+    "subCategory": "science",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Neil_Armstrong_pose.jpg/500px-Neil_Armstrong_pose.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "نيل أرمسترونغ",
+      "باز ألدرين",
+      "يوري غاغارين",
+      "مايكل كولينز"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نيل أرمسترونغ",
+      "أرمسترونغ",
+      "ارمسترونغ",
+      "Neil Armstrong",
+      "Armstrong"
+    ]
+  },
+  {
+    "id": "p_049",
+    "category": "personalities",
+    "subCategory": "racing",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Schumacher_china_2012.jpg/500px-Schumacher_china_2012.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "مايكل شوماخر",
+      "لويس هاميلتون",
+      "سباستيان فيتل",
+      "فرناندو ألونسو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مايكل شوماخر",
+      "شوماخر",
+      "Michael Schumacher",
+      "Schumacher"
+    ]
+  },
+  {
+    "id": "p_050",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Charlie_Chaplin_portrait_Getty_1739411952.jpg/500px-Charlie_Chaplin_portrait_Getty_1739411952.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "تشارلي شابلن",
+      "باستر كيتون",
+      "ستان لوريل",
+      "ستيف هارفي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "تشارلي شابلن",
+      "شابلن",
+      "Charlie Chaplin",
+      "Chaplin"
+    ]
+  },
+  {
+    "id": "p_051",
+    "category": "personalities",
+    "subCategory": "politics",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/President_Barack_Obama.jpg/500px-President_Barack_Obama.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "باراك أوباما",
+      "دونالد ترامب",
+      "جو بايدن",
+      "بيل كلينتون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "باراك أوباما",
+      "أوباما",
+      "Obama",
+      "Barack Obama"
+    ]
+  },
+  {
+    "id": "p_052",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pele_con_brasil_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "options": [
+      "بيليه",
+      "دييغو مارادونا",
+      "رونالدو",
+      "زيكو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بيليه",
+      "Pelé",
+      "Pele"
+    ]
+  },
+  {
+    "id": "p_053",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/David_Beckham_UNICEF_%28cropped2%29.jpg/500px-David_Beckham_UNICEF_%28cropped2%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "ديفيد بيكهام",
+      "ستيفن جيرارد",
+      "فرانك لامبارد",
+      "واين روني"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ديفيد بيكهام",
+      "بيكهام",
+      "David Beckham",
+      "Beckham"
+    ]
+  },
+  {
+    "id": "p_054",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Brad_Pitt-69858.jpg/500px-Brad_Pitt-69858.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "براد بيت",
+      "جوني ديب",
+      "توم كروز",
+      "مات ديمون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "براد بيت",
+      "بيت",
+      "Brad Pitt",
+      "Pitt"
+    ]
+  },
+  {
+    "id": "p_055",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Johnny_Depp_2020.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "options": [
+      "جوني ديب",
+      "براد بيت",
+      "روبرت داوني جونيور",
+      "أورلاندو بلوم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جوني ديب",
+      "ديب",
+      "Johnny Depp",
+      "Depp"
+    ]
+  },
+  {
+    "id": "p_056",
+    "category": "personalities",
+    "subCategory": "music",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Adele_2016.jpg/500px-Adele_2016.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "أديل",
+      "تايلور سويفت",
+      "بيونسيه",
+      "ريهانا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أديل",
+      "Adele"
+    ]
+  },
+  {
+    "id": "p_057",
+    "category": "personalities",
+    "subCategory": "royalty",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29_%283-to-4_aspect_ratio%29.jpg/500px-Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29_%283-to-4_aspect_ratio%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "الملكة إليزابيث الثانية",
+      "الأميرة ديانا",
+      "الملكة فيكتوريا",
+      "الملكة رانيا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الملكة إليزابيث الثانية",
+      "إليزابيث الثانية",
+      "إليزابيث",
+      "Elizabeth II",
+      "Queen Elizabeth"
+    ]
+  },
+  {
+    "id": "p_058",
+    "category": "personalities",
+    "subCategory": "business",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Walt_disney_portrait.jpg/500px-Walt_disney_portrait.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "والت ديزني",
+      "ستيف جوبز",
+      "تشارلي شابلن",
+      "هنري فورد"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "والت ديزني",
+      "ديزني",
+      "Walt Disney",
+      "Disney"
+    ]
+  },
+  {
+    "id": "p_059",
+    "category": "personalities",
+    "subCategory": "music",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Rihanna_Fenty_2018.png/500px-Rihanna_Fenty_2018.png?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "ريهانا",
+      "بيونسيه",
+      "نيكي ميناج",
+      "جينيفر لوبيز"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ريهانا",
+      "ريانا",
+      "Rihanna"
+    ]
+  },
+  {
+    "id": "p_060",
+    "category": "personalities",
+    "subCategory": "music",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg/500px-Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "بيونسيه",
+      "ريهانا",
+      "ليدي غاغا",
+      "كيتي بيري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بيونسيه",
+      "Beyonce",
+      "Beyoncé"
+    ]
+  },
+  {
+    "id": "p_061",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Will_Smith_by_Gage_Skidmore.jpg/500px-Will_Smith_by_Gage_Skidmore.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "ويل سميث",
+      "إيدي مورفي",
+      "دواين جونسون",
+      "دينزل واشنطن"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ويل سميث",
+      "سميث",
+      "Will Smith"
+    ]
+  },
+  {
+    "id": "p_062",
+    "category": "personalities",
+    "subCategory": "tennis",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Novak_Djokovi%C4%87_Trophy_Wimbledon_2019-croped_and_edited.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "options": [
+      "نوفاك ديوكوفيتش",
+      "روجر فيدرر",
+      "رافاييل نادال",
+      "أندي موراي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نوفاك ديوكوفيتش",
+      "ديوكوفيتش",
+      "Novak Djokovic",
+      "Djokovic"
+    ]
+  },
+  {
+    "id": "p_063",
+    "category": "personalities",
+    "subCategory": "racing",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg/500px-Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "لويس هاميلتون",
+      "مايكل شوماخر",
+      "سباستيان فيتل",
+      "فرناندو ألونسو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "لويس هاميلتون",
+      "هاميلتون",
+      "Lewis Hamilton",
+      "Hamilton"
+    ]
+  },
+  {
+    "id": "p_064",
+    "category": "personalities",
+    "subCategory": "music",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg/500px-BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "بيلي إيليش",
+      "أريانا غراندي",
+      "سيلينا غوميز",
+      "دوا ليبا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بيلي إيليش",
+      "بيلي ايليش",
+      "Billie Eilish"
+    ]
+  },
+  {
+    "id": "p_065",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Angelina_Jolie-643531_%28cropped%29.jpg/500px-Angelina_Jolie-643531_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "أنجلينا جولي",
+      "سكارليت جوهانسون",
+      "جينيفر أنيستون",
+      "مونيكا بيلوتشي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أنجلينا جولي",
+      "انجلينا جولي",
+      "أنجلينا",
+      "Angelina Jolie",
+      "Jolie"
+    ]
+  },
+  {
+    "id": "p_066",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Arnold_Schwarzenegger_by_Gage_Skidmore_4.jpg/500px-Arnold_Schwarzenegger_by_Gage_Skidmore_4.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "أرنولد شوارزنيغر",
+      "سيلفستر ستالون",
+      "جان كلود فان دام",
+      "دولف لاندغرين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أرنولد شوارزنيغر",
+      "شوارزنيغر",
+      "Arnold Schwarzenegger"
+    ]
+  },
+  {
+    "id": "p_067",
+    "category": "personalities",
+    "subCategory": "historical",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg/500px-Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "تشي غيفارا",
+      "فيدل كاسترو",
+      "سيمون بوليفار",
+      "بابلو نيرودا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "تشي غيفارا",
+      "غيفارا",
+      "تشي",
+      "Che Guevara",
+      "Guevara"
+    ]
+  },
+  {
+    "id": "p_068",
+    "category": "personalities",
+    "subCategory": "historical",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Sir_Winston_Churchill_-_19086236948.jpg/500px-Sir_Winston_Churchill_-_19086236948.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "ونستون تشرشل",
+      "شارل ديغول",
+      "فرانكلين روزفلت",
+      "جوزيف ستالين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ونستون تشرشل",
+      "تشرشل",
+      "Winston Churchill",
+      "Churchill"
+    ]
+  },
+  {
+    "id": "p_069",
+    "category": "personalities",
+    "subCategory": "historical",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mahatma-Gandhi%2C_studio%2C_1931.jpg/500px-Mahatma-Gandhi%2C_studio%2C_1931.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "المهاتما غاندي",
+      "جواهر لال نهرو",
+      "محمد علي جناح",
+      "باغات سينغ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المهاتما غاندي",
+      "غاندي",
+      "Mahatma Gandhi",
+      "Gandhi"
+    ]
+  },
+  {
+    "id": "p_070",
+    "category": "personalities",
+    "subCategory": "royalty",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Diana%2C_Princess_of_Wales_1997_%282%29.jpg/500px-Diana%2C_Princess_of_Wales_1997_%282%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "الأميرة ديانا",
+      "الملكة إليزابيث الثانية",
+      "الملكة رانيا",
+      "غريس كيلي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأميرة ديانا",
+      "ديانا",
+      "Princess Diana",
+      "Diana"
+    ]
+  },
+  {
+    "id": "p_071",
+    "category": "personalities",
+    "subCategory": "painting",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pablo_picasso_1.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "options": [
+      "بابلو بيكاسو",
+      "سالفادور دالي",
+      "فينسنت فان غوخ",
+      "كلود مونيه"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بابلو بيكاسو",
+      "بيكاسو",
+      "Pablo Picasso",
+      "Picasso"
+    ]
+  },
+  {
+    "id": "p_072",
+    "category": "personalities",
+    "subCategory": "painting",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Salvador_Dal%C3%AD_1939.jpg/500px-Salvador_Dal%C3%AD_1939.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "سالفادور دالي",
+      "بابلو بيكاسو",
+      "هنري ماتيس",
+      "مارك شاغال"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سالفادور دالي",
+      "دالي",
+      "Salvador Dali",
+      "Dali",
+      "Dalí"
+    ]
+  },
+  {
+    "id": "p_073",
+    "category": "personalities",
+    "subCategory": "civil_rights",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/The_Rev._Dr._Martin_Luther_King_Jr._Color_Portrait_%28high_quality%29.jpg/500px-The_Rev._Dr._Martin_Luther_King_Jr._Color_Portrait_%28high_quality%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "مارتن لوثر كينغ",
+      "نيلسون مانديلا",
+      "مالكوم إكس",
+      "باراك أوباما"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مارتن لوثر كينغ",
+      "مارتن لوثر كينج",
+      "Martin Luther King"
+    ]
+  },
+  {
+    "id": "p_074",
+    "category": "personalities",
+    "subCategory": "politics",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/John_F._Kennedy%2C_White_House_color_photo_portrait.jpg/500px-John_F._Kennedy%2C_White_House_color_photo_portrait.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "جون كينيدي",
+      "ريتشارد نيكسون",
+      "ليندون جونسون",
+      "فرانكلين روزفلت"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جون كينيدي",
+      "كينيدي",
+      "John F. Kennedy",
+      "JFK",
+      "Kennedy"
+    ]
+  },
+  {
+    "id": "p_075",
+    "category": "personalities",
+    "subCategory": "science",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Alan_Turing_%281951%29_%28crop%29.jpg/500px-Alan_Turing_%281951%29_%28crop%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "آلان تورينغ",
+      "جون فون نيومان",
+      "تشارلز باباج",
+      "كلود شانون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "آلان تورينغ",
+      "تورينغ",
+      "Alan Turing",
+      "Turing"
+    ]
+  },
+  {
+    "id": "p_076",
+    "category": "personalities",
+    "subCategory": "politics",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/500px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "دونالد ترامب",
+      "جو بايدن",
+      "باراك أوباما",
+      "بيل كلينتون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "دونالد ترامب",
+      "ترامب",
+      "Donald Trump",
+      "Trump"
+    ]
+  },
+  {
+    "id": "p_077",
+    "category": "personalities",
+    "subCategory": "music",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Jennifer_Lopez_at_the_2025_Sundance_Film_Festival_%28cropped_3%29.jpg/500px-Jennifer_Lopez_at_the_2025_Sundance_Film_Festival_%28cropped_3%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "جينيفر لوبيز",
+      "شاكيرا",
+      "بيونسيه",
+      "ريهانا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جينيفر لوبيز",
+      "لوبيز",
+      "Jennifer Lopez",
+      "JLo"
+    ]
+  },
+  {
+    "id": "p_078",
+    "category": "personalities",
+    "subCategory": "music",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ArianaGrande-byPhilipRomano2.jpg/500px-ArianaGrande-byPhilipRomano2.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "أريانا غراندي",
+      "سيلينا غوميز",
+      "تايلور سويفت",
+      "ديمي لوفاتو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أريانا غراندي",
+      "أريانا",
+      "Ariana Grande"
+    ]
+  },
+  {
+    "id": "p_079",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Vin_Diesel_by_Gage_Skidmore_2.jpg/500px-Vin_Diesel_by_Gage_Skidmore_2.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "فين ديزل",
+      "دوين جونسون",
+      "جيسون ستاثام",
+      "بول ووكر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فين ديزل",
+      "ديزل",
+      "Vin Diesel"
+    ]
+  },
+  {
+    "id": "p_080",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/TomHolland-byPhilipRomano.jpg/500px-TomHolland-byPhilipRomano.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "توم هولاند",
+      "أندرو غارفيلد",
+      "توبي ماغواير",
+      "روبرت باتينسون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "توم هولاند",
+      "هولاند",
+      "Tom Holland"
+    ]
+  },
+  {
+    "id": "p_081",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Luis_Su%C3%A1rez_2026_%28cropped%29.jpg/500px-Luis_Su%C3%A1rez_2026_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "لويس سواريز",
+      "سيرجيو أغويرو",
+      "إدينسون كافاني",
+      "دييغو فورلان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "لويس سواريز",
+      "سواريز",
+      "Luis Suarez",
+      "Suarez",
+      "Suárez"
+    ]
+  },
+  {
+    "id": "p_082",
+    "category": "personalities",
+    "subCategory": "youtube",
+    "difficulty": "easy",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/MrBeast_in_2026_%28cropped_4%29.png/500px-MrBeast_in_2026_%28cropped_4%29.png?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "مستر بيست",
+      "بيودي باي",
+      "ماركيبلاير",
+      "دود بيرفكت"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مستر بيست",
+      "مستر بيست جيمي دونالدسون",
+      "MrBeast",
+      "Jimmy Donaldson"
+    ]
+  },
+  {
+    "id": "p_083",
+    "category": "personalities",
+    "subCategory": "basketball",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Kevin_Durant%2C_Paris_2024_%28cropped%29.jpg/500px-Kevin_Durant%2C_Paris_2024_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "كيفن دورانت",
+      "كيلي تومسون",
+      "درايموند غرين",
+      "راسل ويستبروك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كيفن دورانت",
+      "دورانت",
+      "Kevin Durant",
+      "Durant"
+    ]
+  },
+  {
+    "id": "p_084",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Keanu_Reeves_LanaDRPrimavera_310524_%2822_of_147%29_%2853765066346%29_%28cropped%29.jpg/500px-Keanu_Reeves_LanaDRPrimavera_310524_%2822_of_147%29_%2853765066346%29_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "كيانو ريفز",
+      "توم كروز",
+      "توم هاردي",
+      "ليام نيسون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كيانو ريفز",
+      "كيانو",
+      "Keanu Reeves",
+      "Reeves"
+    ]
+  },
+  {
+    "id": "p_085",
+    "category": "personalities",
+    "subCategory": "music",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Indre_tribute_to_celine_dion.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "options": [
+      "سيلين ديون",
+      "مارايا كاري",
+      "ويتني هيوستن",
+      "شير"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سيلين ديون",
+      "سيلين",
+      "Celine Dion"
+    ]
+  },
+  {
+    "id": "p_086",
+    "category": "personalities",
+    "subCategory": "music",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Eminem_-_Concert_for_Valor_in_Washington%2C_D.C._Nov._11%2C_2014_%282%29_%28Cropped%29.jpg/500px-Eminem_-_Concert_for_Valor_in_Washington%2C_D.C._Nov._11%2C_2014_%282%29_%28Cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "إيمينيم",
+      "دكتور دري",
+      "سنوب دوغ",
+      "جاي زي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إيمينيم",
+      "ايمينيم",
+      "Eminem"
+    ]
+  },
+  {
+    "id": "p_087",
+    "category": "personalities",
+    "subCategory": "mma",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Conor_McGregor_2025.jpeg/500px-Conor_McGregor_2025.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "كونور ماكغريغور",
+      "خابيب نورمحمدوف",
+      "مايك تايسون",
+      "فلويد مايويذر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كونور ماكغريغور",
+      "كونور",
+      "Conor McGregor",
+      "McGregor"
+    ]
+  },
+  {
+    "id": "p_088",
+    "category": "personalities",
+    "subCategory": "business",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg/500px-Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "وارن بافيت",
+      "بيل غيتس",
+      "جيف بيزوس",
+      "جاك ما"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "وارن بافيت",
+      "بافيت",
+      "Warren Buffett",
+      "Buffett"
+    ]
+  },
+  {
+    "id": "p_089",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "medium",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Sylvester_Stallone_Cannes_2019.jpg/500px-Sylvester_Stallone_Cannes_2019.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "سيلفستر ستالون",
+      "أرنولد شوارزنيغر",
+      "جان كلود فان دام",
+      "دولف لاندغرين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سيلفستر ستالون",
+      "ستالون",
+      "Sylvester Stallone",
+      "Stallone"
+    ]
+  },
+  {
+    "id": "p_090",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg/500px-Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "روبرت دي نيرو",
+      "آل باتشينو",
+      "جاك نيكلسون",
+      "داستن هوفمان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "روبرت دي نيرو",
+      "دي نيرو",
+      "Robert De Niro",
+      "De Niro"
+    ]
+  },
+  {
+    "id": "p_091",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Scarlett_Johansson-8588.jpg/500px-Scarlett_Johansson-8588.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "سكارليت جوهانسون",
+      "أنجلينا جولي",
+      "ناتالي بورتمان",
+      "آن هاثاواي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سكارليت جوهانسون",
+      "سكارليت",
+      "Scarlett Johansson",
+      "Johansson"
+    ]
+  },
+  {
+    "id": "p_092",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Ambassador_Bill_White_with_Jean-Claude_Van_Damme_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "options": [
+      "جان كلود فان دام",
+      "ستيفن سيغال",
+      "تشاك نوريس",
+      "دولف لاندغرين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جان كلود فان دام",
+      "فان دام",
+      "Jean-Claude Van Damme",
+      "Van Damme"
+    ]
+  },
+  {
+    "id": "p_093",
+    "category": "personalities",
+    "subCategory": "historical",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Vlad%C3%ADmir_Lenin_%28fotograf%C3%ADa_coloreada%29.jpg/500px-Vlad%C3%ADmir_Lenin_%28fotograf%C3%ADa_coloreada%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "فلاديمير لينين",
+      "جوزيف ستالين",
+      "ليون تروتسكي",
+      "كارل ماركس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فلاديمير لينين",
+      "لينين",
+      "Vladimir Lenin",
+      "Lenin"
+    ]
+  },
+  {
+    "id": "p_094",
+    "category": "personalities",
+    "subCategory": "politics",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Nelson_Mandela-2008_%28edit%29.jpg/500px-Nelson_Mandela-2008_%28edit%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "نيلسون مانديلا",
+      "مارتن لوثر كينغ",
+      "ديزموند توتو",
+      "مالكوم إكس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نيلسون مانديلا",
+      "مانديلا",
+      "Nelson Mandela",
+      "Mandela"
+    ]
+  },
+  {
+    "id": "p_095",
+    "category": "personalities",
+    "subCategory": "racing",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Ayrton_Senna_Pesawat_RC_Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "options": [
+      "أيرتون سينا",
+      "مايكل شوماخر",
+      "ألان بروست",
+      "نيكي لاودا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أيرتون سينا",
+      "سينا",
+      "Ayrton Senna",
+      "Senna"
+    ]
+  },
+  {
+    "id": "p_096",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Jet_Li_2006.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "options": [
+      "جيت لي",
+      "بروس لي",
+      "جاكي شان",
+      "دوني ين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جيت لي",
+      "جيت",
+      "Jet Li"
+    ]
+  },
+  {
+    "id": "p_097",
+    "category": "personalities",
+    "subCategory": "science",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Charles_Darwin_portrait.jpg/500px-Charles_Darwin_portrait.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "تشارلز داروين",
+      "غريغور مندل",
+      "لويس باستور",
+      "ألفريد والاس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "تشارلز داروين",
+      "داروين",
+      "Charles Darwin",
+      "Darwin"
+    ]
+  },
+  {
+    "id": "p_098",
+    "category": "personalities",
+    "subCategory": "science",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg/500px-Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "سيغموند فرويد",
+      "كارل يونغ",
+      "إيفان بافلوف",
+      "جان بياجيه"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سيغموند فرويد",
+      "فرويد",
+      "Sigmund Freud",
+      "Freud"
+    ]
+  },
+  {
+    "id": "p_099",
+    "category": "personalities",
+    "subCategory": "writing",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg/500px-Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "أغاثا كريستي",
+      "فرجينيا وولف",
+      "جين أوستن",
+      "ماري شيللي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أغاثا كريستي",
+      "اغاثا كريستي",
+      "Agatha Christie",
+      "Christie"
+    ]
+  },
+  {
+    "id": "p_100",
+    "category": "personalities",
+    "subCategory": "music",
+    "difficulty": "hard",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/John_Lennon%2C_1974_%28cropped%29.jpg/500px-John_Lennon%2C_1974_%28cropped%29.jpg?utm_source=ar.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "options": [
+      "جون لينون",
+      "بول مكارتني",
+      "ميك جاغر",
+      "فريدي ميركوري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جون لينون",
+      "لينون",
+      "John Lennon",
+      "Lennon"
+    ]
+  },
+  {
+    "id": "s_001",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "كم عدد عظام جسم الإنسان البالغ؟",
+    "options": [
+      "206",
+      "205",
+      "208",
+      "300"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "206",
+      "مئتان وستة",
+      "مئتين وستة",
+      "مئتان وست",
+      "206 عظمة"
+    ]
+  },
+  {
+    "id": "s_002",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "easy",
+    "question": "ما هو الكوكب المعروف بالكوكب الأحمر؟",
+    "options": [
+      "المريخ",
+      "الزهرة",
+      "المشتري",
+      "عطارد"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المريخ",
+      "مريخ",
+      "Mars"
+    ]
+  },
+  {
+    "id": "s_003",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "easy",
+    "question": "ما هو الغاز الذي يحتاجه الإنسان للتنفس؟",
+    "options": [
+      "الأكسجين",
+      "النيتروجين",
+      "ثاني أكسيد الكربون",
+      "الهيدروجين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأكسجين",
+      "اكسجين",
+      "Oxygen",
+      "O2"
+    ]
+  },
+  {
+    "id": "s_004",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هو العضو المسؤول عن ضخ الدم في جسم الإنسان؟",
+    "options": [
+      "القلب",
+      "الرئة",
+      "الكبد",
+      "الدماغ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "القلب",
+      "قلب",
+      "Heart"
+    ]
+  },
+  {
+    "id": "s_005",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هو أكبر عضو في جسم الإنسان؟",
+    "options": [
+      "الجلد",
+      "الكبد",
+      "الرئة",
+      "الدماغ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الجلد",
+      "جلد",
+      "Skin"
+    ]
+  },
+  {
+    "id": "s_006",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "easy",
+    "question": "ما هو الرمز الكيميائي للماء؟",
+    "options": [
+      "H2O",
+      "CO2",
+      "O2",
+      "NaCl"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "H2O",
+      "h2o",
+      "H2o",
+      "H₂O"
+    ]
+  },
+  {
+    "id": "s_007",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "easy",
+    "question": "ما هو أقرب كوكب إلى الشمس؟",
+    "options": [
+      "عطارد",
+      "الزهرة",
+      "الأرض",
+      "المريخ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عطارد",
+      "Mercury"
+    ]
+  },
+  {
+    "id": "s_008",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "كم عدد الأسنان الكاملة عند الإنسان البالغ؟",
+    "options": [
+      "32",
+      "28",
+      "30",
+      "36"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "32",
+      "اثنان وثلاثون",
+      "اثنين وثلاثين",
+      "32 سن"
+    ]
+  },
+  {
+    "id": "s_009",
+    "category": "science",
+    "subCategory": "earth_science",
+    "difficulty": "easy",
+    "question": "ما هو أكبر محيط في العالم؟",
+    "options": [
+      "المحيط الهادئ",
+      "المحيط الأطلسي",
+      "المحيط الهندي",
+      "المحيط المتجمد الشمالي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المحيط الهادئ",
+      "الهادئ",
+      "المحيط الهادي",
+      "Pacific"
+    ]
+  },
+  {
+    "id": "s_010",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "easy",
+    "question": "ما هي وحدة قياس القوة في النظام الدولي؟",
+    "options": [
+      "النيوتن",
+      "الجول",
+      "الواط",
+      "الباسكال"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النيوتن",
+      "نيوتن",
+      "Newton",
+      "N"
+    ]
+  },
+  {
+    "id": "s_011",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "ما هو العضو المسؤول عن إفراز هرمون الأنسولين في جسم الإنسان؟",
+    "options": [
+      "البنكرياس",
+      "الكبد",
+      "الكلية",
+      "الطحال"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البنكرياس",
+      "بنكرياس",
+      "Pancreas"
+    ]
+  },
+  {
+    "id": "s_012",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "medium",
+    "question": "ما هو الغاز الأكثر وفرة في الغلاف الجوي للأرض؟",
+    "options": [
+      "النيتروجين",
+      "الأكسجين",
+      "الأرجون",
+      "ثاني أكسيد الكربون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النيتروجين",
+      "نيتروجين",
+      "Nitrogen",
+      "N2"
+    ]
+  },
+  {
+    "id": "s_013",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "medium",
+    "question": "كم دقيقة يستغرق ضوء الشمس تقريباً للوصول إلى الأرض؟",
+    "options": [
+      "8 دقائق",
+      "1 دقيقة",
+      "15 دقيقة",
+      "30 ثانية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "8",
+      "8 دقائق",
+      "8 دقايق",
+      "ثماني دقائق",
+      "ثمانية دقائق",
+      "8 د",
+      "8 minutes"
+    ]
+  },
+  {
+    "id": "s_014",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "medium",
+    "question": "من هو العالم الذي وضع قوانين الحركة الثلاثة؟",
+    "options": [
+      "إسحاق نيوتن",
+      "ألبرت أينشتاين",
+      "غاليليو غاليلي",
+      "نيكولا تسلا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إسحاق نيوتن",
+      "اسحاق نيوتن",
+      "نيوتن",
+      "Isaac Newton",
+      "Newton"
+    ]
+  },
+  {
+    "id": "s_015",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "medium",
+    "question": "ما هو الرقم الهيدروجيني للماء النقي عند 25 درجة مئوية؟",
+    "options": [
+      "7",
+      "0",
+      "14",
+      "5"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "7",
+      "سبعة",
+      "7 pH",
+      "pH 7"
+    ]
+  },
+  {
+    "id": "s_016",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "ما هي أكبر خلية في جسم الإنسان من حيث الحجم؟",
+    "options": [
+      "البويضة",
+      "الخلية العصبية",
+      "خلية العضلة",
+      "كرية الدم الحمراء"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البويضة",
+      "بويضة",
+      "الخلية البيضية",
+      "Ovum",
+      "Egg cell"
+    ]
+  },
+  {
+    "id": "s_017",
+    "category": "science",
+    "subCategory": "earth_science",
+    "difficulty": "medium",
+    "question": "ما هو أصلب معدن طبيعي معروف؟",
+    "options": [
+      "الألماس",
+      "الكوارتز",
+      "الحديد",
+      "الغرانيت"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الألماس",
+      "الماس",
+      "الماظ",
+      "Diamond"
+    ]
+  },
+  {
+    "id": "s_018",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "ما هو الغاز الناتج عن عملية البناء الضوئي في النبات؟",
+    "options": [
+      "الأكسجين",
+      "ثاني أكسيد الكربون",
+      "النيتروجين",
+      "الميثان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأكسجين",
+      "اكسجين",
+      "Oxygen",
+      "O2"
+    ]
+  },
+  {
+    "id": "s_019",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "medium",
+    "question": "ما هو الكوكب الأكبر في المجموعة الشمسية؟",
+    "options": [
+      "المشتري",
+      "زحل",
+      "أورانوس",
+      "نبتون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المشتري",
+      "مشتري",
+      "Jupiter"
+    ]
+  },
+  {
+    "id": "s_020",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "medium",
+    "question": "ما هي وحدة قياس الطاقة أو الشغل في النظام الدولي؟",
+    "options": [
+      "الجول",
+      "النيوتن",
+      "الواط",
+      "الأمبير"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الجول",
+      "جول",
+      "Joule",
+      "J"
+    ]
+  },
+  {
+    "id": "s_021",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "hard",
+    "question": "ما هو العنصر الكيميائي الذي رمزه Fe؟",
+    "options": [
+      "الحديد",
+      "الفلور",
+      "الفرانسيوم",
+      "الفوسفور"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الحديد",
+      "حديد",
+      "Iron",
+      "Fe"
+    ]
+  },
+  {
+    "id": "s_022",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "hard",
+    "question": "كم عدد الكروموسومات في الخلية الجسدية البشرية الطبيعية؟",
+    "options": [
+      "46",
+      "23",
+      "44",
+      "48"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "46",
+      "ستة وأربعون",
+      "ست واربعون",
+      "46 كروموسوم",
+      "23 زوج"
+    ]
+  },
+  {
+    "id": "s_023",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "hard",
+    "question": "من هي العالمة التي اكتشفت عنصري الراديوم والبولونيوم مع زوجها؟",
+    "options": [
+      "ماري كوري",
+      "روزاليند فرانكلين",
+      "ليز مايتنر",
+      "أدا لوفلايس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ماري كوري",
+      "ماري كورى",
+      "مدام كوري",
+      "كوري",
+      "Marie Curie",
+      "Curie"
+    ]
+  },
+  {
+    "id": "s_024",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "hard",
+    "question": "ما اسم المجرة التي تقع فيها الأرض؟",
+    "options": [
+      "درب التبانة",
+      "أندروميدا",
+      "المرأة المسلسلة",
+      "سحابة ماجلان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "درب التبانة",
+      "درب التبانه",
+      "مجرة درب التبانة",
+      "مجرة الطريق اللبني",
+      "Milky Way"
+    ]
+  },
+  {
+    "id": "s_025",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "hard",
+    "question": "ما هو الغاز الخامل الأكثر وفرة في الغلاف الجوي للأرض؟",
+    "options": [
+      "الأرجون",
+      "النيون",
+      "الهيليوم",
+      "الكريبتون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأرجون",
+      "ارجون",
+      "Argon",
+      "Ar"
+    ]
+  },
+  {
+    "id": "s_026",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "easy",
+    "question": "ما هو الكوكب الشهير بحلقاته الجميلة؟",
+    "options": [
+      "زحل",
+      "المشتري",
+      "نبتون",
+      "أورانوس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "زحل",
+      "Saturn"
+    ]
+  },
+  {
+    "id": "s_027",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "easy",
+    "question": "ما هو المعدن الوحيد السائل في درجة حرارة الغرفة؟",
+    "options": [
+      "الزئبق",
+      "الحديد",
+      "الذهب",
+      "الألمنيوم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الزئبق",
+      "زئبق",
+      "Mercury"
+    ]
+  },
+  {
+    "id": "s_028",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هو أكبر حيوان على وجه الأرض؟",
+    "options": [
+      "الحوت الأزرق",
+      "الفيل الأفريقي",
+      "القروش البيضاء",
+      "الزرافة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الحوت الأزرق",
+      "حوت ازرق",
+      "الحوت الازرق",
+      "Blue whale"
+    ]
+  },
+  {
+    "id": "s_029",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "easy",
+    "question": "ما هو الجزء الموجود في مركز الذرة؟",
+    "options": [
+      "النواة",
+      "الإلكترون",
+      "البروتون الحر",
+      "الغلاف الخارجي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النواة",
+      "نواة",
+      "Nucleus"
+    ]
+  },
+  {
+    "id": "s_030",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما اسم العملية التي يصنع بها النبات غذاءه؟",
+    "options": [
+      "البناء الضوئي",
+      "التنفس الخلوي",
+      "النتح",
+      "الهضم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البناء الضوئي",
+      "البناء الضوئى",
+      "بناء ضوئي",
+      "Photosynthesis"
+    ]
+  },
+  {
+    "id": "s_031",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "easy",
+    "question": "ما هو الغاز الذي تمتصه النباتات من الهواء لصنع غذائها؟",
+    "options": [
+      "ثاني أكسيد الكربون",
+      "الأكسجين",
+      "النيتروجين",
+      "الهيليوم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ثاني اكسيد الكربون",
+      "ثاني أكسيد الكربون",
+      "CO2",
+      "Carbon dioxide"
+    ]
+  },
+  {
+    "id": "s_032",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هو العلم الذي يدرس الكائنات الحية؟",
+    "options": [
+      "علم الأحياء",
+      "علم الفلك",
+      "علم الكيمياء",
+      "علم الأرض"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "علم الاحياء",
+      "علم الأحياء",
+      "الاحياء",
+      "الأحياء",
+      "Biology"
+    ]
+  },
+  {
+    "id": "s_033",
+    "category": "science",
+    "subCategory": "health",
+    "difficulty": "easy",
+    "question": "ما هو الفيتامين الذي يصنعه الجسم عند التعرض لأشعة الشمس؟",
+    "options": [
+      "فيتامين د",
+      "فيتامين سي",
+      "فيتامين أ",
+      "فيتامين ب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فيتامين د",
+      "فيتامين D",
+      "فيتامين دي",
+      "Vitamin D",
+      "د"
+    ]
+  },
+  {
+    "id": "s_034",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هو العضو المسؤول عن تنقية الدم من السموم وتكوين البول؟",
+    "options": [
+      "الكلية",
+      "الرئة",
+      "المعدة",
+      "القلب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكلية",
+      "الكلى",
+      "كليه",
+      "كلى",
+      "Kidney",
+      "Kidneys"
+    ]
+  },
+  {
+    "id": "s_035",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "easy",
+    "question": "ما هو الكوكب المعروف بتوأم الأرض؟",
+    "options": [
+      "الزهرة",
+      "المريخ",
+      "عطارد",
+      "المشتري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الزهرة",
+      "زهره",
+      "Venus"
+    ]
+  },
+  {
+    "id": "s_036",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "medium",
+    "question": "من هو العالم الذي رتب العناصر الكيميائية في الجدول الدوري؟",
+    "options": [
+      "مندليف",
+      "أينشتاين",
+      "نيوتن",
+      "داروين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مندليف",
+      "مندلييف",
+      "منليف",
+      "Mendeleev",
+      "Mendeleyev"
+    ]
+  },
+  {
+    "id": "s_037",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "medium",
+    "question": "ما هي القوة التي تجذب الأجسام نحو مركز الأرض؟",
+    "options": [
+      "الجاذبية",
+      "المغناطيسية",
+      "الاحتكاك",
+      "القصور الذاتي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الجاذبية",
+      "جاذبيه",
+      "جاذبية الارض",
+      "Gravity"
+    ]
+  },
+  {
+    "id": "s_038",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "medium",
+    "question": "ما هو الرمز الكيميائي لعنصر الذهب؟",
+    "options": [
+      "Au",
+      "Ag",
+      "Go",
+      "Gd"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "Au",
+      "au",
+      "AU",
+      "الذهب"
+    ]
+  },
+  {
+    "id": "s_039",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "ما هو الجزيء الذي يحمل الصفات الوراثية في الكائنات الحية؟",
+    "options": [
+      "DNA",
+      "RNA",
+      "ATP",
+      "H2O"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "DNA",
+      "الحمض النووي",
+      "الحمض النووي dna",
+      "dna",
+      "دي ان ايه"
+    ]
+  },
+  {
+    "id": "s_040",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "ما هو أكبر عضو داخلي في جسم الإنسان؟",
+    "options": [
+      "الكبد",
+      "الدماغ",
+      "القلب",
+      "المعدة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكبد",
+      "كبد",
+      "Liver"
+    ]
+  },
+  {
+    "id": "s_041",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "ما هو الجزء المسؤول عن إنتاج الطاقة في الخلية؟",
+    "options": [
+      "الميتوكوندريا",
+      "النواة",
+      "الرايبوسوم",
+      "الفجوة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الميتوكوندريا",
+      "ميتوكوندريا",
+      "المتقدرة",
+      "Mitochondria"
+    ]
+  },
+  {
+    "id": "s_042",
+    "category": "science",
+    "subCategory": "medicine",
+    "difficulty": "medium",
+    "question": "من هو العالم الذي اكتشف البنسلين؟",
+    "options": [
+      "ألكسندر فلمنج",
+      "لويس باستور",
+      "ماري كوري",
+      "إدوارد جينر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكسندر فلمنج",
+      "ألكسندر فلمنج",
+      "فلمنج",
+      "Alexander Fleming",
+      "Fleming"
+    ]
+  },
+  {
+    "id": "s_043",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "medium",
+    "question": "ما هو أكثر معدن وفرة في القشرة الأرضية؟",
+    "options": [
+      "الألمنيوم",
+      "الحديد",
+      "النحاس",
+      "الذهب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الالمنيوم",
+      "الألمنيوم",
+      "الالومنيوم",
+      "الألومنيوم",
+      "Aluminum",
+      "Aluminium"
+    ]
+  },
+  {
+    "id": "s_044",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "medium",
+    "question": "ما هي وحدة قياس المقاومة الكهربائية؟",
+    "options": [
+      "الأوم",
+      "الفولت",
+      "الأمبير",
+      "الواط"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الاوم",
+      "الأوم",
+      "اوم",
+      "أوم",
+      "Ohm"
+    ]
+  },
+  {
+    "id": "s_045",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "medium",
+    "question": "ما هي الظاهرة التي ينتج عنها قوس قزح في السماء؟",
+    "options": [
+      "انكسار الضوء",
+      "انعكاس الصوت",
+      "الخسوف",
+      "الكسوف"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "انكسار الضوء",
+      "انكسار ضوء",
+      "تشتت الضوء",
+      "Refraction"
+    ]
+  },
+  {
+    "id": "s_046",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "hard",
+    "question": "ما هو العنصر الكيميائي الأخف والأكثر وفرة في الكون؟",
+    "options": [
+      "الهيدروجين",
+      "الهيليوم",
+      "الأكسجين",
+      "الكربون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الهيدروجين",
+      "هيدروجين",
+      "Hydrogen"
+    ]
+  },
+  {
+    "id": "s_047",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "hard",
+    "question": "من هو العالم الذي اكتشف الإلكترون؟",
+    "options": [
+      "جوزيف طومسون",
+      "نيلز بور",
+      "أرنست رذرفورد",
+      "جيمس شادويك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جوزيف طومسون",
+      "طومسون",
+      "J.J. Thomson",
+      "Thomson"
+    ]
+  },
+  {
+    "id": "s_048",
+    "category": "science",
+    "subCategory": "earth_science",
+    "difficulty": "hard",
+    "question": "ما هو العلم الذي يدرس الأحافير وبقايا الكائنات القديمة؟",
+    "options": [
+      "علم الأحافير",
+      "علم الأحياء",
+      "علم الفلك",
+      "علم النفس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "علم الاحافير",
+      "علم الأحافير",
+      "علم الحفريات",
+      "الاحافير",
+      "Paleontology"
+    ]
+  },
+  {
+    "id": "s_049",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "hard",
+    "question": "ما هي الجسيمات ذات الشحنة الكهربائية السالبة في الذرة؟",
+    "options": [
+      "الإلكترون",
+      "البروتون",
+      "النيوترون",
+      "الكوارك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الالكترون",
+      "الإلكترون",
+      "الكترون",
+      "Electron"
+    ]
+  },
+  {
+    "id": "s_050",
+    "category": "science",
+    "subCategory": "medicine",
+    "difficulty": "hard",
+    "question": "ما هو المرض الناتج عن نقص فيتامين سي في الجسم؟",
+    "options": [
+      "الإسقربوط",
+      "الكساح",
+      "الأنيميا",
+      "السكري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الاسقربوط",
+      "الإسقربوط",
+      "اسقربوط",
+      "داء الاسقربوط",
+      "Scurvy"
+    ]
+  }
 ]
-
