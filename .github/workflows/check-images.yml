@@ -13,79 +13,74 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Validate image URLs
+      - name: Install requests
+        run: pip install requests
+
+      - name: Validate image URLs directly
         run: |
           python3 - << 'EOF'
-          import json, re, urllib.parse, urllib.request
+          import json, sys
           from pathlib import Path
+          from concurrent.futures import ThreadPoolExecutor
+          import requests
 
           path = Path("assets/questions/questions.json")
           data = json.loads(path.read_text(encoding="utf-8").lstrip("\ufeff"))
 
+          if isinstance(data, dict):
+              for v in data.values():
+                  if isinstance(v, list):
+                      data = v
+                      break
+
           urls = []
           for q in data:
-              url = q.get("imageUrl")
-              if url and isinstance(url, str):
-                  urls.append((q.get("id", "unknown"), url.strip()))
+              if isinstance(q, dict):
+                  url = q.get("imageUrl")
+                  if url and isinstance(url, str) and url.strip():
+                      urls.append((q.get("id", "unknown"), url.strip()))
 
           print(f"Total image URLs: {len(urls)}")
 
-          # استخراج أسماء الملفات من روابط Special:FilePath
-          titles = {}
-          other_urls = []
-          for qid, u in urls:
-              m = re.search(r"Special:FilePath/([^?]+)", u)
-              if m:
-                  fname = urllib.parse.unquote(m.group(1))
-                  titles[qid] = f"File:{fname}"
-              else:
-                  other_urls.append((qid, u))
+          UA = "QuestionGameChecker/1.0 (https://github.com/Mohammadarour/question-game)"
+          session = requests.Session()
+          session.headers.update({"User-Agent": UA})
 
-          missing = []
-
-          # فحص عبر Wikimedia API على دفعات (50 عنوان لكل طلب)
-          keys = list(titles.keys())
-          for i in range(0, len(keys), 50):
-              chunk = keys[i:i+50]
-              batch_titles = "|".join(titles[k] for k in chunk)
-              api = (
-                  "https://commons.wikimedia.org/w/api.php?"
-                  "action=query&format=json&titles="
-                  + urllib.parse.quote(batch_titles)
-              )
-              req = urllib.request.Request(
-                  api,
-                  headers={"User-Agent": "QuestionGameChecker/1.0 (GitHub Actions)"}
-              )
-              with urllib.request.urlopen(req, timeout=30) as resp:
-                  res = json.loads(resp.read().decode("utf-8"))
-
-              pages = res.get("query", {}).get("pages", {})
-              missing_titles = {p.get("title") for p in pages.values() if "missing" in p}
-
-              for qid in chunk:
-                  if titles[qid] in missing_titles or not any(
-                      p.get("title") == titles[qid] for p in pages.values()
-                  ):
-                      missing.append((qid, urls_dict[qid] if False else titles[qid]))
-
-          # فحص الروابط اللي مو Special:FilePath مباشرة
-          for qid, u in other_urls:
+          def check(item):
+              qid, url = item
               try:
-                  req = urllib.request.Request(
-                      u, method="HEAD",
-                      headers={"User-Agent": "QuestionGameChecker/1.0"}
-                  )
-                  with urllib.request.urlopen(req, timeout=20) as r:
-                      if r.status >= 400:
-                          missing.append((qid, u))
-              except Exception:
-                  missing.append((qid, u))
+                  # بعض خوادم ويكيميديا ترفض HEAD أحياناً، نجرب GET stream
+                  r = session.head(url, allow_redirects=True, timeout=20)
+                  if r.status_code == 405 or r.status_code == 403:
+                      r = session.get(url, allow_redirects=True, timeout=20, stream=True)
+                      status = r.status_code
+                      ctype = r.headers.get("Content-Type", "")
+                      r.close()
+                  else:
+                      status = r.status_code
+                      ctype = r.headers.get("Content-Type", "")
 
-          if missing:
-              print(f"\n❌ Missing/broken images ({len(missing)}):")
-              for qid, title in missing:
-                  print(f"  - {qid}: {title}")
+                  ok = (status == 200 and ("image" in ctype or url.lower().endswith((".jpg", ".jpeg", ".png", ".webp", ".svg", ".gif")) or status == 200))
+                  # Wikimedia ترجع 200 بعد التحويل للصورة
+                  return (qid, url, status, ctype, ok)
+              except Exception as e:
+                  return (qid, url, "ERR", str(e), False)
+
+          results = []
+          with ThreadPoolExecutor(max_workers=12) as ex:
+              for res in ex.map(check, urls):
+                  results.append(res)
+
+          broken = [r for r in results if not r[4]]
+          valid = [r for r in results if r[4]]
+
+          print(f"✅ Valid: {len(valid)} / {len(urls)}")
+
+          if broken:
+              print(f"\n❌ Broken images ({len(broken)}):")
+              for qid, url, status, ctype, ok in broken:
+                  print(f"  - {qid} [{status}] {ctype}: {url}")
+              sys.exit(1)
           else:
-              print("\n✅ All image URLs are valid!")
+              print("\n🎉 All image URLs are valid!")
           EOF
