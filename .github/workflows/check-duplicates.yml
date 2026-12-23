@@ -81,9 +81,29 @@ jobs:
               tokens = [t for t in s.split() if t and t not in fillers]
               return ' '.join(tokens)
 
-          by_id, by_fact, by_norm = {}, {}, {}
-          dup_id, dup_fact, dup_norm = [], [], []
-          groups = defaultdict(list)
+          def get_correct_text(q):
+              acc = q.get('acceptedAnswers')
+              if isinstance(acc, list) and acc:
+                  return str(acc[0]).strip()
+              opts = q.get('options')
+              idx = q.get('correctIndex')
+              if isinstance(opts, list) and isinstance(idx, int) and 0 <= idx < len(opts):
+                  return str(opts[idx]).strip()
+              return ''
+
+          by_id, by_fact = {}, {}
+          dup_id, dup_fact = [], []
+
+          by_norm = {}
+          dup_norm = []
+
+          # للأسئلة المصورة: كشف تكرار نفس الصورة أو نفس الشخص الصحيح
+          by_image = {}
+          dup_image = []
+          by_person_answer = {}
+          dup_person_answer = []
+
+          groups_text = defaultdict(list)
 
           for q in questions:
               qid = str(q.get('id', '')).strip()
@@ -103,17 +123,40 @@ jobs:
 
               text = q.get('question', '')
               norm = normalize_ar(text)
-              if norm:
-                  h = hashlib.sha1(norm.encode('utf-8')).hexdigest()
-                  if h in by_norm:
-                      dup_norm.append((h, by_norm[h][0], q))
-                  else:
-                      by_norm[h] = (q, norm)
-                  groups[q.get('category', 'unknown')].append((q, norm))
+              image_url = str(q.get('imageUrl') or q.get('imageAsset') or q.get('image') or '').strip()
+              correct = get_correct_text(q)
+              correct_norm = normalize_ar(correct)
+              is_image_q = bool(image_url)
+
+              if is_image_q:
+                  # 1) تكرار نفس الصورة
+                  if image_url:
+                      img_key = image_url.split('?')[0].lower()
+                      if img_key in by_image:
+                          dup_image.append((img_key, by_image[img_key], q))
+                      else:
+                          by_image[img_key] = q
+
+                  # 2) تكرار نفس الشخص الصحيح داخل نفس التصنيف الفرعي
+                  if correct_norm:
+                      p_key = f"{q.get('category','')}|{q.get('subCategory','')}|{correct_norm}"
+                      if p_key in by_person_answer:
+                          dup_person_answer.append((p_key, by_person_answer[p_key], q))
+                      else:
+                          by_person_answer[p_key] = q
+              else:
+                  # الأسئلة النصية العادية
+                  if norm:
+                      h = hashlib.sha1(norm.encode('utf-8')).hexdigest()
+                      if h in by_norm:
+                          dup_norm.append((h, by_norm[h][0], q))
+                      else:
+                          by_norm[h] = (q, norm)
+                      groups_text[q.get('category', 'unknown')].append((q, norm))
 
           fuzzy_pairs = []
           threshold = 90
-          for cat, items in groups.items():
+          for cat, items in groups_text.items():
               n = len(items)
               for i in range(n):
                   q1, s1 = items[i]
@@ -128,8 +171,10 @@ jobs:
           print("\n=== SUMMARY ===")
           print(f"Duplicate IDs: {len(dup_id)}")
           print(f"Duplicate factKey: {len(dup_fact)}")
-          print(f"Duplicate normalized text: {len(dup_norm)}")
-          print(f"Fuzzy similar pairs (>={threshold}): {len(fuzzy_pairs)}")
+          print(f"Duplicate normalized text (non-image): {len(dup_norm)}")
+          print(f"Fuzzy similar pairs (>=90, non-image): {len(fuzzy_pairs)}")
+          print(f"Duplicate images (same imageUrl/imageAsset): {len(dup_image)}")
+          print(f"Duplicate correct person/answer (image questions): {len(dup_person_answer)}")
 
           def show(title, items, limit=30):
               if not items:
@@ -139,26 +184,23 @@ jobs:
                   if title == "Fuzzy":
                       score, q1, q2 = item
                       print(f"{idx}. score={score:.1f}")
-                      print(f"   {q1.get('_file')} | {q1.get('id')} | {q1.get('question')}")
-                      print(f"   {q2.get('_file')} | {q2.get('id')} | {q2.get('question')}")
-                  elif title == "ID":
-                      qid, q1, q2 = item
-                      print(f"{idx}. id={qid}")
-                      print(f"   {q1.get('_file')} | {q1.get('question')}")
-                      print(f"   {q2.get('_file')} | {q2.get('question')}")
-                  else:
+                      print(f"   {q1.get('id')} | {q1.get('question')}")
+                      print(f"   {q2.get('id')} | {q2.get('question')}")
+                  elif title in ("ID", "factKey", "Normalized", "Image", "PersonAnswer"):
                       key, q1, q2 = item
                       print(f"{idx}. key={key}")
-                      print(f"   {q1.get('_file')} | {q1.get('id')} | {q1.get('question')}")
-                      print(f"   {q2.get('_file')} | {q2.get('id')} | {q2.get('question')}")
+                      print(f"   {q1.get('id')} | {q1.get('question')}")
+                      print(f"   {q2.get('id')} | {q2.get('question')}")
 
           show("ID", dup_id)
           show("factKey", dup_fact)
           show("Normalized", dup_norm)
           show("Fuzzy", fuzzy_pairs)
+          show("Image", dup_image)
+          show("PersonAnswer", dup_person_answer)
 
-          if dup_id or dup_fact or dup_norm or fuzzy_pairs:
-              print("\n⚠️ Duplicates found. Review the list above.")
+          if dup_id or dup_fact or dup_norm or fuzzy_pairs or dup_image or dup_person_answer:
+              print("\n⚠️ Potential duplicates found. Review the lists above.")
           else:
               print("\n✅ No duplicates found.")
           EOF
