@@ -7098,5 +7098,254 @@
   "options": ["الكربون", "الأكسجين", "النيتروجين", "الحديد"],
   "correctIndex": 0,
   "acceptedAnswers": ["الكربون", "كربون", "Carbon", "C"]
-}
-]
+}, 
+{
+  "id": "s_076",
+  "category": "science",
+  "subCategory": "biology",
+  "difficulty": "easy",
+  "question": "ما هو الحيوان المعروف بملك الغابة؟",
+  "options": ["الأسد", "النمر", "الفيل", "الذئب"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الاسد", "الأسد", "اسد", "أسد", "Lion"]
+},
+{
+  "id": "s_077",
+  "category": "science",
+  "subCategory": "biology",
+  "difficulty": "easy",
+  "question": "ما هو العضو المسؤول عن حاسة السمع في الإنسان؟",
+  "options": ["الأذن", "العين", "الأنف", "اللسان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الاذن", "الأذن", "اذن", "أذن", "Ear"]
+},
+{
+  "id": "s_078",
+  "category": "science",
+  "subCategory": "biology",
+  "difficulty": "easy",
+  "question": "ما هي الحاسة المرتبطة بحاسة الشم؟",
+  "options": ["الأنف", "الأذن", "العين", "اليد"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الانف", "الأنف", "انف", "أنف", "Nose"]
+},
+{
+  "id": "s_079",
+  "category": "science",
+  "subCategory": "biology",
+  "difficulty": "easy",
+  "question": "ما هو جزء النبات الذي يمتص الماء والأملاح من التربة؟",
+  "options": ["الجذور", "الأوراق", "الساق", "الزهرة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الجذور", "جذور", "الجذر", "Roots"]
+},
+{
+  "id": "s_080",
+  "category": "science",
+  "subCategory": "physics",
+  "difficulty": "easy",
+  "question": "كم عدد ألوان قوس قزح؟",
+  "options": ["7", "5", "6", "8"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["7", "٧", "سبعة", "سبع", "سبعه"]
+},
+{
+  "id": "s_081",
+  "category": "science",
+  "subCategory": "chemistry",
+  "difficulty": "easy",
+  "question": "ما هو المعدن الأصفر الثمين المعروف عالمياً؟",
+  "options": ["الذهب", "الفضة", "النحاس", "الحديد"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الذهب", "ذهب", "Gold"]
+},
+{
+  "id": "s_082",
+  "category": "science",
+  "subCategory": "biology",
+  "difficulty": "easy",
+  "question": "ما هي المادة التي تعطي النبات لونه الأخضر؟",
+  "options": ["الكلوروفيل", "الهيموغلوبين", "الكاروتين", "الميلانين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الكلوروفيل", "كلوروفيل", "اليخضور", "Chlorophyll"]
+},
+{
+  "id": "s_083",
+  "category": "science",
+  "subCategory": "chemistry",
+  "difficulty": "medium",
+  "question": "ما هو الرمز الكيميائي لعنصر الفضة؟",
+  "options": ["Ag", "Au", "Fe", "Si"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["Ag", "ag", "AG", "الفضة"]
+},
+{
+  "id": "s_084",
+  "category": "science",
+  "subCategory": "physics",
+  "difficulty": "medium",
+  "question": "من هو العالم الذي اكتشف نواة الذرة؟",
+  "options": ["إرنست رذرفورد", "جوزيف طومسون", "نيلز بور", "جيمس شادويك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ارنست رذرفورد", "إرنست رذرفورد", "رذرفورد", "Rutherford", "Ernest Rutherford"]
+},
+{
+  "id": "s_085",
+  "category": "science",
+  "subCategory": "astronomy",
+  "difficulty": "medium",
+  "question": "ما هو أكبر كوكب صخري في المجموعة الشمسية؟",
+  "options": ["الأرض", "المريخ", "عطارد", "الزهرة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الارض", "الأرض", "ارض", "Earth"]
+},
+{
+  "id": "s_086",
+  "category": "science",
+  "subCategory": "chemistry",
+  "difficulty": "medium",
+  "question": "ما هو الغاز الذي كان يُستخدم قديماً في الثلاجات والبخاخات وسبب تآكل طبقة الأوزون؟",
+  "options": ["الكلوروفلوروكربون", "الأمونيا", "الميثان", "الأوزون"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الكلوروفلوروكربون", "كلوروفلوروكربون", "الفريون", "CFC", "Chlorofluorocarbon"]
+},
+{
+  "id": "s_087",
+  "category": "science",
+  "subCategory": "biology",
+  "difficulty": "medium",
+  "question": "ما هو العضو الذي يخزن العصارة الصفراوية في جسم الإنسان؟",
+  "options": ["المرارة", "البنكرياس", "الطحال", "المعدة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["المرارة", "مراره", "مرارة", "Gallbladder"]
+},
+{
+  "id": "s_088",
+  "category": "science",
+  "subCategory": "biology",
+  "difficulty": "medium",
+  "question": "ما هو العنصر الأكثر وفرة في جسم الإنسان من حيث الكتلة؟",
+  "options": ["الأكسجين", "الكربون", "الهيدروجين", "الكالسيوم"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الاكسجين", "الأكسجين", "اكسجين", "Oxygen"]
+},
+{
+  "id": "s_089",
+  "category": "science",
+  "subCategory": "biology",
+  "difficulty": "medium",
+  "question": "ما هي أسرع حيوان بري في العالم؟",
+  "options": ["الفهد", "الأسد", "الحصان", "الغزال"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الفهد", "فهد", "الشيتا", "الشيتة", "Cheetah"]
+},
+{
+  "id": "s_090",
+  "category": "science",
+  "subCategory": "chemistry",
+  "difficulty": "hard",
+  "question": "ما هو الرمز الكيميائي لعنصر الصوديوم؟",
+  "options": ["Na", "So", "Sd", "Nu"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["Na", "na", "NA", "الصوديوم"]
+},
+{
+  "id": "s_091",
+  "category": "science",
+  "subCategory": "biology",
+  "difficulty": "hard",
+  "question": "ما هو الجزيء المسؤول عن تخزين ونقل الطاقة داخل الخلايا؟",
+  "options": ["ATP", "DNA", "RNA", "NADH"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ATP", "atp", "أي تي بي"]
+},
+{
+  "id": "s_092",
+  "category": "science",
+  "subCategory": "astronomy",
+  "difficulty": "hard",
+  "question": "ما هو الكوكب المعروف بميل محوره الجانبي الكبير (يدور على جانبه)؟",
+  "options": ["أورانوس", "نبتون", "زحل", "المشتري"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["اورانوس", "أورانوس", "Uranus"]
+},
+{
+  "id": "s_093",
+  "category": "science",
+  "subCategory": "physics",
+  "difficulty": "hard",
+  "question": "من هو العالم الذي اكتشف النيوترون؟",
+  "options": ["جيمس شادويك", "إرنست رذرفورد", "نيلز بور", "ألبرت أينشتاين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جيمس شادويك", "شادويك", "James Chadwick", "Chadwick"]
+},
+{
+  "id": "s_094",
+  "category": "science",
+  "subCategory": "biology",
+  "difficulty": "hard",
+  "question": "ما هو الجزء من الدماغ المسؤول عن تنظيم التنفس ونبضات القلب؟",
+  "options": ["جذع الدماغ", "المخيخ", "القشرة المخية", "الحبل الشوكي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جذع الدماغ", "جذع المخ", "Brainstem"]
+},
+{
+  "id": "s_095",
+  "category": "science",
+  "subCategory": "chemistry",
+  "difficulty": "hard",
+  "question": "ما هو المعدن الأفضل والأكثر توصيلاً للكهرباء؟",
+  "options": ["الفضة", "النحاس", "الذهب", "الألمنيوم"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الفضة", "فضه", "فضة", "Silver"]
+},
+{
+  "id": "s_096",
+  "category": "science",
+  "subCategory": "astronomy",
+  "difficulty": "hard",
+  "question": "ما هو اسم أقرب مجرة حلزونية كبيرة إلى مجرتنا (درب التبانة)؟",
+  "options": ["أندروميدا", "المرأة المسلسلة", "سحابة ماجلان", "مجرة الدوامة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["اندروميدا", "أندروميدا", "المراة المسلسلة", "المرأة المسلسلة", "Andromeda"]
+},
+{
+  "id": "s_097",
+  "category": "science",
+  "subCategory": "physics",
+  "difficulty": "hard",
+  "question": "ما هي وحدة قياس التردد في النظام الدولي؟",
+  "options": ["الهرتز", "الواط", "النيوتن", "التسلا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الهرتز", "هرتز", "Hertz", "Hz"]
+},
+{
+  "id": "s_098",
+  "category": "science",
+  "subCategory": "chemistry",
+  "difficulty": "hard",
+  "question": "ما هو الغاز النبيل الأكثر وفرة في الكون بعد الهيدروجين؟",
+  "options": ["الهيليوم", "النيون", "الأرجون", "الكريبتون"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الهيليوم", "هيليوم", "Helium"]
+},
+{
+  "id": "s_099",
+  "category": "science",
+  "subCategory": "biology",
+  "difficulty": "hard",
+  "question": "ما هو نوع الانقسام الخلوي الذي ينتج الأمشاج (الحيوانات المنوية والبويضات)؟",
+  "options": ["الانقسام الاختزالي", "الانقسام المتساوي", "الانقسام الثنائي", "التبرعم"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الانقسام الاختزالي", "انقسام اختزالي", "الاختزالي", "Meiosis"]
+},
+{
+  "id": "s_100",
+  "category": "science",
+  "subCategory": "biology",
+  "difficulty": "hard",
+  "question": "من هو العالم الذي وضع نظام التسمية الثنائية للكائنات الحية؟",
+  "options": ["كارل لينيوس", "تشارلز داروين", "أرسطو", "روبرت هوك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كارل لينيوس", "لينيوس", "Carl Linnaeus", "Linnaeus"]
+} 
