@@ -1,0 +1,164 @@
+name: Check Duplicate Questions
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'assets/questions/**'
+      - 'question_bank/**'
+      - '.github/workflows/check-duplicates.yml'
+
+jobs:
+  check-duplicates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install rapidfuzz
+        run: pip install rapidfuzz
+
+      - name: Run duplicate checker
+        run: |
+          python3 - << 'EOF'
+          import json, re, hashlib, sys
+          from pathlib import Path
+          from collections import defaultdict
+          from rapidfuzz import fuzz
+
+          bank = Path('question_bank')
+          if bank.exists() and any(bank.rglob('*.json')):
+              files = sorted(bank.rglob('*.json'))
+              print(f"Scanning question_bank: {len(files)} files")
+          else:
+              files = [Path('assets/questions/questions.json')]
+              print("Scanning assets/questions/questions.json")
+
+          questions = []
+          for f in files:
+              if not f.exists():
+                  continue
+              try:
+                  raw = f.read_text(encoding='utf-8').lstrip('\ufeff')
+                  data = json.loads(raw)
+              except Exception as e:
+                  print(f"JSON error in {f}: {e}")
+                  sys.exit(1)
+
+              if isinstance(data, dict):
+                  for key in ('questions', 'items', 'data'):
+                      if isinstance(data.get(key), list):
+                          data = data[key]
+                          break
+
+              if not isinstance(data, list):
+                  print(f"Skipping {f}: root is not a list")
+                  continue
+
+              for q in data:
+                  if isinstance(q, dict):
+                      q['_file'] = str(f)
+                      questions.append(q)
+
+          print(f"Total questions loaded: {len(questions)}")
+
+          fillers = {
+              'ما','هو','هي','من','أين','اين','كم','أي','اي','هل','متى',
+              'لماذا','كيف','اذكر','ما هو','ما هي'
+          }
+
+          def normalize_ar(text):
+              if not isinstance(text, str):
+                  return ''
+              s = text.strip().lower()
+              s = re.sub(r'[\u064B-\u065F\u0670\u0640\u200e\u200f\u202a-\u202e\u2066-\u2069]', '', s)
+              s = re.sub(r'[أإآٱ]', 'ا', s)
+              s = s.replace('ة', 'ه').replace('ى', 'ي').replace('ؤ', 'و').replace('ئ', 'ي')
+              s = re.sub(r'[؟?!.,،:;()\[\]{}"\'\-_/\\]', ' ', s)
+              tokens = [t for t in s.split() if t and t not in fillers]
+              return ' '.join(tokens)
+
+          by_id, by_fact, by_norm = {}, {}, {}
+          dup_id, dup_fact, dup_norm = [], [], []
+          groups = defaultdict(list)
+
+          for q in questions:
+              qid = str(q.get('id', '')).strip()
+              if qid:
+                  if qid in by_id:
+                      dup_id.append((qid, by_id[qid], q))
+                  else:
+                      by_id[qid] = q
+
+              fact = q.get('factKey') or q.get('fact_key') or q.get('fact')
+              if fact:
+                  fnorm = str(fact).strip().lower()
+                  if fnorm in by_fact:
+                      dup_fact.append((fnorm, by_fact[fnorm], q))
+                  else:
+                      by_fact[fnorm] = q
+
+              text = q.get('question', '')
+              norm = normalize_ar(text)
+              if norm:
+                  h = hashlib.sha1(norm.encode('utf-8')).hexdigest()
+                  if h in by_norm:
+                      dup_norm.append((h, by_norm[h][0], q))
+                  else:
+                      by_norm[h] = (q, norm)
+                  groups[q.get('category', 'unknown')].append((q, norm))
+
+          fuzzy_pairs = []
+          threshold = 90
+          for cat, items in groups.items():
+              n = len(items)
+              for i in range(n):
+                  q1, s1 = items[i]
+                  for j in range(i + 1, n):
+                      q2, s2 = items[j]
+                      if abs(len(s1) - len(s2)) > max(15, int(0.4 * max(len(s1), len(s2)))):
+                          continue
+                      score = fuzz.token_set_ratio(s1, s2)
+                      if score >= threshold:
+                          fuzzy_pairs.append((score, q1, q2))
+
+          print("\n=== SUMMARY ===")
+          print(f"Duplicate IDs: {len(dup_id)}")
+          print(f"Duplicate factKey: {len(dup_fact)}")
+          print(f"Duplicate normalized text: {len(dup_norm)}")
+          print(f"Fuzzy similar pairs (>={threshold}): {len(fuzzy_pairs)}")
+
+          def show(title, items, limit=30):
+              if not items:
+                  return
+              print(f"\n--- {title} ---")
+              for idx, item in enumerate(items[:limit], 1):
+                  if title == "Fuzzy":
+                      score, q1, q2 = item
+                      print(f"{idx}. score={score:.1f}")
+                      print(f"   {q1.get('_file')} | {q1.get('id')} | {q1.get('question')}")
+                      print(f"   {q2.get('_file')} | {q2.get('id')} | {q2.get('question')}")
+                  elif title == "ID":
+                      qid, q1, q2 = item
+                      print(f"{idx}. id={qid}")
+                      print(f"   {q1.get('_file')} | {q1.get('question')}")
+                      print(f"   {q2.get('_file')} | {q2.get('question')}")
+                  else:
+                      key, q1, q2 = item
+                      print(f"{idx}. key={key}")
+                      print(f"   {q1.get('_file')} | {q1.get('id')} | {q1.get('question')}")
+                      print(f"   {q2.get('_file')} | {q2.get('id')} | {q2.get('question')}")
+
+          show("ID", dup_id)
+          show("factKey", dup_fact)
+          show("Normalized", dup_norm)
+          show("Fuzzy", fuzzy_pairs)
+
+          if dup_id or dup_fact or dup_norm or fuzzy_pairs:
+              print("\n⚠️ Duplicates found. Review the list above.")
+          else:
+              print("\n✅ No duplicates found.")
+          EOF
