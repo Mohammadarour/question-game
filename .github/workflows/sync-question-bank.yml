@@ -1,0 +1,91 @@
+name: Sync Question Bank
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'question_bank/**'
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Merge question_bank into questions.json
+        run: |
+          python3 - << 'EOF'
+          import json, sys
+          from pathlib import Path
+
+          bank = Path("question_bank")
+          if not bank.exists():
+              raise SystemExit("question_bank directory not found!")
+
+          files = sorted(bank.glob("*.json"))
+          if not files:
+              raise SystemExit("No JSON files in question_bank!")
+
+          all_questions = []
+          seen_ids = {}
+          errors = []
+
+          for f in files:
+              try:
+                  data = json.loads(f.read_text(encoding="utf-8").lstrip("\ufeff"))
+              except Exception as e:
+                  raise SystemExit(f"JSON error in {f}: {e}")
+
+              if not isinstance(data, list):
+                  raise SystemExit(f"{f} root is not a list!")
+
+              for q in data:
+                  if not isinstance(q, dict):
+                      continue
+                  qid = str(q.get("id", "")).strip()
+                  if qid:
+                      if qid in seen_ids:
+                          errors.append(f"Duplicate ID '{qid}' in {f.name} and {seen_ids[qid]}")
+                      else:
+                          seen_ids[qid] = f.name
+                  all_questions.append(q)
+
+          if errors:
+              print("❌ Duplicate IDs detected:")
+              for e in errors[:30]:
+                  print("  -", e)
+              sys.exit(1)
+
+          target = Path("assets/questions/questions.json")
+          out = json.dumps(all_questions, ensure_ascii=False, indent=2) + "\n"
+          target.parent.mkdir(parents=True, exist_ok=True)
+
+          current = target.read_text(encoding="utf-8").lstrip("\ufeff") if target.exists() else ""
+
+          if current != out:
+              target.write_text(out, encoding="utf-8")
+              print(f"✅ Merged {len(all_questions)} questions from {len(files)} files.")
+          else:
+              print("No changes in compiled questions.json.")
+          EOF
+
+      - name: Commit compiled questions.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main || true
+          if [ -n "$(git status --porcelain)" ]; then
+            git add assets/questions/questions.json
+            git commit -m "Auto-sync questions.json from question_bank"
+            git push origin HEAD:main
+            echo "Committed updated questions.json"
+          else
+            echo "No changes to commit."
+          fi
