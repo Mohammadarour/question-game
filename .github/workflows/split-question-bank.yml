@@ -1,0 +1,73 @@
+name: Split Questions Into Bank
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  split:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Split questions.json by category
+        run: |
+          python3 - << 'EOF'
+          import json, re
+          from pathlib import Path
+          from collections import defaultdict
+
+          src = Path("assets/questions/questions.json")
+          raw = src.read_text(encoding="utf-8").lstrip("\ufeff")
+          data = json.loads(raw)
+
+          if isinstance(data, dict):
+              for k in ("questions", "items", "data"):
+                  if isinstance(data.get(k), list):
+                      data = data[k]
+                      break
+
+          if not isinstance(data, list):
+              raise SystemExit("questions.json root is not a list!")
+
+          groups = defaultdict(list)
+          for q in data:
+              if not isinstance(q, dict):
+                  continue
+              cat = str(q.get("category") or "misc").strip().lower()
+              safe = re.sub(r"[^a-z0-9_-]+", "_", cat) or "misc"
+              groups[safe].append(q)
+
+          bank = Path("question_bank")
+          bank.mkdir(parents=True, exist_ok=True)
+
+          print("=== Split Summary ===")
+          for cat, items in sorted(groups.items()):
+              out_file = bank / f"{cat}.json"
+              out_file.write_text(
+                  json.dumps(items, ensure_ascii=False, indent=2) + "\n",
+                  encoding="utf-8",
+              )
+              print(f"  {out_file}: {len(items)} questions")
+          print(f"Total categories: {len(groups)}")
+          EOF
+
+      - name: Commit question_bank
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main || true
+          if [ -n "$(git status --porcelain)" ]; then
+            git add question_bank/
+            git commit -m "Split questions into question_bank by category"
+            git push origin HEAD:main
+            echo "Committed question_bank."
+          else
+            echo "No changes."
+          fi
