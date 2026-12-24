@@ -1,0 +1,2015 @@
+[
+  {
+    "id": "s_001",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "كم عدد عظام جسم الإنسان البالغ؟",
+    "options": [
+      "206",
+      "205",
+      "208",
+      "300"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "206",
+      "مئتان وستة",
+      "مئتين وستة",
+      "مئتان وست",
+      "206 عظمة"
+    ]
+  },
+  {
+    "id": "s_002",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "easy",
+    "question": "ما هو الكوكب المعروف بالكوكب الأحمر؟",
+    "options": [
+      "المريخ",
+      "الزهرة",
+      "المشتري",
+      "عطارد"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المريخ",
+      "مريخ",
+      "Mars"
+    ]
+  },
+  {
+    "id": "s_003",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "easy",
+    "question": "ما هو الغاز الذي يحتاجه الإنسان للتنفس؟",
+    "options": [
+      "الأكسجين",
+      "النيتروجين",
+      "ثاني أكسيد الكربون",
+      "الهيدروجين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأكسجين",
+      "اكسجين",
+      "Oxygen",
+      "O2"
+    ]
+  },
+  {
+    "id": "s_004",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هو العضو المسؤول عن ضخ الدم في جسم الإنسان؟",
+    "options": [
+      "القلب",
+      "الرئة",
+      "الكبد",
+      "الدماغ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "القلب",
+      "قلب",
+      "Heart"
+    ]
+  },
+  {
+    "id": "s_005",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هو أكبر عضو في جسم الإنسان؟",
+    "options": [
+      "الجلد",
+      "الكبد",
+      "الرئة",
+      "الدماغ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الجلد",
+      "جلد",
+      "Skin"
+    ]
+  },
+  {
+    "id": "s_006",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "easy",
+    "question": "ما هو الرمز الكيميائي للماء؟",
+    "options": [
+      "H2O",
+      "CO2",
+      "O2",
+      "NaCl"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "H2O",
+      "h2o",
+      "H2o",
+      "H₂O"
+    ]
+  },
+  {
+    "id": "s_007",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "easy",
+    "question": "ما هو أقرب كوكب إلى الشمس؟",
+    "options": [
+      "عطارد",
+      "الزهرة",
+      "الأرض",
+      "المريخ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عطارد",
+      "Mercury"
+    ]
+  },
+  {
+    "id": "s_008",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "كم عدد الأسنان الكاملة عند الإنسان البالغ؟",
+    "options": [
+      "32",
+      "28",
+      "30",
+      "36"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "32",
+      "اثنان وثلاثون",
+      "اثنين وثلاثين",
+      "32 سن"
+    ]
+  },
+  {
+    "id": "s_009",
+    "category": "science",
+    "subCategory": "earth_science",
+    "difficulty": "easy",
+    "question": "ما هو أكبر محيط في العالم؟",
+    "options": [
+      "المحيط الهادئ",
+      "المحيط الأطلسي",
+      "المحيط الهندي",
+      "المحيط المتجمد الشمالي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المحيط الهادئ",
+      "الهادئ",
+      "المحيط الهادي",
+      "Pacific"
+    ]
+  },
+  {
+    "id": "s_010",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "easy",
+    "question": "ما هي وحدة قياس القوة في النظام الدولي؟",
+    "options": [
+      "النيوتن",
+      "الجول",
+      "الواط",
+      "الباسكال"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النيوتن",
+      "نيوتن",
+      "Newton",
+      "N"
+    ]
+  },
+  {
+    "id": "s_011",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "ما هو العضو المسؤول عن إفراز هرمون الأنسولين في جسم الإنسان؟",
+    "options": [
+      "البنكرياس",
+      "الكبد",
+      "الكلية",
+      "الطحال"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البنكرياس",
+      "بنكرياس",
+      "Pancreas"
+    ]
+  },
+  {
+    "id": "s_012",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "medium",
+    "question": "ما هو الغاز الأكثر وفرة في الغلاف الجوي للأرض؟",
+    "options": [
+      "النيتروجين",
+      "الأكسجين",
+      "الأرجون",
+      "ثاني أكسيد الكربون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النيتروجين",
+      "نيتروجين",
+      "Nitrogen",
+      "N2"
+    ]
+  },
+  {
+    "id": "s_013",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "medium",
+    "question": "كم دقيقة يستغرق ضوء الشمس تقريباً للوصول إلى الأرض؟",
+    "options": [
+      "8 دقائق",
+      "1 دقيقة",
+      "15 دقيقة",
+      "30 ثانية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "8",
+      "8 دقائق",
+      "8 دقايق",
+      "ثماني دقائق",
+      "ثمانية دقائق",
+      "8 د",
+      "8 minutes"
+    ]
+  },
+  {
+    "id": "s_014",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "medium",
+    "question": "من هو العالم الذي وضع قوانين الحركة الثلاثة؟",
+    "options": [
+      "إسحاق نيوتن",
+      "ألبرت أينشتاين",
+      "غاليليو غاليلي",
+      "نيكولا تسلا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إسحاق نيوتن",
+      "اسحاق نيوتن",
+      "نيوتن",
+      "Isaac Newton",
+      "Newton"
+    ]
+  },
+  {
+    "id": "s_015",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "medium",
+    "question": "ما هو الرقم الهيدروجيني للماء النقي عند 25 درجة مئوية؟",
+    "options": [
+      "7",
+      "0",
+      "14",
+      "5"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "7",
+      "سبعة",
+      "7 pH",
+      "pH 7"
+    ]
+  },
+  {
+    "id": "s_016",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "ما هي أكبر خلية في جسم الإنسان من حيث الحجم؟",
+    "options": [
+      "البويضة",
+      "الخلية العصبية",
+      "خلية العضلة",
+      "كرية الدم الحمراء"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البويضة",
+      "بويضة",
+      "الخلية البيضية",
+      "Ovum",
+      "Egg cell"
+    ]
+  },
+  {
+    "id": "s_017",
+    "category": "science",
+    "subCategory": "earth_science",
+    "difficulty": "medium",
+    "question": "ما هو أصلب معدن طبيعي معروف؟",
+    "options": [
+      "الألماس",
+      "الكوارتز",
+      "الحديد",
+      "الغرانيت"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الألماس",
+      "الماس",
+      "الماظ",
+      "Diamond"
+    ]
+  },
+  {
+    "id": "s_018",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "ما هو الغاز الناتج عن عملية البناء الضوئي في النبات؟",
+    "options": [
+      "الأكسجين",
+      "ثاني أكسيد الكربون",
+      "النيتروجين",
+      "الميثان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأكسجين",
+      "اكسجين",
+      "Oxygen",
+      "O2"
+    ]
+  },
+  {
+    "id": "s_019",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "medium",
+    "question": "ما هو الكوكب الأكبر في المجموعة الشمسية؟",
+    "options": [
+      "المشتري",
+      "زحل",
+      "أورانوس",
+      "نبتون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المشتري",
+      "مشتري",
+      "Jupiter"
+    ]
+  },
+  {
+    "id": "s_020",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "medium",
+    "question": "ما هي وحدة قياس الطاقة أو الشغل في النظام الدولي؟",
+    "options": [
+      "الجول",
+      "النيوتن",
+      "الواط",
+      "الأمبير"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الجول",
+      "جول",
+      "Joule",
+      "J"
+    ]
+  },
+  {
+    "id": "s_021",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "hard",
+    "question": "ما هو العنصر الكيميائي الذي رمزه Fe؟",
+    "options": [
+      "الحديد",
+      "الفلور",
+      "الفرانسيوم",
+      "الفوسفور"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الحديد",
+      "حديد",
+      "Iron",
+      "Fe"
+    ]
+  },
+  {
+    "id": "s_022",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "hard",
+    "question": "كم عدد الكروموسومات في الخلية الجسدية البشرية الطبيعية؟",
+    "options": [
+      "46",
+      "23",
+      "44",
+      "48"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "46",
+      "ستة وأربعون",
+      "ست واربعون",
+      "46 كروموسوم",
+      "23 زوج"
+    ]
+  },
+  {
+    "id": "s_023",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "hard",
+    "question": "من هي العالمة التي اكتشفت عنصري الراديوم والبولونيوم مع زوجها؟",
+    "options": [
+      "ماري كوري",
+      "روزاليند فرانكلين",
+      "ليز مايتنر",
+      "أدا لوفلايس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ماري كوري",
+      "ماري كورى",
+      "مدام كوري",
+      "كوري",
+      "Marie Curie",
+      "Curie"
+    ]
+  },
+  {
+    "id": "s_024",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "hard",
+    "question": "ما اسم المجرة التي تقع فيها الأرض؟",
+    "options": [
+      "درب التبانة",
+      "أندروميدا",
+      "المرأة المسلسلة",
+      "سحابة ماجلان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "درب التبانة",
+      "درب التبانه",
+      "مجرة درب التبانة",
+      "مجرة الطريق اللبني",
+      "Milky Way"
+    ]
+  },
+  {
+    "id": "s_025",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "hard",
+    "question": "ما هو الغاز الخامل الأكثر وفرة في الغلاف الجوي للأرض؟",
+    "options": [
+      "الأرجون",
+      "النيون",
+      "الهيليوم",
+      "الكريبتون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأرجون",
+      "ارجون",
+      "Argon",
+      "Ar"
+    ]
+  },
+  {
+    "id": "s_026",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "easy",
+    "question": "ما هو الكوكب الشهير بحلقاته الجميلة؟",
+    "options": [
+      "زحل",
+      "المشتري",
+      "نبتون",
+      "أورانوس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "زحل",
+      "Saturn"
+    ]
+  },
+  {
+    "id": "s_027",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "easy",
+    "question": "ما هو المعدن الوحيد السائل في درجة حرارة الغرفة؟",
+    "options": [
+      "الزئبق",
+      "الحديد",
+      "الذهب",
+      "الألمنيوم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الزئبق",
+      "زئبق",
+      "Mercury"
+    ]
+  },
+  {
+    "id": "s_028",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هو أكبر حيوان على وجه الأرض؟",
+    "options": [
+      "الحوت الأزرق",
+      "الفيل الأفريقي",
+      "القروش البيضاء",
+      "الزرافة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الحوت الأزرق",
+      "حوت ازرق",
+      "الحوت الازرق",
+      "Blue whale"
+    ]
+  },
+  {
+    "id": "s_029",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "easy",
+    "question": "ما هو الجزء الموجود في مركز الذرة؟",
+    "options": [
+      "النواة",
+      "الإلكترون",
+      "البروتون الحر",
+      "الغلاف الخارجي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النواة",
+      "نواة",
+      "Nucleus"
+    ]
+  },
+  {
+    "id": "s_030",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما اسم العملية التي يصنع بها النبات غذاءه؟",
+    "options": [
+      "البناء الضوئي",
+      "التنفس الخلوي",
+      "النتح",
+      "الهضم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البناء الضوئي",
+      "البناء الضوئى",
+      "بناء ضوئي",
+      "Photosynthesis"
+    ]
+  },
+  {
+    "id": "s_031",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "easy",
+    "question": "ما هو الغاز الذي تمتصه النباتات من الهواء لصنع غذائها؟",
+    "options": [
+      "ثاني أكسيد الكربون",
+      "الأكسجين",
+      "النيتروجين",
+      "الهيليوم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ثاني اكسيد الكربون",
+      "ثاني أكسيد الكربون",
+      "CO2",
+      "Carbon dioxide"
+    ]
+  },
+  {
+    "id": "s_032",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هو العلم الذي يدرس الكائنات الحية؟",
+    "options": [
+      "علم الأحياء",
+      "علم الفلك",
+      "علم الكيمياء",
+      "علم الأرض"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "علم الاحياء",
+      "علم الأحياء",
+      "الاحياء",
+      "الأحياء",
+      "Biology"
+    ]
+  },
+  {
+    "id": "s_033",
+    "category": "science",
+    "subCategory": "health",
+    "difficulty": "easy",
+    "question": "ما هو الفيتامين الذي يصنعه الجسم عند التعرض لأشعة الشمس؟",
+    "options": [
+      "فيتامين د",
+      "فيتامين سي",
+      "فيتامين أ",
+      "فيتامين ب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فيتامين د",
+      "فيتامين D",
+      "فيتامين دي",
+      "Vitamin D",
+      "د"
+    ]
+  },
+  {
+    "id": "s_034",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هو العضو المسؤول عن تنقية الدم من السموم وتكوين البول؟",
+    "options": [
+      "الكلية",
+      "الرئة",
+      "المعدة",
+      "القلب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكلية",
+      "الكلى",
+      "كليه",
+      "كلى",
+      "Kidney",
+      "Kidneys"
+    ]
+  },
+  {
+    "id": "s_035",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "easy",
+    "question": "ما هو الكوكب المعروف بتوأم الأرض؟",
+    "options": [
+      "الزهرة",
+      "المريخ",
+      "عطارد",
+      "المشتري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الزهرة",
+      "زهره",
+      "Venus"
+    ]
+  },
+  {
+    "id": "s_036",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "medium",
+    "question": "من هو العالم الذي رتب العناصر الكيميائية في الجدول الدوري؟",
+    "options": [
+      "مندليف",
+      "أينشتاين",
+      "نيوتن",
+      "داروين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مندليف",
+      "مندلييف",
+      "منليف",
+      "Mendeleev",
+      "Mendeleyev"
+    ]
+  },
+  {
+    "id": "s_037",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "medium",
+    "question": "ما هي القوة التي تجذب الأجسام نحو مركز الأرض؟",
+    "options": [
+      "الجاذبية",
+      "المغناطيسية",
+      "الاحتكاك",
+      "القصور الذاتي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الجاذبية",
+      "جاذبيه",
+      "جاذبية الارض",
+      "Gravity"
+    ]
+  },
+  {
+    "id": "s_038",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "medium",
+    "question": "ما هو الرمز الكيميائي لعنصر الذهب؟",
+    "options": [
+      "Au",
+      "Ag",
+      "Go",
+      "Gd"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "Au",
+      "au",
+      "AU",
+      "الذهب"
+    ]
+  },
+  {
+    "id": "s_039",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "ما هو الجزيء الذي يحمل الصفات الوراثية في الكائنات الحية؟",
+    "options": [
+      "DNA",
+      "RNA",
+      "ATP",
+      "H2O"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "DNA",
+      "الحمض النووي",
+      "الحمض النووي dna",
+      "dna",
+      "دي ان ايه"
+    ]
+  },
+  {
+    "id": "s_040",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "ما هو أكبر عضو داخلي في جسم الإنسان؟",
+    "options": [
+      "الكبد",
+      "الدماغ",
+      "القلب",
+      "المعدة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكبد",
+      "كبد",
+      "Liver"
+    ]
+  },
+  {
+    "id": "s_041",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "ما هو الجزء المسؤول عن إنتاج الطاقة في الخلية؟",
+    "options": [
+      "الميتوكوندريا",
+      "النواة",
+      "الرايبوسوم",
+      "الفجوة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الميتوكوندريا",
+      "ميتوكوندريا",
+      "المتقدرة",
+      "Mitochondria"
+    ]
+  },
+  {
+    "id": "s_042",
+    "category": "science",
+    "subCategory": "medicine",
+    "difficulty": "medium",
+    "question": "من هو العالم الذي اكتشف البنسلين؟",
+    "options": [
+      "ألكسندر فلمنج",
+      "لويس باستور",
+      "ماري كوري",
+      "إدوارد جينر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكسندر فلمنج",
+      "ألكسندر فلمنج",
+      "فلمنج",
+      "Alexander Fleming",
+      "Fleming"
+    ]
+  },
+  {
+    "id": "s_043",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "medium",
+    "question": "ما هو أكثر معدن وفرة في القشرة الأرضية؟",
+    "options": [
+      "الألمنيوم",
+      "الحديد",
+      "النحاس",
+      "الذهب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الالمنيوم",
+      "الألمنيوم",
+      "الالومنيوم",
+      "الألومنيوم",
+      "Aluminum",
+      "Aluminium"
+    ]
+  },
+  {
+    "id": "s_044",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "medium",
+    "question": "ما هي وحدة قياس المقاومة الكهربائية؟",
+    "options": [
+      "الأوم",
+      "الفولت",
+      "الأمبير",
+      "الواط"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الاوم",
+      "الأوم",
+      "اوم",
+      "أوم",
+      "Ohm"
+    ]
+  },
+  {
+    "id": "s_045",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "medium",
+    "question": "ما هي الظاهرة التي ينتج عنها قوس قزح في السماء؟",
+    "options": [
+      "انكسار الضوء",
+      "انعكاس الصوت",
+      "الخسوف",
+      "الكسوف"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "انكسار الضوء",
+      "انكسار ضوء",
+      "تشتت الضوء",
+      "Refraction"
+    ]
+  },
+  {
+    "id": "s_046",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "hard",
+    "question": "ما هو العنصر الكيميائي الأخف والأكثر وفرة في الكون؟",
+    "options": [
+      "الهيدروجين",
+      "الهيليوم",
+      "الأكسجين",
+      "الكربون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الهيدروجين",
+      "هيدروجين",
+      "Hydrogen"
+    ]
+  },
+  {
+    "id": "s_047",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "hard",
+    "question": "من هو العالم الذي اكتشف الإلكترون؟",
+    "options": [
+      "جوزيف طومسون",
+      "نيلز بور",
+      "أرنست رذرفورد",
+      "جيمس شادويك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جوزيف طومسون",
+      "طومسون",
+      "J.J. Thomson",
+      "Thomson"
+    ]
+  },
+  {
+    "id": "s_048",
+    "category": "science",
+    "subCategory": "earth_science",
+    "difficulty": "hard",
+    "question": "ما هو العلم الذي يدرس الأحافير وبقايا الكائنات القديمة؟",
+    "options": [
+      "علم الأحافير",
+      "علم الأحياء",
+      "علم الفلك",
+      "علم النفس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "علم الاحافير",
+      "علم الأحافير",
+      "علم الحفريات",
+      "الاحافير",
+      "Paleontology"
+    ]
+  },
+  {
+    "id": "s_049",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "hard",
+    "question": "ما هي الجسيمات ذات الشحنة الكهربائية السالبة في الذرة؟",
+    "options": [
+      "الإلكترون",
+      "البروتون",
+      "النيوترون",
+      "الكوارك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الالكترون",
+      "الإلكترون",
+      "الكترون",
+      "Electron"
+    ]
+  },
+  {
+    "id": "s_050",
+    "category": "science",
+    "subCategory": "medicine",
+    "difficulty": "hard",
+    "question": "ما هو المرض الناتج عن نقص فيتامين سي في الجسم؟",
+    "options": [
+      "الإسقربوط",
+      "الكساح",
+      "الأنيميا",
+      "السكري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الاسقربوط",
+      "الإسقربوط",
+      "اسقربوط",
+      "داء الاسقربوط",
+      "Scurvy"
+    ]
+  },
+  {
+    "id": "s_051",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "easy",
+    "question": "كم عدد كواكب المجموعة الشمسية؟",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "10"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "8",
+      "٨",
+      "ثمانية",
+      "ثماني",
+      "ثمانيه"
+    ]
+  },
+  {
+    "id": "s_052",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "easy",
+    "question": "ما هو الكوكب الذي نعيش عليه؟",
+    "options": [
+      "الأرض",
+      "المريخ",
+      "الزهرة",
+      "المشتري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الارض",
+      "الأرض",
+      "ارض",
+      "Earth"
+    ]
+  },
+  {
+    "id": "s_053",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هو السائل الأحمر الذي يدور في عروق الإنسان؟",
+    "options": [
+      "الدم",
+      "الماء",
+      "اللعاب",
+      "العرق"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الدم",
+      "دم",
+      "Blood"
+    ]
+  },
+  {
+    "id": "s_054",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هي الحاسة المرتبطة بالعين؟",
+    "options": [
+      "البصر",
+      "السمع",
+      "الشم",
+      "التذوق"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البصر",
+      "النظر",
+      "الرؤية",
+      "الرؤيه",
+      "Sight",
+      "Vision"
+    ]
+  },
+  {
+    "id": "s_055",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هو الحيوان المعروف بسفينة الصحراء؟",
+    "options": [
+      "الجمل",
+      "الحصان",
+      "الفيل",
+      "الأسد"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الجمل",
+      "جمل",
+      "Camel"
+    ]
+  },
+  {
+    "id": "s_056",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "easy",
+    "question": "ما هو المعدن الجيد لتوصيل الكهرباء؟",
+    "options": [
+      "النحاس",
+      "الخشب",
+      "البلاستيك",
+      "الزجاج"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النحاس",
+      "نحاس",
+      "Copper"
+    ]
+  },
+  {
+    "id": "s_057",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "easy",
+    "question": "ما هي المادة التي تتجمد عند درجة حرارة صفر مئوية؟",
+    "options": [
+      "الماء",
+      "الزئبق",
+      "الكحول",
+      "الزيت"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الماء",
+      "ماء",
+      "Water"
+    ]
+  },
+  {
+    "id": "s_058",
+    "category": "science",
+    "subCategory": "earth_science",
+    "difficulty": "easy",
+    "question": "كم عدد فصول السنة؟",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "4",
+      "٤",
+      "اربعة",
+      "أربعة",
+      "اربع",
+      "أربع"
+    ]
+  },
+  {
+    "id": "s_059",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "من هو العالم صاحب نظرية التطور؟",
+    "options": [
+      "تشارلز داروين",
+      "غريغور مندل",
+      "لويس باستور",
+      "أرسطو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "تشارلز داروين",
+      "داروين",
+      "Charles Darwin",
+      "Darwin"
+    ]
+  },
+  {
+    "id": "s_060",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "medium",
+    "question": "ما هو الرمز الكيميائي لعنصر الأكسجين؟",
+    "options": [
+      "O",
+      "Ox",
+      "A",
+      "C"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "O",
+      "o",
+      "O2",
+      "او"
+    ]
+  },
+  {
+    "id": "s_061",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "ما هو الجزء من الدم المسؤول عن نقل الأكسجين إلى الجسم؟",
+    "options": [
+      "كريات الدم الحمراء",
+      "كريات الدم البيضاء",
+      "الصفائح الدموية",
+      "البلازما"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كريات الدم الحمراء",
+      "كرات الدم الحمراء",
+      "خلايا الدم الحمراء",
+      "Red blood cells"
+    ]
+  },
+  {
+    "id": "s_062",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "ما هي أصلب مادة في جسم الإنسان؟",
+    "options": [
+      "المينا",
+      "العظام",
+      "الأظافر",
+      "الغضاريف"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المينا",
+      "مينا الاسنان",
+      "مينا الأسنان",
+      "Enamel"
+    ]
+  },
+  {
+    "id": "s_063",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "medium",
+    "question": "ما هو الغاز الخفيف المستخدم في نفخ البالونات ليطير؟",
+    "options": [
+      "الهيليوم",
+      "الأكسجين",
+      "النيتروجين",
+      "ثاني أكسيد الكربون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الهيليوم",
+      "هيليوم",
+      "Helium"
+    ]
+  },
+  {
+    "id": "s_064",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "medium",
+    "question": "ما هو النجم الأقرب إلى كوكب الأرض؟",
+    "options": [
+      "الشمس",
+      "سيريوس",
+      "الشعرى اليمانية",
+      "بروكسيما"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الشمس",
+      "شمس",
+      "The Sun",
+      "Sun"
+    ]
+  },
+  {
+    "id": "s_065",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "medium",
+    "question": "ما هي وحدة قياس شدة التيار الكهربائي؟",
+    "options": [
+      "الأمبير",
+      "الفولت",
+      "الأوم",
+      "الواط"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الامبير",
+      "الأمبير",
+      "امبير",
+      "أمبير",
+      "Ampere",
+      "Amp"
+    ]
+  },
+  {
+    "id": "s_066",
+    "category": "science",
+    "subCategory": "technology",
+    "difficulty": "medium",
+    "question": "من هو المخترع المرتبط بالمصباح الكهربائي التجاري؟",
+    "options": [
+      "توماس إديسون",
+      "نيكولا تسلا",
+      "غراهام بيل",
+      "جيمس واط"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "توماس اديسون",
+      "توماس إديسون",
+      "اديسون",
+      "إديسون",
+      "Thomas Edison",
+      "Edison"
+    ]
+  },
+  {
+    "id": "s_067",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "hard",
+    "question": "ما هو الرمز الكيميائي لعنصر البوتاسيوم؟",
+    "options": [
+      "K",
+      "P",
+      "Po",
+      "Pt"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "K",
+      "k"
+    ]
+  },
+  {
+    "id": "s_068",
+    "category": "science",
+    "subCategory": "earth_science",
+    "difficulty": "hard",
+    "question": "ما هو العلم الذي يدرس الطقس والمناخ؟",
+    "options": [
+      "الأرصاد الجوية",
+      "علم الفلك",
+      "علم الجيولوجيا",
+      "علم النفس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الارصاد الجوية",
+      "الأرصاد الجوية",
+      "الارصاد",
+      "الأرصاد",
+      "Meteorology"
+    ]
+  },
+  {
+    "id": "s_069",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "hard",
+    "question": "من هو العالم الذي اكتشف قوانين الوراثة من خلال تجاربه على نبات البازلاء؟",
+    "options": [
+      "غريغور مندل",
+      "تشارلز داروين",
+      "لويس باستور",
+      "روبرت هوك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "غريغور مندل",
+      "مندل",
+      "Gregor Mendel",
+      "Mendel"
+    ]
+  },
+  {
+    "id": "s_070",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "hard",
+    "question": "ما هي وحدة قياس الضغط في النظام الدولي؟",
+    "options": [
+      "الباسكال",
+      "النيوتن",
+      "الجول",
+      "التسلا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الباسكال",
+      "باسكال",
+      "Pascal",
+      "Pa"
+    ]
+  },
+  {
+    "id": "s_071",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "hard",
+    "question": "ما هو الجزء من الدماغ المسؤول عن التوازن والتنسيق الحركي؟",
+    "options": [
+      "المخيخ",
+      "المخ",
+      "جذع الدماغ",
+      "الحبل الشوكي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المخيخ",
+      "مخيخ",
+      "Cerebellum"
+    ]
+  },
+  {
+    "id": "s_072",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "hard",
+    "question": "ما هو الكوكب الأبعد عن الشمس في المجموعة الشمسية؟",
+    "options": [
+      "نبتون",
+      "أورانوس",
+      "زحل",
+      "المشتري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نبتون",
+      "Neptune"
+    ]
+  },
+  {
+    "id": "s_073",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "hard",
+    "question": "ما هو الغاز السام الذي ينتج عن الاحتراق غير الكامل ويعيق نقل الأكسجين في الدم؟",
+    "options": [
+      "أول أكسيد الكربون",
+      "ثاني أكسيد الكربون",
+      "الأوزون",
+      "الأمونيا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "اول اكسيد الكربون",
+      "أول أكسيد الكربون",
+      "Carbon monoxide",
+      "CO"
+    ]
+  },
+  {
+    "id": "s_074",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "hard",
+    "question": "من هو العالم صاحب النظرية النسبية؟",
+    "options": [
+      "ألبرت أينشتاين",
+      "إسحاق نيوتن",
+      "ماكس بلانك",
+      "نيلز بور"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البرت اينشتاين",
+      "ألبرت أينشتاين",
+      "اينشتاين",
+      "أينشتاين",
+      "Albert Einstein",
+      "Einstein"
+    ]
+  },
+  {
+    "id": "s_075",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "hard",
+    "question": "ما هو العنصر الكيميائي الذي يحتوي على العدد الذري 6؟",
+    "options": [
+      "الكربون",
+      "الأكسجين",
+      "النيتروجين",
+      "الحديد"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكربون",
+      "كربون",
+      "Carbon",
+      "C"
+    ]
+  },
+  {
+    "id": "s_076",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هو الحيوان المعروف بملك الغابة؟",
+    "options": [
+      "الأسد",
+      "النمر",
+      "الفيل",
+      "الذئب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الاسد",
+      "الأسد",
+      "اسد",
+      "أسد",
+      "Lion"
+    ]
+  },
+  {
+    "id": "s_077",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هو العضو المسؤول عن حاسة السمع في الإنسان؟",
+    "options": [
+      "الأذن",
+      "العين",
+      "الأنف",
+      "اللسان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الاذن",
+      "الأذن",
+      "اذن",
+      "أذن",
+      "Ear"
+    ]
+  },
+  {
+    "id": "s_078",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هي الحاسة المرتبطة بحاسة الشم؟",
+    "options": [
+      "الأنف",
+      "الأذن",
+      "العين",
+      "اليد"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الانف",
+      "الأنف",
+      "انف",
+      "أنف",
+      "Nose"
+    ]
+  },
+  {
+    "id": "s_079",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هو جزء النبات الذي يمتص الماء والأملاح من التربة؟",
+    "options": [
+      "الجذور",
+      "الأوراق",
+      "الساق",
+      "الزهرة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الجذور",
+      "جذور",
+      "الجذر",
+      "Roots"
+    ]
+  },
+  {
+    "id": "s_080",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "easy",
+    "question": "كم عدد ألوان قوس قزح؟",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "7",
+      "٧",
+      "سبعة",
+      "سبع",
+      "سبعه"
+    ]
+  },
+  {
+    "id": "s_081",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "easy",
+    "question": "ما هو المعدن الأصفر الثمين المعروف عالمياً؟",
+    "options": [
+      "الذهب",
+      "الفضة",
+      "النحاس",
+      "الحديد"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الذهب",
+      "ذهب",
+      "Gold"
+    ]
+  },
+  {
+    "id": "s_082",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "easy",
+    "question": "ما هي المادة التي تعطي النبات لونه الأخضر؟",
+    "options": [
+      "الكلوروفيل",
+      "الهيموغلوبين",
+      "الكاروتين",
+      "الميلانين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكلوروفيل",
+      "كلوروفيل",
+      "اليخضور",
+      "Chlorophyll"
+    ]
+  },
+  {
+    "id": "s_083",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "medium",
+    "question": "ما هو الرمز الكيميائي لعنصر الفضة؟",
+    "options": [
+      "Ag",
+      "Au",
+      "Fe",
+      "Si"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "Ag",
+      "ag",
+      "AG",
+      "الفضة"
+    ]
+  },
+  {
+    "id": "s_084",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "medium",
+    "question": "من هو العالم الذي اكتشف نواة الذرة؟",
+    "options": [
+      "إرنست رذرفورد",
+      "جوزيف طومسون",
+      "نيلز بور",
+      "جيمس شادويك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ارنست رذرفورد",
+      "إرنست رذرفورد",
+      "رذرفورد",
+      "Rutherford",
+      "Ernest Rutherford"
+    ]
+  },
+  {
+    "id": "s_085",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "medium",
+    "question": "ما هو أكبر كوكب صخري في المجموعة الشمسية؟",
+    "options": [
+      "الأرض",
+      "المريخ",
+      "عطارد",
+      "الزهرة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الارض",
+      "الأرض",
+      "ارض",
+      "Earth"
+    ]
+  },
+  {
+    "id": "s_086",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "medium",
+    "question": "ما هو الغاز الذي كان يُستخدم قديماً في الثلاجات والبخاخات وسبب تآكل طبقة الأوزون؟",
+    "options": [
+      "الكلوروفلوروكربون",
+      "الأمونيا",
+      "الميثان",
+      "الأوزون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكلوروفلوروكربون",
+      "كلوروفلوروكربون",
+      "الفريون",
+      "CFC",
+      "Chlorofluorocarbon"
+    ]
+  },
+  {
+    "id": "s_087",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "ما هو العضو الذي يخزن العصارة الصفراوية في جسم الإنسان؟",
+    "options": [
+      "المرارة",
+      "البنكرياس",
+      "الطحال",
+      "المعدة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المرارة",
+      "مراره",
+      "مرارة",
+      "Gallbladder"
+    ]
+  },
+  {
+    "id": "s_088",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "ما هو العنصر الأكثر وفرة في جسم الإنسان من حيث الكتلة؟",
+    "options": [
+      "الأكسجين",
+      "الكربون",
+      "الهيدروجين",
+      "الكالسيوم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الاكسجين",
+      "الأكسجين",
+      "اكسجين",
+      "Oxygen"
+    ]
+  },
+  {
+    "id": "s_089",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "medium",
+    "question": "ما هي أسرع حيوان بري في العالم؟",
+    "options": [
+      "الفهد",
+      "الأسد",
+      "الحصان",
+      "الغزال"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الفهد",
+      "فهد",
+      "الشيتا",
+      "الشيتة",
+      "Cheetah"
+    ]
+  },
+  {
+    "id": "s_090",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "hard",
+    "question": "ما هو الرمز الكيميائي لعنصر الصوديوم؟",
+    "options": [
+      "Na",
+      "So",
+      "Sd",
+      "Nu"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "Na",
+      "na",
+      "NA",
+      "الصوديوم"
+    ]
+  },
+  {
+    "id": "s_091",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "hard",
+    "question": "ما هو الجزيء المسؤول عن تخزين ونقل الطاقة داخل الخلايا؟",
+    "options": [
+      "ATP",
+      "DNA",
+      "RNA",
+      "NADH"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ATP",
+      "atp",
+      "أي تي بي"
+    ]
+  },
+  {
+    "id": "s_092",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "hard",
+    "question": "ما هو الكوكب المعروف بميل محوره الجانبي الكبير (يدور على جانبه)؟",
+    "options": [
+      "أورانوس",
+      "نبتون",
+      "زحل",
+      "المشتري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "اورانوس",
+      "أورانوس",
+      "Uranus"
+    ]
+  },
+  {
+    "id": "s_093",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "hard",
+    "question": "من هو العالم الذي اكتشف النيوترون؟",
+    "options": [
+      "جيمس شادويك",
+      "إرنست رذرفورد",
+      "نيلز بور",
+      "ألبرت أينشتاين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جيمس شادويك",
+      "شادويك",
+      "James Chadwick",
+      "Chadwick"
+    ]
+  },
+  {
+    "id": "s_094",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "hard",
+    "question": "ما هو الجزء من الدماغ المسؤول عن تنظيم التنفس ونبضات القلب؟",
+    "options": [
+      "جذع الدماغ",
+      "المخيخ",
+      "القشرة المخية",
+      "الحبل الشوكي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جذع الدماغ",
+      "جذع المخ",
+      "Brainstem"
+    ]
+  },
+  {
+    "id": "s_095",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "hard",
+    "question": "ما هو المعدن الأفضل والأكثر توصيلاً للكهرباء؟",
+    "options": [
+      "الفضة",
+      "النحاس",
+      "الذهب",
+      "الألمنيوم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الفضة",
+      "فضه",
+      "فضة",
+      "Silver"
+    ]
+  },
+  {
+    "id": "s_096",
+    "category": "science",
+    "subCategory": "astronomy",
+    "difficulty": "hard",
+    "question": "ما هو اسم أقرب مجرة حلزونية كبيرة إلى مجرتنا (درب التبانة)؟",
+    "options": [
+      "أندروميدا",
+      "المرأة المسلسلة",
+      "سحابة ماجلان",
+      "مجرة الدوامة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "اندروميدا",
+      "أندروميدا",
+      "المراة المسلسلة",
+      "المرأة المسلسلة",
+      "Andromeda"
+    ]
+  },
+  {
+    "id": "s_097",
+    "category": "science",
+    "subCategory": "physics",
+    "difficulty": "hard",
+    "question": "ما هي وحدة قياس التردد في النظام الدولي؟",
+    "options": [
+      "الهرتز",
+      "الواط",
+      "النيوتن",
+      "التسلا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الهرتز",
+      "هرتز",
+      "Hertz",
+      "Hz"
+    ]
+  },
+  {
+    "id": "s_098",
+    "category": "science",
+    "subCategory": "chemistry",
+    "difficulty": "hard",
+    "question": "ما هو الغاز النبيل الأكثر وفرة في الكون بعد الهيدروجين؟",
+    "options": [
+      "الهيليوم",
+      "النيون",
+      "الأرجون",
+      "الكريبتون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الهيليوم",
+      "هيليوم",
+      "Helium"
+    ]
+  },
+  {
+    "id": "s_099",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "hard",
+    "question": "ما هو نوع الانقسام الخلوي الذي ينتج الأمشاج (الحيوانات المنوية والبويضات)؟",
+    "options": [
+      "الانقسام الاختزالي",
+      "الانقسام المتساوي",
+      "الانقسام الثنائي",
+      "التبرعم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الانقسام الاختزالي",
+      "انقسام اختزالي",
+      "الاختزالي",
+      "Meiosis"
+    ]
+  },
+  {
+    "id": "s_100",
+    "category": "science",
+    "subCategory": "biology",
+    "difficulty": "hard",
+    "question": "من هو العالم الذي وضع نظام التسمية الثنائية للكائنات الحية؟",
+    "options": [
+      "كارل لينيوس",
+      "تشارلز داروين",
+      "أرسطو",
+      "روبرت هوك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كارل لينيوس",
+      "لينيوس",
+      "Carl Linnaeus",
+      "Linnaeus"
+    ]
+  }
+]
