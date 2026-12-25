@@ -1,1 +1,1752 @@
 
+{
+  "id": "g_cap_001",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة أفغانستان؟",
+  "options": ["كابول", "طهران", "إسلام آباد", "دوشانبي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كابول", "كابل", "Kabul"]
+},
+{
+  "id": "g_cap_002",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة ألبانيا؟",
+  "options": ["تيرانا", "بريشتينا", "سكوبيه", "أثينا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["تيرانا", "Tirana"]
+},
+{
+  "id": "g_cap_003",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة الجزائر؟",
+  "options": ["الجزائر", "تونس", "الرباط", "طرابلس"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الجزائر", "مدينة الجزائر", "Algiers"]
+},
+{
+  "id": "g_cap_004",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة أندورا؟",
+  "options": ["أندورا لا فيلا", "مدريد", "باريس", "موناكو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أندورا لا فيلا", "Andorra la Vella"]
+},
+{
+  "id": "g_cap_005",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة أنغولا؟",
+  "options": ["لواندا", "لوساكا", "كينشاسا", "مابوتو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["لواندا", "Luanda"]
+},
+{
+  "id": "g_cap_006",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة أنتيغوا وبربودا؟",
+  "options": ["سانت جونز", "بريدجتاون", "كينغستون", "باسيتير"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سانت جونز", "St. John's", "Saint John's"]
+},
+{
+  "id": "g_cap_007",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة الأرجنتين؟",
+  "options": ["بوينس آيرس", "سانتياغو", "ليما", "مونتيفيديو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بوينس آيرس", "Buenos Aires"]
+},
+{
+  "id": "g_cap_008",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة أرمينيا؟",
+  "options": ["يريفان", "تبليسي", "باكو", "طهران"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["يريفان", "Yerevan"]
+},
+{
+  "id": "g_cap_009",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة أستراليا؟",
+  "options": ["كانبيرا", "سيدني", "ملبورن", "بيرث"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كانبيرا", "كانبرا", "Canberra"]
+},
+{
+  "id": "g_cap_010",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة النمسا؟",
+  "options": ["فيينا", "برن", "براغ", "بودابست"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["فيينا", "Vienna", "Wien"]
+},
+{
+  "id": "g_cap_011",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة أذربيجان؟",
+  "options": ["باكو", "يريفان", "تبليسي", "طهران"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["باكو", "Baku"]
+},
+{
+  "id": "g_cap_012",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة الباهاما؟",
+  "options": ["ناساو", "هافانا", "كينغستون", "بورت أو برنس"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ناساو", "Nassau"]
+},
+{
+  "id": "g_cap_013",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة البحرين؟",
+  "options": ["المنامة", "الدوحة", "الكويت", "أبوظبي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["المنامة", "منامة", "Manama"]
+},
+{
+  "id": "g_cap_014",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة بنغلاديش؟",
+  "options": ["دكا", "نيودلهي", "كولومبو", "كاتماندو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["دكا", "داكا", "Dhaka", "Dacca"]
+},
+{
+  "id": "g_cap_015",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة باربادوس؟",
+  "options": ["بريدجتاون", "سانت جونز", "بورت أوف سبين", "كاستريس"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بريدجتاون", "Bridgetown"]
+},
+{
+  "id": "g_cap_016",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة بيلاروسيا؟",
+  "options": ["مينسك", "كييف", "وارسو", "فيلنيوس"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["مينسك", "Minsk"]
+},
+{
+  "id": "g_cap_017",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة بلجيكا؟",
+  "options": ["بروكسل", "أمستردام", "لوكسمبورغ", "برلين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بروكسل", "Brussels", "Bruxelles"]
+},
+{
+  "id": "g_cap_018",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة بليز؟",
+  "options": ["بلموبان", "غواتيمالا سيتي", "تيغوسيغالبا", "سان سلفادور"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بلموبان", "Belmopan"]
+},
+{
+  "id": "g_cap_019",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة بنين؟",
+  "options": ["بورتو نوفو", "كوتونو", "لومي", "أبوجا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بورتو نوفو", "Porto-Novo"]
+},
+{
+  "id": "g_cap_020",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة بوتان؟",
+  "options": ["تيمفو", "كاتماندو", "دكا", "كولومبو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["تيمفو", "ثيمفو", "Thimphu"]
+},
+{
+  "id": "g_cap_021",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي العاصمة الدستورية لبوليفيا؟",
+  "options": ["سوكري", "لاباز", "ليما", "كيتو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سوكري", "Sucre"]
+},
+{
+  "id": "g_cap_022",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة البوسنة والهرسك؟",
+  "options": ["سراييفو", "بلغراد", "زغرب", "ليوبليانا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سراييفو", "Sarajevo"]
+},
+{
+  "id": "g_cap_023",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة بوتسوانا؟",
+  "options": ["غابورون", "بريتوريا", "ويندهوك", "هراري"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["غابورون", "Gaborone"]
+},
+{
+  "id": "g_cap_024",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة البرازيل؟",
+  "options": ["برازيليا", "ريو دي جانيرو", "ساو باولو", "بوينس آيرس"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["برازيليا", "Brasilia", "Brasília"]
+},
+{
+  "id": "g_cap_025",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة بروناي؟",
+  "options": ["بندر سري بكاوان", "كوالالمبور", "جاكرتا", "مانيلا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بندر سري بكاوان", "Bandar Seri Begawan"]
+}, 
+{
+  "id": "g_cap_026",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة بلغاريا؟",
+  "options": ["صوفيا", "بوخارست", "بلغراد", "أثينا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["صوفيا", "Sofia"]
+},
+{
+  "id": "g_cap_027",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة بوركينا فاسو؟",
+  "options": ["واغادوغو", "باماكو", "نيامي", "أبيدجان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["واغادوغو", "Ouagadougou"]
+},
+{
+  "id": "g_cap_028",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي العاصمة السياسية لدولة بوروندي؟",
+  "options": ["جيتيغا", "بوجومبورا", "كيغالي", "دودوما"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جيتيغا", "غيتيغا", "Gitega", "بوجومبورا", "Bujumbura"]
+},
+{
+  "id": "g_cap_029",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة الرأس الأخضر (كيب فيردي)؟",
+  "options": ["برايا", "دكار", "بانجول", "بيساو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["برايا", "Praia"]
+},
+{
+  "id": "g_cap_030",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة كمبوديا؟",
+  "options": ["بنوم بنه", "بانكوك", "هانوي", "فيينتيان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بنوم بنه", "بنوم بنه", "Phnom Penh"]
+},
+{
+  "id": "g_cap_031",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة الكاميرون؟",
+  "options": ["ياوندي", "دوالة", "ليبرفيل", "بانغي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ياوندي", "Yaounde", "Yaoundé"]
+},
+{
+  "id": "g_cap_032",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة كندا؟",
+  "options": ["أوتاوا", "تورونتو", "مونتريال", "فانكوفر"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أوتاوا", "Ottawa"]
+},
+{
+  "id": "g_cap_033",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة جمهورية أفريقيا الوسطى؟",
+  "options": ["بانغي", "إنجامينا", "ياوندي", "برازافيل"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بانغي", "Bangui"]
+},
+{
+  "id": "g_cap_034",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة تشاد؟",
+  "options": ["إنجامينا", "نيامي", "الخرطوم", "بانغي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["انجامينا", "إنجامينا", "نجامينا", "N'Djamena"]
+},
+{
+  "id": "g_cap_035",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة تشيلي؟",
+  "options": ["سانتياغو", "بوينس آيرس", "ليما", "لاباز"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سانتياغو", "Santiago"]
+},
+{
+  "id": "g_cap_036",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة الصين؟",
+  "options": ["بكين", "شنغهاي", "هونغ كونغ", "طوكيو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بكين", "بيكين", "Beijing"]
+},
+{
+  "id": "g_cap_037",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة كولومبيا؟",
+  "options": ["بوغوتا", "كاراكاس", "كيتو", "ليما"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بوغوتا", "Bogota", "Bogotá"]
+},
+{
+  "id": "g_cap_038",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة جزر القمر؟",
+  "options": ["موروني", "أنتاناناريفو", "فيكتوريا", "مامودزو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["موروني", "Moroni"]
+},
+{
+  "id": "g_cap_039",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة جمهورية الكونغو (كونغو برازافيل)؟",
+  "options": ["برازافيل", "كينشاسا", "ليبرفيل", "لواندا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["برازافيل", "Brazzaville"]
+},
+{
+  "id": "g_cap_040",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة جمهورية الكونغو الديمقراطية؟",
+  "options": ["كينشاسا", "برازافيل", "لواندا", "كمبالا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كينشاسا", "Kinshasa"]
+},
+{
+  "id": "g_cap_041",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة كوستاريكا؟",
+  "options": ["سان خوسيه", "بنما سيتي", "ماناغوا", "تيغوسيغالبا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سان خوسيه", "San Jose", "San José"]
+},
+{
+  "id": "g_cap_042",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي العاصمة الرسمية لساحل العاج؟",
+  "options": ["ياموسوكرو", "أبيدجان", "أكرا", "لومي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ياموسوكرو", "Yamoussoukro", "أبيدجان", "Abidjan"]
+},
+{
+  "id": "g_cap_043",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة كرواتيا؟",
+  "options": ["زغرب", "ليوبليانا", "سراييفو", "بلغراد"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["زغرب", "Zagreb"]
+},
+{
+  "id": "g_cap_044",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة كوبا؟",
+  "options": ["هافانا", "سانتو دومينغو", "سان خوان", "ناساو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["هافانا", "Havana", "La Habana"]
+},
+{
+  "id": "g_cap_045",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة قبرص؟",
+  "options": ["نيقوسيا", "ليماسول", "أثينا", "بيروت"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["نيقوسيا", "Nicosia", "Lefkosia"]
+},
+{
+  "id": "g_cap_046",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة التشيك؟",
+  "options": ["براغ", "برنو", "فيينا", "براتيسلافا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["براغ", "Prague", "Praha"]
+},
+{
+  "id": "g_cap_047",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة الدنمارك؟",
+  "options": ["كوبنهاغن", "أوسلو", "ستوكهولم", "هلسنكي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كوبنهاغن", "Copenhagen", "København"]
+},
+{
+  "id": "g_cap_048",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة جيبوتي؟",
+  "options": ["جيبوتي", "مقديشو", "أسمرة", "عدن"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جيبوتي", "مدينة جيبوتي", "Djibouti"]
+},
+{
+  "id": "g_cap_049",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة دومينيكا؟",
+  "options": ["روسو", "بورت أو برنس", "كاستريس", "سانت جونز"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["روسو", "Roseau"]
+},
+{
+  "id": "g_cap_050",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة جمهورية الدومينيكان؟",
+  "options": ["سانتو دومينغو", "سانتياغو", "هافانا", "سان خوان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سانتو دومينغو", "Santo Domingo"]
+}, 
+{
+  "id": "g_cap_051",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة الإكوادور؟",
+  "options": ["كيتو", "ليما", "بوغوتا", "كاراكاس"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كيتو", "Quito"]
+},
+{
+  "id": "g_cap_052",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة مصر؟",
+  "options": ["القاهرة", "الإسكندرية", "الأقصر", "أسوان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["القاهرة", "قاهرة", "Cairo"]
+},
+{
+  "id": "g_cap_053",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة السلفادور؟",
+  "options": ["سان سلفادور", "غواتيمالا سيتي", "تيغوسيغالبا", "ماناغوا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سان سلفادور", "San Salvador"]
+},
+{
+  "id": "g_cap_054",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة غينيا الاستوائية؟",
+  "options": ["مالابو", "سوداد دي لا باز", "ليبرفيل", "ياوندي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["مالابو", "Malabo", "سوداد دي لا باز", "Ciudad de la Paz", "أويالا", "Oyala"]
+},
+{
+  "id": "g_cap_055",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة إريتريا؟",
+  "options": ["أسمرة", "أديس أبابا", "جيبوتي", "الخرطوم"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أسمرة", "اسمرة", "Asmara"]
+},
+{
+  "id": "g_cap_056",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة إستونيا؟",
+  "options": ["تالين", "ريغا", "فيلنيوس", "هلسنكي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["تالين", "Tallinn"]
+},
+{
+  "id": "g_cap_057",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي العاصمة الإدارية لإسواتيني؟",
+  "options": ["مبابان", "لوبامبا", "ماسيرو", "مابوتو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["مبابان", "امبابان", "Mbabane", "لوبامبا", "Lobamba"]
+},
+{
+  "id": "g_cap_058",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة إثيوبيا؟",
+  "options": ["أديس أبابا", "أسمرة", "نيروبي", "كمبالا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أديس أبابا", "اديس ابابا", "Addis Ababa"]
+},
+{
+  "id": "g_cap_059",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة فيجي؟",
+  "options": ["سوفا", "بورت فيلا", "أبيا", "نوكوألوفا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سوفا", "Suva"]
+},
+{
+  "id": "g_cap_060",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة فنلندا؟",
+  "options": ["هلسنكي", "أوسلو", "ستوكهولم", "تالين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["هلسنكي", "Helsinki"]
+},
+{
+  "id": "g_cap_061",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة فرنسا؟",
+  "options": ["باريس", "ليون", "مارسيليا", "بروكسل"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["باريس", "Paris"]
+},
+{
+  "id": "g_cap_062",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة الغابون؟",
+  "options": ["ليبرفيل", "مالابو", "برازافيل", "ياوندي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ليبرفيل", "Libreville"]
+},
+{
+  "id": "g_cap_063",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة غامبيا؟",
+  "options": ["بانجول", "دكار", "بيساو", "باماكو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بانجول", "Banjul"]
+},
+{
+  "id": "g_cap_064",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة جورجيا؟",
+  "options": ["تبليسي", "يريفان", "باكو", "سوتشي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["تبليسي", "Tbilisi"]
+},
+{
+  "id": "g_cap_065",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة ألمانيا؟",
+  "options": ["برلين", "ميونخ", "فرانكفورت", "هامبورغ"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["برلين", "Berlin"]
+},
+{
+  "id": "g_cap_066",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة غانا؟",
+  "options": ["أكرا", "لاغوس", "أبيدجان", "لومي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أكرا", "اكرا", "Accra"]
+},
+{
+  "id": "g_cap_067",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة اليونان؟",
+  "options": ["أثينا", "سالونيك", "نيقوسيا", "روما"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أثينا", "اثينا", "Athens"]
+},
+{
+  "id": "g_cap_068",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة غرينادا؟",
+  "options": ["سانت جورج", "بريدجتاون", "كينغستاون", "كاستريس"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سانت جورج", "سانت جورجز", "St. George's", "Saint George's"]
+},
+{
+  "id": "g_cap_069",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة غواتيمالا؟",
+  "options": ["غواتيمالا سيتي", "سان سلفادور", "تيغوسيغالبا", "بيلوموبان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["غواتيمالا سيتي", "غواتيمالا", "Guatemala City", "Ciudad de Guatemala"]
+},
+{
+  "id": "g_cap_070",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة غينيا؟",
+  "options": ["كوناكري", "باماكو", "فريتاون", "بيساو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كوناكري", "Conakry"]
+},
+{
+  "id": "g_cap_071",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة غينيا بيساو؟",
+  "options": ["بيساو", "بانجول", "كوناكري", "برايا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بيساو", "Bissau"]
+},
+{
+  "id": "g_cap_072",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة غيانا؟",
+  "options": ["جورج تاون", "باراماريبو", "كايين", "بورت أوف سبين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جورج تاون", "Georgetown"]
+},
+{
+  "id": "g_cap_073",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة هايتي؟",
+  "options": ["بورت أو برنس", "سانتو دومينغو", "هافانا", "كينغستون"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بورت أو برنس", "بورت او برنس", "Port-au-Prince"]
+},
+{
+  "id": "g_cap_074",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة هندوراس؟",
+  "options": ["تيغوسيغالبا", "سان سلفادور", "ماناغوا", "غواتيمالا سيتي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["تيغوسيغالبا", "Tegucigalpa"]
+},
+{
+  "id": "g_cap_075",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة المجر؟",
+  "options": ["بودابست", "فيينا", "بوخارست", "براتيسلافا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بودابست", "Budapest"]
+}, 
+{
+  "id": "g_cap_076",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة آيسلندا؟",
+  "options": ["ريكيافيك", "أوسلو", "ستوكهولم", "هلسنكي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ريكيافيك", "Reykjavik", "Reykjavík"]
+},
+{
+  "id": "g_cap_077",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة الهند؟",
+  "options": ["نيودلهي", "مومباي", "كولكاتا", "بنغالور"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["نيودلهي", "نيو دلهي", "دلهي", "New Delhi"]
+},
+{
+  "id": "g_cap_078",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة إندونيسيا؟",
+  "options": ["جاكرتا", "بالي", "سورابايا", "باندونغ"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جاكرتا", "Jakarta"]
+},
+{
+  "id": "g_cap_079",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة إيران؟",
+  "options": ["طهران", "أصفهان", "شيراز", "مشهد"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["طهران", "Tehran"]
+},
+{
+  "id": "g_cap_080",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة العراق؟",
+  "options": ["بغداد", "البصرة", "الموصل", "أربيل"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بغداد", "Baghdad"]
+},
+{
+  "id": "g_cap_081",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة أيرلندا؟",
+  "options": ["دبلن", "بلفاست", "كورك", "غلاسكو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["دبلن", "Dublin"]
+},
+{
+  "id": "g_cap_082",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة إيطاليا؟",
+  "options": ["روما", "ميلانو", "البندقية", "نابولي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["روما", "Rome", "Roma"]
+},
+{
+  "id": "g_cap_083",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة جامايكا؟",
+  "options": ["كينغستون", "مونتيغو باي", "هافانا", "سان خوان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كينغستون", "Kingston"]
+},
+{
+  "id": "g_cap_084",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة اليابان؟",
+  "options": ["طوكيو", "أوساكا", "كيوتو", "بكين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["طوكيو", "Tokyo"]
+},
+{
+  "id": "g_cap_085",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة الأردن؟",
+  "options": ["عمّان", "إربد", "الزرقاء", "العقبة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عمان", "عمّان", "Amman"]
+},
+{
+  "id": "g_cap_086",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة كازاخستان؟",
+  "options": ["أستانا", "ألماتي", "بشكيك", "طشقند"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أستانا", "استانا", "Astana"]
+},
+{
+  "id": "g_cap_087",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة كينيا؟",
+  "options": ["نيروبي", "مومباسا", "كيسومو", "ناقورو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["نيروبي", "Nairobi"]
+},
+{
+  "id": "g_cap_088",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة كيريباتي؟",
+  "options": ["جنوب تاراوا", "تاراوا", "باييرا", "فونافوتي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جنوب تاراوا", "تاراوا", "South Tarawa", "Tarawa"]
+},
+{
+  "id": "g_cap_089",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة كوسوفو؟",
+  "options": ["بريشتينا", "تيرانا", "سكوبيه", "بلغراد"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بريشتينا", "بريستينا", "Pristina", "Prishtina"]
+},
+{
+  "id": "g_cap_090",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة الكويت؟",
+  "options": ["مدينة الكويت", "حولي", "الفروانية", "الجهراء"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الكويت", "مدينة الكويت", "Kuwait", "Kuwait City"]
+},
+{
+  "id": "g_cap_091",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة قيرغيزستان؟",
+  "options": ["بيشكيك", "أوش", "جلال آباد", "أستانا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بيشكيك", "Bishkek"]
+},
+{
+  "id": "g_cap_092",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة لاوس؟",
+  "options": ["فيينتيان", "لوانغ برابانغ", "بنوم بنه", "بانكوك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["فيينتيان", "فيانتيان", "Vientiane"]
+},
+{
+  "id": "g_cap_093",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة لاتفيا؟",
+  "options": ["ريغا", "فيلنيوس", "تالين", "وارسو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ريغا", "Riga"]
+},
+{
+  "id": "g_cap_094",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة لبنان؟",
+  "options": ["بيروت", "طرابلس", "صيدا", "صور"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بيروت", "Beirut"]
+},
+{
+  "id": "g_cap_095",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة ليسوتو؟",
+  "options": ["ماسيرو", "مبابان", "بريتوريا", "غابورون"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ماسيرو", "Maseru"]
+},
+{
+  "id": "g_cap_096",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة ليبيريا؟",
+  "options": ["مونروفيا", "فريتاون", "أبيدجان", "أكرا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["مونروفيا", "Monrovia"]
+},
+{
+  "id": "g_cap_097",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة ليبيا؟",
+  "options": ["طرابلس", "بنغازي", "مصراتة", "سبها"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["طرابلس", "Tripoli"]
+},
+{
+  "id": "g_cap_098",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة ليختنشتاين؟",
+  "options": ["فادوتس", "زيورخ", "برن", "فادوز"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["فادوتس", "Vaduz"]
+},
+{
+  "id": "g_cap_099",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة ليتوانيا؟",
+  "options": ["فيلنيوس", "كاوناس", "ريغا", "تالين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["فيلنيوس", "Vilnius"]
+},
+{
+  "id": "g_cap_100",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة لوكسمبورغ؟",
+  "options": ["لوكسمبورغ", "بروكسل", "برلين", "باريس"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["لوكسمبورغ", "مدينة لوكسمبورغ", "Luxembourg", "Luxembourg City"]
+}, 
+{
+  "id": "g_cap_101",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة مدغشقر؟",
+  "options": ["أنتاناناريفو", "بورت لويس", "مابوتو", "موروني"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أنتاناناريفو", "انتاناناريفو", "Antananarivo"]
+},
+{
+  "id": "g_cap_102",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة مالاوي؟",
+  "options": ["ليلونغوي", "لوساكا", "هراري", "مابوتو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ليلونغوي", "ليلونجوي", "Lilongwe"]
+},
+{
+  "id": "g_cap_103",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة ماليزيا؟",
+  "options": ["كوالالمبور", "جاكرتا", "بانكوك", "سنغافورة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كوالالمبور", "Kuala Lumpur"]
+},
+{
+  "id": "g_cap_104",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة جزر المالديف؟",
+  "options": ["ماليه", "كولومبو", "دكا", "موريشيوس"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ماليه", "مالي", "Malé", "Male"]
+},
+{
+  "id": "g_cap_105",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة مالي؟",
+  "options": ["باماكو", "نيامي", "واغادوغو", "كوناكري"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["باماكو", "Bamako"]
+},
+{
+  "id": "g_cap_106",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة مالطا؟",
+  "options": ["فاليتا", "فاليتا", "لا فاليتا", "لوكا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["فاليتا", "لا فاليتا", "Valletta"]
+},
+{
+  "id": "g_cap_107",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة جزر مارشال؟",
+  "options": ["ماجورو", "باليكير", "باييرا", "هونيارا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ماجورو", "Majuro"]
+},
+{
+  "id": "g_cap_108",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة موريتانيا؟",
+  "options": ["نواكشوط", "دكار", "باماكو", "الجزائر"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["نواكشوط", "نواكشوط", "Nouakchott"]
+},
+{
+  "id": "g_cap_109",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة موريشيوس؟",
+  "options": ["بورت لويس", "سانت ديني", "فيكتوريا", "موروني"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بورت لويس", "Port Louis"]
+},
+{
+  "id": "g_cap_110",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة المكسيك؟",
+  "options": ["مكسيكو سيتي", "غوادالاخارا", "مونتيري", "بويبلا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["مكسيكو سيتي", "مكسيكو", "Mexico City", "Ciudad de México"]
+},
+{
+  "id": "g_cap_111",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة ولايات ميكرونيزيا الموحدة؟",
+  "options": ["باليكير", "ماجورو", "نوكوألوفا", "تاراوا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["باليكير", "Palikir"]
+},
+{
+  "id": "g_cap_112",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة مولدوفا؟",
+  "options": ["كيشيناو", "بوخارست", "كييف", "أوديسا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كيشيناو", "تشيسيناو", "Chisinau", "Chișinău"]
+},
+{
+  "id": "g_cap_113",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة موناكو؟",
+  "options": ["موناكو", "مونتي كارلو", "نيس", "سان مارينو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["موناكو", "مدينة موناكو", "Monaco"]
+},
+{
+  "id": "g_cap_114",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة منغوليا؟",
+  "options": ["أولان باتور", "أستانا", "بكين", "طوكيو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أولان باتور", "اولان باتور", "Ulaanbaatar", "Ulan Bator"]
+},
+{
+  "id": "g_cap_115",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة الجبل الأسود (مونتينيغرو)؟",
+  "options": ["بودغوريتشا", "بلغراد", "زغرب", "سراييفو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بودغوريتشا", "بودجوريتشا", "Podgorica"]
+},
+{
+  "id": "g_cap_116",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة المغرب؟",
+  "options": ["الرباط", "الدار البيضاء", "مراكش", "فاس"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الرباط", "رباط", "Rabat"]
+},
+{
+  "id": "g_cap_117",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة موزمبيق؟",
+  "options": ["مابوتو", "مابوتو", "لواندا", "هراري"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["مابوتو", "Maputo"]
+},
+{
+  "id": "g_cap_118",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة ميانمار (بورما)؟",
+  "options": ["نايبيداو", "يانغون", "بانكوك", "هانوي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["نايبيداو", "نايبيدو", "Naypyidaw", "Naypyitaw"]
+},
+{
+  "id": "g_cap_119",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة ناميبيا؟",
+  "options": ["ويندهوك", "غابورون", "بريتوريا", "لواندا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ويندهوك", "Windhoek"]
+},
+{
+  "id": "g_cap_120",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي العاصمة الفعلية لجمهورية ناورو؟",
+  "options": ["يارين", "آيوا", "أنيبور", "باييرا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["يارين", "Yaren"]
+},
+{
+  "id": "g_cap_121",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة نيبال؟",
+  "options": ["كاتماندو", "دكا", "تيمفو", "كولومبو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كاتماندو", "Kathmandu"]
+},
+{
+  "id": "g_cap_122",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة هولندا؟",
+  "options": ["أمستردام", "لاهاي", "بروكسل", "روتردام"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["امستردام", "أمستردام", "Amsterdam"]
+},
+{
+  "id": "g_cap_123",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة نيوزيلندا؟",
+  "options": ["ويلينغتون", "أوكلاند", "كرايستشيرش", "هاميلتون"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ويلينغتون", "ولينغتون", "Wellington"]
+},
+{
+  "id": "g_cap_124",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة نيكاراغوا؟",
+  "options": ["ماناغوا", "تيغوسيغالبا", "سان خوسيه", "سان سلفادور"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ماناغوا", "Managua"]
+},
+{
+  "id": "g_cap_125",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة النيجر؟",
+  "options": ["نيامي", "باماكو", "إنجامينا", "واغادوغو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["نيامي", "Niamey"]
+}, 
+{
+  "id": "g_cap_126",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة نيجيريا؟",
+  "options": ["أبوجا", "لاغوس", "كانو", "إيبادان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أبوجا", "ابوجا", "Abuja"]
+},
+{
+  "id": "g_cap_127",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة كوريا الشمالية؟",
+  "options": ["بيونغ يانغ", "سيول", "بكين", "طوكيو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بيونغ يانغ", "بيونج يانج", "Pyongyang"]
+},
+{
+  "id": "g_cap_128",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة مقدونيا الشمالية؟",
+  "options": ["سكوبيه", "تيرانا", "صوفيا", "أثينا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سكوبيه", "سكوبيا", "Skopje"]
+},
+{
+  "id": "g_cap_129",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة النرويج؟",
+  "options": ["أوسلو", "ستوكهولم", "كوبنهاغن", "هلسنكي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أوسلو", "اوسلو", "Oslo"]
+},
+{
+  "id": "g_cap_130",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة سلطنة عمان؟",
+  "options": ["مسقط", "صلالة", "صحار", "نزوى"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["مسقط", "Muscat"]
+},
+{
+  "id": "g_cap_131",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة باكستان؟",
+  "options": ["إسلام آباد", "كراتشي", "لاهور", "بيشاور"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["إسلام آباد", "اسلام اباد", "Islamabad"]
+},
+{
+  "id": "g_cap_132",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة بالاو؟",
+  "options": ["نغيرولمود", "كورور", "ماجورو", "باليكير"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["نغيرولمود", "نغرولمود", "Ngerulmud", "كورور", "Koror"]
+},
+{
+  "id": "g_cap_133",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة فلسطين؟",
+  "options": ["القدس", "رام الله", "غزة", "عمان"],
+  "correctIndex": 0,
+  "acceptedAnswers"["القدس"]
+},
+{
+  "id": "g_cap_134",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة بنما؟",
+  "options": ["مدينة بنما", "كولون", "سان خوسيه", "ماناغوا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بنما", "مدينة بنما", "Panama City", "Panamá"]
+},
+{
+  "id": "g_cap_135",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة بابوا غينيا الجديدة؟",
+  "options": ["بورت مورسبي", "جاكارتا", "سوفا", "هونيارا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بورت مورسبي", "Port Moresby"]
+},
+{
+  "id": "g_cap_136",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة باراغواي؟",
+  "options": ["أسونسيون", "مونتيفيديو", "بوينس آيرس", "سانتياغو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أسونسيون", "اسونسيون", "Asuncion", "Asunción"]
+},
+{
+  "id": "g_cap_137",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة بيرو؟",
+  "options": ["ليما", "كيتو", "بوغوتا", "لاباز"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ليما", "Lima"]
+},
+{
+  "id": "g_cap_138",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة الفلبين؟",
+  "options": ["مانيلا", "جاكرتا", "بانكوك", "كوالالمبور"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["مانيلا", "Manila"]
+},
+{
+  "id": "g_cap_139",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة بولندا؟",
+  "options": ["وارسو", "كراكوف", "برلين", "براغ"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["وارسو", "Warsaw", "Warszawa"]
+},
+{
+  "id": "g_cap_140",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة البرتغال؟",
+  "options": ["لشبونة", "بورتو", "مدريد", "فارو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["لشبونة", "Lisbon", "Lisboa"]
+},
+{
+  "id": "g_cap_141",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة قطر؟",
+  "options": ["الدوحة", "الريان", "الوكرة", "المنامة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الدوحة", "دوحة", "Doha"]
+},
+{
+  "id": "g_cap_142",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة رومانيا؟",
+  "options": ["بوخارست", "صوفيا", "بودابست", "بلغراد"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بوخارست", "Bucharest", "București"]
+},
+{
+  "id": "g_cap_143",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة روسيا؟",
+  "options": ["موسكو", "سانت بطرسبرغ", "كييف", "مينسك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["موسكو", "Moscow", "Moskva"]
+},
+{
+  "id": "g_cap_144",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة رواندا؟",
+  "options": ["كيغالي", "بوجومبورا", "كمبالا", "نيروبي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كيغالي", "Kigali"]
+},
+{
+  "id": "g_cap_145",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة سانت كيتس ونيفيس؟",
+  "options": ["باستير", "كاستريس", "سانت جونز", "كينغستاون"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["باستير", "باستير", "Basseterre"]
+},
+{
+  "id": "g_cap_146",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة سانت لوسيا؟",
+  "options": ["كاستريس", "باستير", "روسو", "بريدجتاون"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كاستريس", "Castries"]
+},
+{
+  "id": "g_cap_147",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة سانت فينسنت والغرينادين؟",
+  "options": ["كينغستاون", "كاستريس", "باستير", "سانت جورج"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كينغستاون", "Kingstown"]
+},
+{
+  "id": "g_cap_148",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة ساموا؟",
+  "options": ["أبيا", "سوفا", "نوكوألوفا", "بورت فيلا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أبيا", "ابيا", "Apia"]
+},
+{
+  "id": "g_cap_149",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة سان مارينو؟",
+  "options": ["سان مارينو", "مدينة سان مارينو", "روما", "فاليتا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سان مارينو", "مدينة سان مارينو", "San Marino", "City of San Marino"]
+},
+{
+  "id": "g_cap_150",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة ساو تومي وبرينسيبي؟",
+  "options": ["ساو تومي", "ليبرفيل", "مالابو", "برايا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ساو تومي", "Sao Tome", "São Tomé"]
+},
+{
+  "id": "g_cap_151",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة المملكة العربية السعودية؟",
+  "options": ["الرياض", "جدة", "الدمام", "مكة المكرمة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الرياض", "رياض", "Riyadh"]
+},
+{
+  "id": "g_cap_152",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة السنغال؟",
+  "options": ["دكار", "بانجول", "بيساو", "كوناكري"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["دكار", "داكار", "Dakar"]
+},
+{
+  "id": "g_cap_153",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة صربيا؟",
+  "options": ["بلغراد", "زغرب", "سراييفو", "بودغوريتشا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بلغراد", "Belgrade", "Beograd"]
+},
+{
+  "id": "g_cap_154",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة سيشل؟",
+  "options": ["فيكتوريا", "بورت لويس", "موروني", "أنتاناناريفو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["فيكتوريا", "Victoria"]
+},
+{
+  "id": "g_cap_155",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة سيراليون؟",
+  "options": ["فريتاون", "مونروفيا", "كوناكري", "بانجول"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["فريتاون", "Freetown"]
+},
+{
+  "id": "g_cap_156",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة سنغافورة؟",
+  "options": ["سنغافورة", "كوالالمبور", "جاكرتا", "بانكوك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سنغافورة", "مدينة سنغافورة", "Singapore"]
+},
+{
+  "id": "g_cap_157",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة سلوفاكيا؟",
+  "options": ["براتيسلافا", "براغ", "فيينا", "بودابست"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["براتيسلافا", "Bratislava"]
+},
+{
+  "id": "g_cap_158",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة سلوفينيا؟",
+  "options": ["ليوبليانا", "زغرب", "بلغراد", "فيينا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ليوبليانا", "Ljubljana"]
+},
+{
+  "id": "g_cap_159",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة جزر سليمان؟",
+  "options": ["هونيارا", "بورت مورسبي", "سوفا", "بورت فيلا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["هونيارا", "Honiara"]
+},
+{
+  "id": "g_cap_160",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة الصومال؟",
+  "options": ["مقديشو", "هرجيسا", "جيبوتي", "نيروبي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["مقديشو", "مقديشو", "Mogadishu"]
+},
+{
+  "id": "g_cap_161",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي العاصمة الإدارية لدولة جنوب أفريقيا؟",
+  "options": ["بريتوريا", "كيب تاون", "جوهانسبرغ", "ديربان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بريتوريا", "Pretoria", "كيب تاون", "Cape Town", "بلومفونتين", "Bloemfontein"]
+},
+{
+  "id": "g_cap_162",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة كوريا الجنوبية؟",
+  "options": ["سيول", "بوسان", "إنتشون", "بيونغ يانغ"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سيول", "سول", "Seoul"]
+},
+{
+  "id": "g_cap_163",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة جنوب السودان؟",
+  "options": ["جوبا", "الخرطوم", "كمبالا", "أديس أبابا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جوبا", "Juba"]
+},
+{
+  "id": "g_cap_164",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة إسبانيا؟",
+  "options": ["مدريد", "برشلونة", "إشبيلية", "فالنسيا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["مدريد", "Madrid"]
+},
+{
+  "id": "g_cap_165",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي العاصمة التجارية/التشريعية لسريلانكا؟",
+  "options": ["كولومبو", "كاندي", "دكا", "ماليه"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كولومبو", "Colombo", "سري جاياواردنابورا كوتي", "Sri Jayawardenepura Kotte"]
+},
+{
+  "id": "g_cap_166",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة السودان؟",
+  "options": ["الخرطوم", "أم درمان", "بورتسودان", "جوبا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الخرطوم", "خرطوم", "Khartoum"]
+},
+{
+  "id": "g_cap_167",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة سورينام؟",
+  "options": ["باراماريبو", "جورج تاون", "كايين", "بورت أوف سبين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["باراماريبو", "Paramaribo"]
+},
+{
+  "id": "g_cap_168",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة السويد؟",
+  "options": ["ستوكهولم", "أوسلو", "كوبنهاغن", "هلسنكي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ستوكهولم", "Stockholm"]
+},
+{
+  "id": "g_cap_169",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة سويسرا؟",
+  "options": ["برن", "زيورخ", "جنيف", "بازل"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["برن", "بيرن", "Bern", "Berne"]
+},
+{
+  "id": "g_cap_170",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة سوريا؟",
+  "options": ["دمشق", "حلب", "حمص", "اللاذقية"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["دمشق", "Damascus"]
+},
+{
+  "id": "g_cap_171",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة تايوان؟",
+  "options": ["تايبيه", "كاوهسيونغ", "تايتشونغ", "تاينان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["تايبيه", "تايباي", "Taipei"]
+},
+{
+  "id": "g_cap_172",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة طاجيكستان؟",
+  "options": ["دوشانبي", "بيشكيك", "طشقند", "كابول"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["دوشانبي", "دوشنبيه", "Dushanbe"]
+},
+{
+  "id": "g_cap_173",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "hard",
+  "question": "ما هي العاصمة الرسمية لتنزانيا؟",
+  "options": ["دودوما", "دار السلام", "أروشا", "زنجبار"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["دودوما", "Dodoma", "دار السلام", "Dar es Salaam"]
+},
+{
+  "id": "g_cap_174",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "easy",
+  "question": "ما هي عاصمة تايلاند؟",
+  "options": ["بانكوك", "شيانغ ماي", "بوكيت", "باتايا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بانكوك", "Bangkok"]
+},
+{
+  "id": "g_cap_175",
+  "category": "geography",
+  "subCategory": "capitals",
+  "difficulty": "impossible",
+  "question": "ما هي عاصمة تيمور الشرقية؟",
+  "options": ["ديلي", "دكا", "باليكير", "سوفا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ديلي", "Dili"]
+} 
+]
