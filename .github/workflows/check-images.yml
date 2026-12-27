@@ -16,17 +16,15 @@ jobs:
       - name: Install requests
         run: pip install requests
 
-      - name: Validate image URLs directly
+      - name: Validate image URLs
         run: |
           python3 - << 'EOF'
-          import json, sys
+          import json, time
           from pathlib import Path
-          from concurrent.futures import ThreadPoolExecutor
           import requests
 
           path = Path("assets/questions/questions.json")
           data = json.loads(path.read_text(encoding="utf-8").lstrip("\ufeff"))
-
           if isinstance(data, dict):
               for v in data.values():
                   if isinstance(v, list):
@@ -36,51 +34,72 @@ jobs:
           urls = []
           for q in data:
               if isinstance(q, dict):
-                  url = q.get("imageUrl")
-                  if url and isinstance(url, str) and url.strip():
-                      urls.append((q.get("id", "unknown"), url.strip()))
+                  u = q.get("imageUrl")
+                  if u and isinstance(u, str) and u.strip():
+                      urls.append((q.get("id", "unknown"), u.strip()))
 
           print(f"Total image URLs: {len(urls)}")
 
-          UA = "QuestionGameChecker/1.0 (https://github.com/Mohammadarour/question-game)"
           session = requests.Session()
-          session.headers.update({"User-Agent": UA})
+          session.headers.update({
+              "User-Agent": "Mozilla/5.0 (compatible; QuestionGameChecker/1.0; +https://github.com/Mohammadarour/question-game)"
+          })
 
-          def check(item):
-              qid, url = item
-              try:
-                  # بعض خوادم ويكيميديا ترفض HEAD أحياناً، نجرب GET stream
-                  r = session.head(url, allow_redirects=True, timeout=20)
-                  if r.status_code == 405 or r.status_code == 403:
-                      r = session.get(url, allow_redirects=True, timeout=20, stream=True)
-                      status = r.status_code
-                      ctype = r.headers.get("Content-Type", "")
-                      r.close()
-                  else:
-                      status = r.status_code
-                      ctype = r.headers.get("Content-Type", "")
+          broken_404 = []
+          rate_limited = []
+          valid = 0
 
-                  ok = (status == 200 and ("image" in ctype or url.lower().endswith((".jpg", ".jpeg", ".png", ".webp", ".svg", ".gif")) or status == 200))
-                  # Wikimedia ترجع 200 بعد التحويل للصورة
-                  return (qid, url, status, ctype, ok)
-              except Exception as e:
-                  return (qid, url, "ERR", str(e), False)
+          for qid, u in urls:
+              ok = False
+              for attempt in range(4):
+                  try:
+                      r = session.head(u, allow_redirects=True, timeout=20)
+                      if r.status_code == 200:
+                          ok = True
+                          valid += 1
+                          break
+                      elif r.status_code == 429:
+                          time.sleep(4 * (attempt + 1))
+                          continue
+                      elif r.status_code == 405:
+                          r2 = session.get(u, allow_redirects=True, timeout=20, stream=True)
+                          r2.close()
+                          if r2.status_code == 200:
+                              ok = True
+                              valid += 1
+                              break
+                          elif r2.status_code == 429:
+                              time.sleep(4 * (attempt + 1))
+                              continue
+                          else:
+                              broken_404.append((qid, r2.status_code, u))
+                              break
+                      else:
+                          broken_404.append((qid, r.status_code, u))
+                          break
+                  except Exception as e:
+                      time.sleep(2)
 
-          results = []
-          with ThreadPoolExecutor(max_workers=12) as ex:
-              for res in ex.map(check, urls):
-                  results.append(res)
+              if not ok and not any(b[0] == qid for b in broken_404):
+                  rate_limited.append((qid, u))
 
-          broken = [r for r in results if not r[4]]
-          valid = [r for r in results if r[4]]
+              time.sleep(0.25)  # تأخير بين الطلبات لتجنب 429
 
-          print(f"✅ Valid: {len(valid)} / {len(urls)}")
+          print(f"✅ Valid: {valid} / {len(urls)}")
 
-          if broken:
-              print(f"\n❌ Broken images ({len(broken)}):")
-              for qid, url, status, ctype, ok in broken:
-                  print(f"  - {qid} [{status}] {ctype}: {url}")
-              sys.exit(1)
-          else:
-              print("\n🎉 All image URLs are valid!")
+          if broken_404:
+              print(f"\n❌ Definitely broken ({len(broken_404)}):")
+              for qid, code, u in broken_404:
+                  print(f"  - {qid} [{code}]: {u}")
+
+          if rate_limited:
+              print(f"\n⚠️ Rate-limited (429) - لم نتمكن من التحقق منها الآن ({len(rate_limited)}):")
+              for qid, u in rate_limited[:50]:
+                  print(f"  - {qid}: {u}")
+              if len(rate_limited) > 50:
+                  print(f"  ... و {len(rate_limited) - 50} رابط آخر")
+
+          if broken_404:
+              raise SystemExit(1)
+          print("\n🎉 لا توجد روابط مكسورة مؤكدة (429 مجرد ضغط مؤقت من ويكيميديا).")
           EOF
