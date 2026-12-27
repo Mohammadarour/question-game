@@ -1,96 +1,122 @@
-name: Auto Fix Broken Images
+name: Check Question Images
 
 on:
   workflow_dispatch:
 
-permissions:
-  contents: write
-
 jobs:
-  fix-images:
+  check-images:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install requests
 
-      - name: Find and replace broken images
+      - name: Install requests
+        run: pip install requests
+
+      - name: Validate image URLs via Wikimedia API
         run: |
           python3 - << 'EOF'
-          import json, re, time
+          import json, re, time, urllib.parse
           from pathlib import Path
           import requests
 
-          p = Path("assets/questions/questions.json")
-          data = json.loads(p.read_text(encoding="utf-8"))
-          UA = {"User-Agent": "QuestionGameBot/1.0 (https://github.com/Mohammadarour/question-game)"}
+          path = Path("assets/questions/questions.json")
+          data = json.loads(path.read_text(encoding="utf-8").lstrip("\ufeff"))
+
+          if isinstance(data, dict):
+              for v in data.values():
+                  if isinstance(v, list):
+                      data = v
+                      break
+
+          urls = []
+          for q in data:
+              if isinstance(q, dict):
+                  url = q.get("imageUrl")
+                  if url and isinstance(url, str) and url.strip():
+                      urls.append((q.get("id", "unknown"), url.strip()))
+
+          print(f"Total image URLs: {len(urls)}")
+
           session = requests.Session()
-          session.headers.update(UA)
+          session.headers.update({
+              "User-Agent": "QuestionGameChecker/1.0 (https://github.com/Mohammadarour/question-game)"
+          })
 
-          def check_url(url):
-              try:
-                  r = session.head(url, allow_redirects=True, timeout=15)
-                  return r.status_code == 200
-              except Exception:
-                  return False
+          titles = {}
+          other_urls = []
 
-          def search_image(query):
-              # نبحث عن صورة في Wikimedia Commons باستخدام API
-              api = "https://commons.wikimedia.org/w/api.php"
+          for qid, u in urls:
+              m = re.search(r"Special:FilePath/([^?]+)", u)
+              if m:
+                  fname = urllib.parse.unquote(m.group(1))
+                  titles[qid] = f"File:{fname}"
+              else:
+                  other_urls.append((qid, u))
+
+          missing = []
+          keys = list(titles.keys())
+
+          # فحص 30 ملف كل طلب مع تأخير بسيط لتجنب 429
+          for i in range(0, len(keys), 30):
+              chunk = keys[i:i+30]
+              batch_titles = "|".join(titles[k] for k in chunk)
               params = {
                   "action": "query",
                   "format": "json",
-                  "generator": "search",
-                  "gsrsearch": query,
-                  "gsrnamespace": 6,
-                  "gsrlimit": 1,
-                  "prop": "imageinfo",
-                  "iiprop": "url",
-                  "iiurlwidth": 400,
+                  "titles": batch_titles,
+                  "prop": "info",
               }
               try:
-                  r = session.get(api, params=params, timeout=20)
+                  r = session.get(
+                      "https://commons.wikimedia.org/w/api.php",
+                      params=params,
+                      timeout=30,
+                  )
                   res = r.json()
-                  pages = res.get("query", {}).get("pages", {})
-                  for page in pages.values():
-                      info = page.get("imageinfo", [{}])[0]
-                      return info.get("thumburl") or info.get("url")
-              except Exception:
-                  pass
-              return None
-
-          fixed_count = 0
-          for q in data:
-              url = q.get("imageUrl")
-              if not url:
+              except Exception as e:
+                  print(f"API error batch {i}: {e}")
+                  missing.extend((k, titles[k]) for k in chunk)
+                  time.sleep(1)
                   continue
-              if not check_url(url):
-                  name = q.get("acceptedAnswers", [""])[0] or q.get("subCategory", "person")
-                  print(f"Broken: {q['id']} -> searching for {name}")
-                  new_url = search_image(name)
-                  if new_url:
-                      q["imageUrl"] = new_url
-                      fixed_count += 1
-                      print(f"  Fixed: {new_url}")
+
+              pages = res.get("query", {}).get("pages", {})
+              normalized = res.get("query", {}).get("normalized", [])
+              norm_map = {n["from"]: n["to"] for n in normalized}
+
+              existing = set()
+              not_existing = set()
+              for p in pages.values():
+                  t = p.get("title", "")
+                  if "missing" in p:
+                      not_existing.add(t)
                   else:
-                      print(f"  Could not find replacement for {q['id']}")
-                  time.sleep(0.3)
+                      existing.add(t)
 
-          if fixed_count > 0:
-              p.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-              print(f"Total fixed: {fixed_count}")
+              for k in chunk:
+                  expected = titles[k]
+                  expected_norm = norm_map.get(expected, expected)
+                  if expected_norm in not_existing or expected_norm not in existing:
+                      missing.append((k, expected))
+
+              time.sleep(0.4)
+
+          for qid, u in other_urls:
+              try:
+                  r = session.head(u, allow_redirects=True, timeout=20)
+                  if r.status_code >= 400:
+                      missing.append((qid, u))
+              except Exception:
+                  missing.append((qid, u))
+              time.sleep(0.2)
+
+          if missing:
+              print(f"\n❌ Missing/broken images ({len(missing)}):")
+              for qid, title in missing:
+                  print(f"  - {qid}: {title}")
           else:
-              print("No fixes applied.")
+              print("\n✅ All image URLs are valid!")
           EOF
-
-      - name: Commit changes
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain)" ]; then
-            git add assets/questions/questions.json
-            git commit -m "Auto-fix broken image URLs"
-            git push origin HEAD:main
-          fi
