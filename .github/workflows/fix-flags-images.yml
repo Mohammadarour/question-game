@@ -1,0 +1,114 @@
+name: Fix Flag Image URLs
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix-flags:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install requests
+        run: pip install requests
+
+      - name: Convert flag SVG URLs to direct PNG thumbnails
+        run: |
+          python3 - << 'EOF'
+          import json, re, time, urllib.parse
+          from pathlib import Path
+          import requests
+
+          flags_path = Path("question_bank/flags.json")
+          if not flags_path.exists():
+              raise SystemExit("question_bank/flags.json not found!")
+
+          data = json.loads(flags_path.read_text(encoding="utf-8").lstrip("\ufeff"))
+          session = requests.Session()
+          session.headers.update({
+              "User-Agent": "QuestionGameFlagFixer/1.0 (https://github.com/Mohammadarour/question-game)"
+          })
+
+          to_fix = []
+          for idx, q in enumerate(data):
+              url = q.get("imageUrl", "")
+              if not isinstance(url, str):
+                  continue
+              m = re.search(r"Special:FilePath/([^?]+)", url)
+              if m:
+                  fname = urllib.parse.unquote(m.group(1))
+                  to_fix.append((idx, f"File:{fname}"))
+
+          print(f"Flags to fix: {len(to_fix)}")
+          if not to_fix:
+              print("Nothing to fix.")
+              raise SystemExit(0)
+
+          results = {}
+          for i in range(0, len(to_fix), 20):
+              chunk = to_fix[i:i+20]
+              titles = "|".join(t for _, t in chunk)
+              params = {
+                  "action": "query",
+                  "format": "json",
+                  "prop": "imageinfo",
+                  "iiprop": "url",
+                  "iiurlwidth": 400,
+                  "titles": titles,
+              }
+              res = None
+              for attempt in range(4):
+                  try:
+                      r = session.get("https://commons.wikimedia.org/w/api.php", params=params, timeout=30)
+                      if r.status_code == 429:
+                          time.sleep(5 * (attempt + 1))
+                          continue
+                      res = r.json()
+                      break
+                  except Exception as e:
+                      print(f"API error: {e}")
+                      time.sleep(3)
+
+              if res is None:
+                  continue
+
+              pages = res.get("query", {}).get("pages", {})
+              norm = {n["from"]: n["to"] for n in res.get("query", {}).get("normalized", [])}
+              for idx, title in chunk:
+                  resolved = norm.get(title, title)
+                  page = pages.get(str(resolved)) or next((p for p in pages.values() if p.get("title") == resolved), None)
+                  if page and "imageinfo" in page and page["imageinfo"]:
+                      info = page["imageinfo"][0]
+                      url = info.get("thumburl") or info.get("url")
+                      if url:
+                          results[idx] = url
+              time.sleep(1.2)
+
+          updated = 0
+          for idx, new_url in results.items():
+              data[idx]["imageUrl"] = new_url
+              updated += 1
+
+          flags_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(f"✅ Updated {updated} flag image URLs to direct PNG thumbnails.")
+          EOF
+
+      - name: Commit flags.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add question_bank/flags.json
+            git commit -m "Convert flag SVG URLs to direct PNG thumbnails"
+            git push origin HEAD:main
+            echo "Committed."
+          else
+            echo "No changes."
+          fi
