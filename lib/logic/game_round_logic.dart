@@ -181,7 +181,7 @@ class GameRoundLogic {
         .replaceAll('ؤ', 'و')
         .replaceAll('ئ', 'ي');
 
-    // 4) إزالة علامات الترقيم والرموز (تم إصلاح مشكلة علامة التنصيص هنا)
+    // 4) إزالة علامات الترقيم والرموز
     text = text.replaceAll(RegExp(r'''[؟?!.,،:;()\[\]{}"'\-_/\\]'''), ' ');
     text = text.replaceAll(RegExp(r'\s+'), ' ').trim();
 
@@ -266,9 +266,22 @@ class GameRoundLogic {
           .toSet();
       if (acceptedTokens.isEmpty) continue;
 
-      // 2) تطابق جزئي ذكي (مثلاً "عبد الرحمن" مع "عبد الرحمن الداخل")
-      if (candidateTokens.containsAll(acceptedTokens)) return true;
-      if (acceptedTokens.containsAll(candidateTokens)) return true;
+      // 2) تطابق جزئي ذكي
+      // شرط: اللاعب لازم يكتب كلمتين فأكثر لاعتبار التطابق الجزئي مقبولاً
+      // (يمنع قبول كلمة وحيدة مثل "العربية" أو "متحدة" أو "الداخل" كإجابة صحيحة)
+      if (candidateTokens.length >= 2) {
+        // (أ) اللاعب كتب كل كلمات الإجابة المقبولة وأضاف عليها:
+        //     نسمح فقط إذا الإجابة المقبولة نفسها كلمتين فأكثر
+        if (acceptedTokens.length >= 2 &&
+            candidateTokens.containsAll(acceptedTokens)) {
+          return true;
+        }
+
+        // (ب) اللاعب كتب جزءاً من الإجابة المقبولة (كلمتين فأكثر)
+        if (acceptedTokens.containsAll(candidateTokens)) {
+          return true;
+        }
+      }
     }
 
     return false;
