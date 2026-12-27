@@ -9380,7 +9380,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Saudi Arabia",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Saudi_Arabia_Syria_Locator_%28orthographic_projection%29.svg/960px-Saudi_Arabia_Syria_Locator_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "السعودية",
       "مصر",
@@ -9401,7 +9401,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Egypt",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Armenia_Egypt_Locator_%28orthographic_projection%29.svg/960px-Armenia_Egypt_Locator_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "مصر",
       "ليبيا",
@@ -9421,7 +9421,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "France",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/EU-France_%28orthographic_projection%292.svg/960px-EU-France_%28orthographic_projection%292.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "فرنسا",
       "ألمانيا",
@@ -9527,7 +9527,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "United States",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Contiguous_United_States_%28orthographic_projection%29.svg/960px-Contiguous_United_States_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "الولايات المتحدة",
       "كندا",
@@ -9550,7 +9550,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Canada",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Canada_Alaska_%28orthographic_projection%29.png/960px-Canada_Alaska_%28orthographic_projection%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "كندا",
       "الولايات المتحدة",
@@ -9570,7 +9570,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Brazil",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Brazil_on_the_globe_%28South_America_centered%29.svg/960px-Brazil_on_the_globe_%28South_America_centered%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "البرازيل",
       "الأرجنتين",
@@ -9591,7 +9591,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Argentina",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Argentina_on_the_globe_%28Chile_centered%29.svg/960px-Argentina_on_the_globe_%28Chile_centered%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "الأرجنتين",
       "تشيلي",
@@ -9612,7 +9612,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Russia",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Logo_of_Russian_Globe_Foundation.png/960px-Logo_of_Russian_Globe_Foundation.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "روسيا",
       "كازاخستان",
@@ -9652,7 +9652,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Japan",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Globe_%28band%29_logo.svg/960px-Globe_%28band%29_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "اليابان",
       "كوريا الجنوبية",
@@ -9673,7 +9673,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "India",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/British_India_%28orthographic_projection%29.svg/960px-British_India_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "الهند",
       "باكستان",
@@ -9714,7 +9714,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Mexico",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mexico_%28orthographic_projection%29.svg/960px-Mexico_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "المكسيك",
       "الولايات المتحدة",
@@ -9734,7 +9734,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "South Africa",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/South_Africa_on_the_globe_%28Africa_centered%29.svg/960px-South_Africa_on_the_globe_%28Africa_centered%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "جنوب أفريقيا",
       "ناميبيا",
@@ -9755,7 +9755,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Iran",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Armenia_Iran_Locator_%28orthographic_projection%29.svg/960px-Armenia_Iran_Locator_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "إيران",
       "العراق",
@@ -9776,7 +9776,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Greece",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Greece_on_the_globe_%28Europe_centered%29.svg/960px-Greece_on_the_globe_%28Europe_centered%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "اليونان",
       "تركيا",
@@ -9796,7 +9796,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Portugal",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/EU-Portugal_%28orthographic_projection%29.png/960px-EU-Portugal_%28orthographic_projection%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "البرتغال",
       "إسبانيا",
@@ -9816,7 +9816,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Sweden",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/EU-Sweden_%28orthographic_projection%29.svg/960px-EU-Sweden_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "السويد",
       "النرويج",
@@ -9836,7 +9836,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Norway",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Norway_on_the_globe_%28Europe_centered%29.svg/960px-Norway_on_the_globe_%28Europe_centered%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "النرويج",
       "السويد",
@@ -9856,7 +9856,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Switzerland",
-    "imageUrl": "",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Switzerland_%28orthographic_projection%29.svg/960px-Switzerland_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "options": [
       "سويسرا",
       "النمسا",
