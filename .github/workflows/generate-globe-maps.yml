@@ -1,0 +1,227 @@
+name: Generate Globe Maps
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate-maps:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libgeos-dev libproj-dev proj-bin
+          pip install cartopy shapely matplotlib
+
+      - name: Generate custom globe maps
+        run: |
+          python3 - << 'EOF'
+          import json, math
+          from pathlib import Path
+          from urllib.request import urlopen
+          from shapely.geometry import shape, MultiPolygon, Polygon
+          import matplotlib
+          matplotlib.use("Agg")
+          import matplotlib.pyplot as plt
+          import cartopy.crs as ccrs
+          import cartopy.feature as cfeature
+
+          # تحميل بيانات حدود الدول Natural Earth 50m
+          geojson_url = "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson"
+          print("Downloading Natural Earth data...")
+          with urlopen(geojson_url, timeout=120) as r:
+              ne_data = json.loads(r.read().decode("utf-8"))
+
+          all_shapes = []
+          records_by_iso = {}
+          records_by_name = {}
+          for feat in ne_data["features"]:
+              props = feat["properties"]
+              geom = shape(feat["geometry"])
+              all_shapes.append(geom)
+              iso2 = props.get("ISO_A2_EH") or props.get("ISO_A2") or ""
+              name_en = props.get("NAME_EN") or props.get("ADMIN") or ""
+              if iso2 and iso2 != "-99":
+                  records_by_iso[iso2.upper()] = geom
+              if name_en:
+                  records_by_name[name_en.lower()] = geom
+              if props.get("ADMIN"):
+                  records_by_name[props["ADMIN"].lower()] = geom
+
+          name_to_iso = {
+              "turkey": "TR", "türkiye": "TR",
+              "saudi arabia": "SA", "egypt": "EG", "france": "FR",
+              "germany": "DE", "italy": "IT", "spain": "ES",
+              "united kingdom": "GB", "uk": "GB",
+              "united states": "US", "usa": "US",
+              "canada": "CA", "brazil": "BR", "argentina": "AR",
+              "russia": "RU", "china": "CN", "japan": "JP",
+              "india": "IN", "australia": "AU", "mexico": "MX",
+              "south africa": "ZA", "iran": "IR", "greece": "GR",
+              "portugal": "PT", "sweden": "SE", "norway": "NO",
+              "switzerland": "CH",
+              "palestine": "PS", "kosovo": "XK",
+          }
+
+          def get_country_geom(query):
+              q = (query or "").strip().lower()
+              iso = name_to_iso.get(q)
+              if iso and iso in records_by_iso:
+                  return records_by_iso[iso]
+              if q in records_by_name:
+                  return records_by_name[q]
+              if query and query.upper() in records_by_iso:
+                  return records_by_iso[query.upper()]
+              return None
+
+          def largest_polygon(geom):
+              if isinstance(geom, Polygon):
+                  return geom
+              if isinstance(geom, MultiPolygon):
+                  return max(geom.geoms, key=lambda p: p.area)
+              polys = [g for g in getattr(geom, "geoms", []) if isinstance(g, (Polygon, MultiPolygon))]
+              return largest_polygon(polys[0]) if polys else geom
+
+          def fix_lon(lon):
+              return ((lon + 180) % 360) - 180
+
+          maps_path = Path("question_bank/maps.json")
+          data = json.loads(maps_path.read_text(encoding="utf-8").lstrip("\ufeff"))
+          out_dir = Path("assets/maps")
+          out_dir.mkdir(parents=True, exist_ok=True)
+
+          updated = 0
+          failed = []
+
+          for q in data:
+              if q.get("subCategory") != "maps":
+                  continue
+              qid = q["id"]
+              query = q.get("mapQuery") or ""
+              geom = get_country_geom(query)
+              if geom is None:
+                  failed.append((qid, query))
+                  continue
+
+              main_poly = largest_polygon(geom)
+              rp = main_poly.representative_point()
+              lon, lat = fix_lon(rp.x), rp.y
+              minx, miny, maxx, maxy = main_poly.bounds
+              lon_span = abs(maxx - minx)
+              lat_span = abs(maxy - miny)
+              is_small = max(lon_span, lat_span) < 2.5
+
+              fig = plt.figure(figsize=(6, 6), dpi=100)
+              proj = ccrs.Orthographic(central_longitude=lon, central_latitude=lat)
+              ax = fig.add_subplot(1, 1, 1, projection=proj)
+              ax.set_global()
+
+              ax.add_feature(cfeature.OCEAN, facecolor="#cce4f7", zorder=0)
+              ax.add_feature(cfeature.LAND, facecolor="#e8e8e8", edgecolor="#999999", linewidth=0.4, zorder=1)
+              ax.add_feature(cfeature.BORDERS, edgecolor="#aaaaaa", linewidth=0.3, zorder=1.5)
+              ax.gridlines(color="white", alpha=0.35, linestyle="--", linewidth=0.5, zorder=0.5)
+
+              ax.add_geometries(
+                  [geom],
+                  crs=ccrs.PlateCarree(),
+                  facecolor="#e63946",
+                  edgecolor="#8d0801",
+                  linewidth=0.8,
+                  zorder=3,
+              )
+              ax.plot(lon, lat, marker="o", color="#ffb703", markersize=5, transform=ccrs.PlateCarree(), zorder=5)
+
+              if is_small:
+                  axins = fig.add_axes([0.65, 0.03, 0.32, 0.32])
+                  axins.set_facecolor("#cce4f7")
+                  pad = max(0.5, max(lon_span, lat_span) * 0.9)
+                  bx0, by0, bx1, by1 = minx - pad, miny - pad, maxx + pad, maxy + pad
+                  axins.set_xlim(bx0, bx1)
+                  axins.set_ylim(by0, by1)
+                  axins.set_aspect("equal")
+
+                  # رسم الدول المجاورة
+                  for sgeom in all_shapes:
+                      gx0, gy0, gx1, gy1 = sgeom.bounds
+                      if gx1 < bx0 or gx0 > bx1 or gy1 < by0 or gy0 > by1:
+                          continue
+                      if isinstance(sgeom, Polygon):
+                          polys = [sgeom]
+                      elif isinstance(sgeom, MultiPolygon):
+                          polys = list(sgeom.geoms)
+                      else:
+                          continue
+                      for p in polys:
+                          x, y = p.exterior.xy
+                          axins.fill(x, y, color="#e0e0e0", edgecolor="#999999", linewidth=0.6, zorder=1)
+
+                  # رسم الدولة المطلوبة بالأحمر فوق
+                  if isinstance(geom, Polygon):
+                      polys = [geom]
+                  elif isinstance(geom, MultiPolygon):
+                      polys = list(geom.geoms)
+                  else:
+                      polys = []
+                  for p in polys:
+                      x, y = p.exterior.xy
+                      axins.fill(x, y, color="#e63946", edgecolor="#8d0801", linewidth=1.2, zorder=3)
+
+                  axins.grid(True, color="white", linestyle="--", linewidth=0.5, alpha=0.6)
+                  axins.set_xticks([])
+                  axins.set_yticks([])
+                  for sp in axins.spines.values():
+                      sp.set_edgecolor("#111111")
+                      sp.set_linewidth(2.5)
+
+              ax.set_axis_off()
+              fig.patch.set_facecolor("white")
+
+              out_path = out_dir / f"{qid}.png"
+              fig.savefig(out_path, bbox_inches="tight", pad_inches=0.05, facecolor="white")
+              plt.close(fig)
+
+              raw_url = f"https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/{qid}.png"
+              q["imageUrl"] = raw_url
+              updated += 1
+              print(f"OK {qid} ({query})")
+
+          maps_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(f"\n✅ Generated {updated} maps. Failed: {len(failed)}")
+          for f in failed:
+              print("  -", f)
+          EOF
+
+      - name: Sync questions.json and commit
+        run: |
+          python3 - << 'EOF'
+          import json
+          from pathlib import Path
+          bank = Path("question_bank")
+          all_q = []
+          for f in sorted(bank.glob("*.json")):
+              data = json.loads(f.read_text(encoding="utf-8").lstrip("\ufeff"))
+              if isinstance(data, list):
+                  all_q.extend(data)
+          target = Path("assets/questions/questions.json")
+          target.write_text(json.dumps(all_q, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(f"Synced {len(all_q)} questions to questions.json")
+          EOF
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/maps/ question_bank/maps.json assets/questions/questions.json
+          if [ -n "$(git status --porcelain)" ]; then
+            git commit -m "Generate custom orthographic globe maps for countries"
+            git push origin HEAD:main
+          else
+            echo "No changes to commit."
+          fi
