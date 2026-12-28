@@ -6,7 +6,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Turkey",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_001.png",
     "options": [
       "تركيا",
       "اليونان",
@@ -27,7 +27,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Saudi Arabia",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Saudi_Arabia_Syria_Locator_%28orthographic_projection%29.svg/960px-Saudi_Arabia_Syria_Locator_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_002.png",
     "options": [
       "السعودية",
       "مصر",
@@ -48,7 +48,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Egypt",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Armenia_Egypt_Locator_%28orthographic_projection%29.svg/960px-Armenia_Egypt_Locator_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_003.png",
     "options": [
       "مصر",
       "ليبيا",
@@ -68,7 +68,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "France",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/EU-France_%28orthographic_projection%292.svg/960px-EU-France_%28orthographic_projection%292.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_004.png",
     "options": [
       "فرنسا",
       "ألمانيا",
@@ -88,7 +88,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Germany",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_005.png",
     "options": [
       "ألمانيا",
       "فرنسا",
@@ -109,7 +109,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Italy",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_006.png",
     "options": [
       "إيطاليا",
       "اليونان",
@@ -130,7 +130,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Spain",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_007.png",
     "options": [
       "إسبانيا",
       "البرتغال",
@@ -151,7 +151,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "United Kingdom",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_008.png",
     "options": [
       "المملكة المتحدة",
       "أيرلندا",
@@ -174,7 +174,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "United States",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Contiguous_United_States_%28orthographic_projection%29.svg/960px-Contiguous_United_States_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_009.png",
     "options": [
       "الولايات المتحدة",
       "كندا",
@@ -197,7 +197,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Canada",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Canada_Alaska_%28orthographic_projection%29.png/960px-Canada_Alaska_%28orthographic_projection%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_010.png",
     "options": [
       "كندا",
       "الولايات المتحدة",
@@ -217,7 +217,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Brazil",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Brazil_on_the_globe_%28South_America_centered%29.svg/960px-Brazil_on_the_globe_%28South_America_centered%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_011.png",
     "options": [
       "البرازيل",
       "الأرجنتين",
@@ -238,7 +238,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Argentina",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Argentina_on_the_globe_%28Chile_centered%29.svg/960px-Argentina_on_the_globe_%28Chile_centered%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_012.png",
     "options": [
       "الأرجنتين",
       "تشيلي",
@@ -259,7 +259,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Russia",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Logo_of_Russian_Globe_Foundation.png/960px-Logo_of_Russian_Globe_Foundation.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_013.png",
     "options": [
       "روسيا",
       "كازاخستان",
@@ -279,7 +279,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "China",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_014.png",
     "options": [
       "الصين",
       "الهند",
@@ -299,7 +299,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Japan",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Globe_%28band%29_logo.svg/960px-Globe_%28band%29_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_015.png",
     "options": [
       "اليابان",
       "كوريا الجنوبية",
@@ -320,7 +320,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "India",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/British_India_%28orthographic_projection%29.svg/960px-British_India_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_016.png",
     "options": [
       "الهند",
       "باكستان",
@@ -340,7 +340,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Australia",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_017.png",
     "options": [
       "أستراليا",
       "نيوزيلندا",
@@ -361,7 +361,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Mexico",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mexico_%28orthographic_projection%29.svg/960px-Mexico_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_018.png",
     "options": [
       "المكسيك",
       "الولايات المتحدة",
@@ -381,7 +381,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "South Africa",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/South_Africa_on_the_globe_%28Africa_centered%29.svg/960px-South_Africa_on_the_globe_%28Africa_centered%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_019.png",
     "options": [
       "جنوب أفريقيا",
       "ناميبيا",
@@ -402,7 +402,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Iran",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Armenia_Iran_Locator_%28orthographic_projection%29.svg/960px-Armenia_Iran_Locator_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_020.png",
     "options": [
       "إيران",
       "العراق",
@@ -423,7 +423,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Greece",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Greece_on_the_globe_%28Europe_centered%29.svg/960px-Greece_on_the_globe_%28Europe_centered%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_021.png",
     "options": [
       "اليونان",
       "تركيا",
@@ -443,7 +443,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Portugal",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/EU-Portugal_%28orthographic_projection%29.png/960px-EU-Portugal_%28orthographic_projection%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_022.png",
     "options": [
       "البرتغال",
       "إسبانيا",
@@ -463,7 +463,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Sweden",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/EU-Sweden_%28orthographic_projection%29.svg/960px-EU-Sweden_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_023.png",
     "options": [
       "السويد",
       "النرويج",
@@ -483,7 +483,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Norway",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Norway_on_the_globe_%28Europe_centered%29.svg/960px-Norway_on_the_globe_%28Europe_centered%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_024.png",
     "options": [
       "النرويج",
       "السويد",
@@ -503,7 +503,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "Switzerland",
-    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Switzerland_%28orthographic_projection%29.svg/960px-Switzerland_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_025.png",
     "options": [
       "سويسرا",
       "النمسا",
