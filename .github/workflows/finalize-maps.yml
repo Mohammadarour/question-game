@@ -32,17 +32,19 @@ jobs:
               s = re.sub(r'\s+', ' ', s).strip()
               return s
 
-          seen = set()
+          # كل الإجابات المقبولة المخزنة لكل سؤال بعد التطبيع
+          seen_answers = set()
           cleaned = []
           removed = []
 
           for q in data:
               acc = q.get("acceptedAnswers") or []
-              key = norm(acc[0] if acc else q.get("mapQuery"))
-              if key in seen:
-                  removed.append((q.get("id"), q.get("mapQuery"), acc[0] if acc else ""))
+              keys = {norm(a) for a in acc if str(a).strip()}
+              # إذا أي إجابة مقبولة تطابق إجابة سؤال محفوظ سابقاً = مكرر
+              if keys & seen_answers:
+                  removed.append((q.get("id"), q.get("mapQuery")))
                   continue
-              seen.add(key)
+              seen_answers |= keys
               cleaned.append(q)
 
           print(f"Removed duplicates: {len(removed)}")
@@ -71,8 +73,8 @@ jobs:
           added = 0
 
           for iso, ar_name, accepted, diff, options in missing:
-              key = norm(accepted[0])
-              if key in seen:
+              keys = {norm(a) for a in accepted if str(a).strip()}
+              if keys & seen_answers:
                   continue
               while f"g_map_{next_num:03d}" in existing_ids:
                   next_num += 1
@@ -92,7 +94,7 @@ jobs:
                   "correctIndex": 0,
                   "acceptedAnswers": accepted,
               })
-              seen.add(key)
+              seen_answers |= keys
               added += 1
 
           p.write_text(json.dumps(cleaned, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -106,7 +108,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add question_bank/maps.json
           if [ -n "$(git status --porcelain)" ]; then
-            git commit -m "Deduplicate maps.json and add remaining countries"
+            git commit -m "Deduplicate maps.json (v2) and add remaining countries"
             git push origin HEAD:main
           else
             echo "No changes."
