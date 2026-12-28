@@ -13338,7 +13338,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "KP",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_191.png",
     "options": [
       "كوريا الشمالية",
       "كوريا الجنوبية",
