@@ -1520,7 +1520,7 @@
     "correctIndex": 0,
     "acceptedAnswers": [
       "كوريا الجنوبية",
-      "كوريا",
+      "كورياالجنوبية",
       "South Korea"
     ]
   },
@@ -3977,5 +3977,17 @@
       "توغو",
       "Togo"
     ]
-  }
-]
+  }, 
+  {
+  "id": "g_map_191",
+  "category": "geography",
+  "subCategory": "maps",
+  "difficulty": "medium",
+  "question": "ما هذه الدولة الظاهرة بالخريطة",
+  "mapQuery": "KP",
+  "imageUrl": "",
+  "options": ["كوريا الشمالية", "كوريا الجنوبية", "الصين", "اليابان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كوريا الشمالية", "كوريا الشماليه", "North Korea"]
+}
+] 
