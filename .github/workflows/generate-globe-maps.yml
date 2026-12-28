@@ -117,14 +117,15 @@ jobs:
               lon_span = abs(maxx - minx)
               lat_span = abs(maxy - miny)
               max_span = max(lon_span, lat_span)
-              area_deg2 = main_poly.area
+
+              approx_km2 = main_poly.area * 111.32 * 110.57 * max(0.2, math.cos(math.radians(abs(lat))))
 
               fig = plt.figure(figsize=(6, 6), dpi=110)
               proj = ccrs.Orthographic(central_longitude=lon, central_latitude=lat)
               ax = fig.add_subplot(1, 1, 1, projection=proj)
 
               use_global = max_span > 80
-              is_small = area_deg2 < 12.0
+              is_small = approx_km2 < 6000
 
               if use_global:
                   ax.set_global()
@@ -147,7 +148,6 @@ jobs:
               ax.add_feature(cfeature.BORDERS, edgecolor="#aaaaaa", linewidth=0.3, zorder=1.5)
               ax.gridlines(color="white", alpha=0.35, linestyle="--", linewidth=0.5, zorder=0.5)
 
-              # تلوين الدولة بالأحمر بدون أي نقطة في المركز
               ax.add_geometries(
                   [geom],
                   crs=ccrs.PlateCarree(),
@@ -170,7 +170,6 @@ jobs:
                   x0, x1 = cx - half_lon, cx + half_lon
                   y0, y1 = cy - half_lat, cy + half_lat
 
-                  # مربع أصفر على الخريطة يحدد منطقة العدسة
                   ax.plot(
                       [x0, x1, x1, x0, x0],
                       [y0, y0, y1, y1, y0],
@@ -180,7 +179,6 @@ jobs:
                       zorder=4,
                   )
 
-                  # العدسة المكبرة
                   axins = fig.add_axes([0.62, 0.02, 0.36, 0.36])
                   axins.set_facecolor("#cce4f7")
                   axins.set_xlim(x0, x1)
@@ -229,7 +227,7 @@ jobs:
               raw_url = f"https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/{qid}.png"
               q["imageUrl"] = raw_url
               updated += 1
-              print(f"OK {qid} ({query}) global={use_global} small={is_small} area={area_deg2:.1f}")
+              print(f"OK {qid} ({query}) global={use_global} small={is_small} km2={approx_km2:.0f}")
 
           maps_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
           print(f"\n✅ Generated {updated} maps. Failed: {len(failed)}")
@@ -257,7 +255,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/maps/ question_bank/maps.json assets/questions/questions.json
           if [ -n "$(git status --porcelain)" ]; then
-            git commit -m "Regenerate globe maps: zoomed regional view, no center dot, inset for small countries"
+            git commit -m "Adjust map inset threshold: only for countries under 25k km2"
             git push origin HEAD:main
           else
             echo "No changes to commit."
