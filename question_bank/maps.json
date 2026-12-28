@@ -527,7 +527,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "NL",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_026.png",
     "options": [
       "هولندا",
       "بلجيكا",
@@ -548,7 +548,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "BE",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_027.png",
     "options": [
       "بلجيكا",
       "هولندا",
@@ -568,7 +568,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "AT",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_028.png",
     "options": [
       "النمسا",
       "سويسرا",
@@ -588,7 +588,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "DK",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_029.png",
     "options": [
       "الدنمارك",
       "السويد",
@@ -609,7 +609,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "FI",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_030.png",
     "options": [
       "فنلندا",
       "السويد",
@@ -630,7 +630,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "PL",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_031.png",
     "options": [
       "بولندا",
       "ألمانيا",
@@ -650,7 +650,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "UA",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_032.png",
     "options": [
       "أوكرانيا",
       "روسيا",
@@ -671,7 +671,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "RO",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_033.png",
     "options": [
       "رومانيا",
       "المجر",
@@ -691,7 +691,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "CZ",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_034.png",
     "options": [
       "التشيك",
       "ألمانيا",
@@ -713,7 +713,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "HU",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_035.png",
     "options": [
       "المجر",
       "النمسا",
@@ -734,7 +734,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "BG",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_036.png",
     "options": [
       "بلغاريا",
       "رومانيا",
@@ -754,7 +754,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "RS",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_037.png",
     "options": [
       "صربيا",
       "كرواتيا",
@@ -774,7 +774,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "HR",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_038.png",
     "options": [
       "كرواتيا",
       "سلوفينيا",
@@ -794,7 +794,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "SK",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_039.png",
     "options": [
       "سلوفاكيا",
       "التشيك",
@@ -814,7 +814,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "IE",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_040.png",
     "options": [
       "أيرلندا",
       "المملكة المتحدة",
@@ -835,7 +835,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "IS",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_041.png",
     "options": [
       "آيسلندا",
       "النرويج",
@@ -856,7 +856,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "MA",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_042.png",
     "options": [
       "المغرب",
       "الجزائر",
@@ -876,7 +876,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "DZ",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_043.png",
     "options": [
       "الجزائر",
       "ليبيا",
@@ -896,7 +896,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "TN",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_044.png",
     "options": [
       "تونس",
       "الجزائر",
@@ -916,7 +916,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "LY",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_045.png",
     "options": [
       "ليبيا",
       "مصر",
@@ -936,7 +936,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "SD",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_046.png",
     "options": [
       "السودان",
       "مصر",
@@ -956,7 +956,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "ET",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_047.png",
     "options": [
       "إثيوبيا",
       "كينيا",
@@ -977,7 +977,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "KE",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_048.png",
     "options": [
       "كينيا",
       "تنزانيا",
@@ -997,7 +997,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "NG",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_049.png",
     "options": [
       "نيجيريا",
       "النيجر",
@@ -1017,7 +1017,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "GH",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_050.png",
     "options": [
       "غانا",
       "ساحل العاج",
@@ -1037,7 +1037,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "SN",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_051.png",
     "options": [
       "السنغال",
       "غامبيا",
@@ -1057,7 +1057,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "CI",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_052.png",
     "options": [
       "ساحل العاج",
       "غانا",
@@ -1079,7 +1079,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "CM",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_053.png",
     "options": [
       "الكاميرون",
       "نيجيريا",
@@ -1100,7 +1100,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "CD",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_054.png",
     "options": [
       "الكونغو الديمقراطية",
       "الكونغو",
@@ -1123,7 +1123,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "AO",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_055.png",
     "options": [
       "أنغولا",
       "ناميبيا",
@@ -1144,7 +1144,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "TZ",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_056.png",
     "options": [
       "تنزانيا",
       "كينيا",
@@ -1164,7 +1164,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "UG",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_057.png",
     "options": [
       "أوغندا",
       "كينيا",
@@ -1185,7 +1185,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "SO",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_058.png",
     "options": [
       "الصومال",
       "إثيوبيا",
@@ -1205,7 +1205,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "MZ",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_059.png",
     "options": [
       "موزمبيق",
       "مدغشقر",
@@ -1225,7 +1225,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "ZW",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_060.png",
     "options": [
       "زيمبابوي",
       "زامبيا",
@@ -1245,7 +1245,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "ZM",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_061.png",
     "options": [
       "زامبيا",
       "زيمبابوي",
@@ -1265,7 +1265,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "BW",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_062.png",
     "options": [
       "بوتسوانا",
       "ناميبيا",
@@ -1285,7 +1285,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "NA",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_063.png",
     "options": [
       "ناميبيا",
       "بوتسوانا",
@@ -1305,7 +1305,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "MG",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_064.png",
     "options": [
       "مدغشقر",
       "موزمبيق",
@@ -1325,7 +1325,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "PK",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_065.png",
     "options": [
       "باكستان",
       "الهند",
@@ -1345,7 +1345,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "AF",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_066.png",
     "options": [
       "أفغانستان",
       "باكستان",
@@ -1366,7 +1366,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "KZ",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_067.png",
     "options": [
       "كازاخستان",
       "روسيا",
@@ -1386,7 +1386,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "UZ",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_068.png",
     "options": [
       "أوزبكستان",
       "كازاخستان",
@@ -1407,7 +1407,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "ID",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_069.png",
     "options": [
       "إندونيسيا",
       "ماليزيا",
@@ -1428,7 +1428,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "MY",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_070.png",
     "options": [
       "ماليزيا",
       "إندونيسيا",
@@ -1448,7 +1448,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "TH",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_071.png",
     "options": [
       "تايلاند",
       "ميانمار",
@@ -1469,7 +1469,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "VN",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_072.png",
     "options": [
       "فيتنام",
       "لاوس",
@@ -1489,7 +1489,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "PH",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_073.png",
     "options": [
       "الفلبين",
       "إندونيسيا",
@@ -1510,7 +1510,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "KR",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_074.png",
     "options": [
       "كوريا الجنوبية",
       "كوريا الشمالية",
@@ -1531,7 +1531,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "MN",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_075.png",
     "options": [
       "منغوليا",
       "الصين",
@@ -1551,7 +1551,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "IQ",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_076.png",
     "options": [
       "العراق",
       "سوريا",
@@ -1571,7 +1571,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "SY",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_077.png",
     "options": [
       "سوريا",
       "العراق",
@@ -1592,7 +1592,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "JO",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_078.png",
     "options": [
       "الأردن",
       "سوريا",
@@ -1613,7 +1613,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "LB",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_079.png",
     "options": [
       "لبنان",
       "سوريا",
@@ -1633,7 +1633,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "PS",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_080.png",
     "options": [
       "فلسطين",
       "الأردن",
@@ -1653,7 +1653,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "YE",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_081.png",
     "options": [
       "اليمن",
       "السعودية",
@@ -1673,7 +1673,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "OM",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_082.png",
     "options": [
       "عمان",
       "اليمن",
@@ -1694,7 +1694,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "AE",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_083.png",
     "options": [
       "الإمارات",
       "عمان",
@@ -1717,7 +1717,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "QA",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_084.png",
     "options": [
       "قطر",
       "البحرين",
@@ -1737,7 +1737,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "BH",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_085.png",
     "options": [
       "البحرين",
       "قطر",
@@ -1757,7 +1757,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "KW",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_086.png",
     "options": [
       "الكويت",
       "العراق",
@@ -1777,7 +1777,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "CY",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_087.png",
     "options": [
       "قبرص",
       "اليونان",
@@ -1797,7 +1797,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "GE",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_088.png",
     "options": [
       "جورجيا",
       "أرمينيا",
@@ -1817,7 +1817,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "AM",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_089.png",
     "options": [
       "أرمينيا",
       "جورجيا",
@@ -1838,7 +1838,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "AZ",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_090.png",
     "options": [
       "أذربيجان",
       "أرمينيا",
@@ -1859,7 +1859,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "KG",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_091.png",
     "options": [
       "قيرغيزستان",
       "كازاخستان",
@@ -1880,7 +1880,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "TJ",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_092.png",
     "options": [
       "طاجيكستان",
       "أفغانستان",
@@ -1900,7 +1900,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "TM",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_093.png",
     "options": [
       "تركمانستان",
       "أوزبكستان",
@@ -1920,7 +1920,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "NP",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_094.png",
     "options": [
       "نيبال",
       "الهند",
@@ -1940,7 +1940,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "BD",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_095.png",
     "options": [
       "بنغلاديش",
       "الهند",
@@ -1961,7 +1961,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "LK",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_096.png",
     "options": [
       "سريلانكا",
       "الهند",
@@ -1982,7 +1982,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "MM",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_097.png",
     "options": [
       "ميانمار",
       "تايلاند",
@@ -2004,7 +2004,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "KH",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_098.png",
     "options": [
       "كمبوديا",
       "تايلاند",
@@ -2024,7 +2024,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "LA",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_099.png",
     "options": [
       "لاوس",
       "فيتنام",
@@ -2044,7 +2044,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "SG",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_100.png",
     "options": [
       "سنغافورة",
       "ماليزيا",
@@ -2065,7 +2065,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "NZ",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_101.png",
     "options": [
       "نيوزيلندا",
       "أستراليا",
@@ -2086,7 +2086,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "PG",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_102.png",
     "options": [
       "بابوا غينيا الجديدة",
       "إندونيسيا",
@@ -2106,7 +2106,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "FJ",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_103.png",
     "options": [
       "فيجي",
       "تونغا",
@@ -2126,7 +2126,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "SB",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_104.png",
     "options": [
       "جزر سليمان",
       "فانواتو",
@@ -2146,7 +2146,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "VU",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_105.png",
     "options": [
       "فانواتو",
       "فيجي",
@@ -2166,7 +2166,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "WS",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_106.png",
     "options": [
       "ساموا",
       "تونغا",
@@ -2186,7 +2186,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "TO",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_107.png",
     "options": [
       "تونغا",
       "ساموا",
@@ -2207,7 +2207,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "KI",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_108.png",
     "options": [
       "كيريباتي",
       "ناورو",
@@ -2228,7 +2228,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "TV",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_109.png",
     "options": [
       "توفالو",
       "كيريباتي",
@@ -2248,7 +2248,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "NR",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_110.png",
     "options": [
       "ناورو",
       "بالاو",
@@ -2268,7 +2268,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "PW",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_111.png",
     "options": [
       "بالاو",
       "ميكرونيزيا",
@@ -2288,7 +2288,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "MH",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_112.png",
     "options": [
       "جزر مارشال",
       "ميكرونيزيا",
@@ -2308,7 +2308,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "FM",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_113.png",
     "options": [
       "ميكرونيزيا",
       "جزر مارشال",
@@ -2329,7 +2329,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "BN",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_114.png",
     "options": [
       "بروناي",
       "ماليزيا",
@@ -2349,7 +2349,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "TL",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_115.png",
     "options": [
       "تيمور الشرقية",
       "إندونيسيا",
@@ -2371,7 +2371,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "MV",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_116.png",
     "options": [
       "المالديف",
       "سريلانكا",
@@ -2393,7 +2393,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "BT",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_117.png",
     "options": [
       "بوتان",
       "نيبال",
@@ -2413,7 +2413,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "CU",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_118.png",
     "options": [
       "كوبا",
       "هايتي",
@@ -2433,7 +2433,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "DO",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_119.png",
     "options": [
       "جمهورية الدومينيكان",
       "هايتي",
@@ -2454,7 +2454,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "HT",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_120.png",
     "options": [
       "هايتي",
       "جمهورية الدومينيكان",
@@ -2474,7 +2474,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "JM",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_121.png",
     "options": [
       "جامايكا",
       "كوبا",
@@ -2494,7 +2494,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "BS",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_122.png",
     "options": [
       "الباهاما",
       "كوبا",
@@ -2515,7 +2515,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "TT",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_123.png",
     "options": [
       "ترينيداد وتوباغو",
       "باربادوس",
@@ -2536,7 +2536,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "BB",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_124.png",
     "options": [
       "باربادوس",
       "سانت لوسيا",
@@ -2556,7 +2556,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "LC",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_125.png",
     "options": [
       "سانت لوسيا",
       "باربادوس",
@@ -2576,7 +2576,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "CL",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_126.png",
     "options": [
       "تشيلي",
       "الأرجنتين",
@@ -2596,7 +2596,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "PE",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_127.png",
     "options": [
       "بيرو",
       "الإكوادور",
@@ -2617,7 +2617,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "CO",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_128.png",
     "options": [
       "كولومبيا",
       "فنزويلا",
@@ -2637,7 +2637,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "VE",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_129.png",
     "options": [
       "فنزويلا",
       "كولومبيا",
@@ -2657,7 +2657,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "EC",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_130.png",
     "options": [
       "الإكوادور",
       "بيرو",
@@ -2678,7 +2678,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "BO",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_131.png",
     "options": [
       "بوليفيا",
       "بيرو",
@@ -2698,7 +2698,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "PY",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_132.png",
     "options": [
       "باراغواي",
       "بوليفيا",
@@ -2718,7 +2718,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "UY",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_133.png",
     "options": [
       "الأوروغواي",
       "الأرجنتين",
@@ -2739,7 +2739,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "GT",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_134.png",
     "options": [
       "غواتيمالا",
       "المكسيك",
@@ -2759,7 +2759,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "BZ",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_135.png",
     "options": [
       "بليز",
       "غواتيمالا",
@@ -2779,7 +2779,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "HN",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_136.png",
     "options": [
       "هندوراس",
       "غواتيمالا",
@@ -2799,7 +2799,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "SV",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_137.png",
     "options": [
       "السلفادور",
       "غواتيمالا",
@@ -2820,7 +2820,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "NI",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_138.png",
     "options": [
       "نيكاراغوا",
       "هندوراس",
@@ -2840,7 +2840,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "CR",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_139.png",
     "options": [
       "كوستاريكا",
       "نيكاراغوا",
@@ -2860,7 +2860,7 @@
     "difficulty": "easy",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "PA",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_140.png",
     "options": [
       "بنما",
       "كوستاريكا",
@@ -2881,7 +2881,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "DM",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_141.png",
     "options": [
       "دومينيكا",
       "سانت لوسيا",
@@ -2901,7 +2901,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "GD",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_142.png",
     "options": [
       "غرينادا",
       "سانت فينسنت",
@@ -2922,7 +2922,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "VC",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_143.png",
     "options": [
       "سانت فينسنت والغرينادين",
       "سانت لوسيا",
@@ -2943,7 +2943,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "KN",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_144.png",
     "options": [
       "سانت كيتس ونيفيس",
       "أنتيغوا وبربودا",
@@ -2963,7 +2963,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "AG",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_145.png",
     "options": [
       "أنتيغوا وبربودا",
       "سانت كيتس ونيفيس",
@@ -2984,7 +2984,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "SR",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_146.png",
     "options": [
       "سورينام",
       "غيانا",
@@ -3004,7 +3004,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "GY",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_147.png",
     "options": [
       "غيانا",
       "سورينام",
@@ -3024,7 +3024,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "LT",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_148.png",
     "options": [
       "ليتوانيا",
       "لاتفيا",
@@ -3044,7 +3044,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "LV",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_149.png",
     "options": [
       "لاتفيا",
       "ليتوانيا",
@@ -3064,7 +3064,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "EE",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_150.png",
     "options": [
       "إستونيا",
       "لاتفيا",
@@ -3085,7 +3085,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "XK",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_151.png",
     "options": [
       "كوسوفو",
       "ألبانيا",
@@ -3105,7 +3105,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "BA",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_152.png",
     "options": [
       "البوسنة والهرسك",
       "كرواتيا",
@@ -3126,7 +3126,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "ME",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_153.png",
     "options": [
       "الجبل الأسود",
       "صربيا",
@@ -3147,7 +3147,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "MK",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_154.png",
     "options": [
       "مقدونيا الشمالية",
       "ألبانيا",
@@ -3168,7 +3168,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "SI",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_155.png",
     "options": [
       "سلوفينيا",
       "كرواتيا",
@@ -3188,7 +3188,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "AL",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_156.png",
     "options": [
       "ألبانيا",
       "اليونان",
@@ -3209,7 +3209,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "MD",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_157.png",
     "options": [
       "مولدوفا",
       "رومانيا",
@@ -3229,7 +3229,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "BY",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_158.png",
     "options": [
       "بيلاروسيا",
       "روسيا",
@@ -3250,7 +3250,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "LU",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_159.png",
     "options": [
       "لوكسمبورغ",
       "بلجيكا",
@@ -3271,7 +3271,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "MT",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_160.png",
     "options": [
       "مالطا",
       "قبرص",
@@ -3291,7 +3291,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "AD",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_161.png",
     "options": [
       "أندورا",
       "إسبانيا",
@@ -3312,7 +3312,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "LI",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_162.png",
     "options": [
       "ليختنشتاين",
       "سويسرا",
@@ -3333,7 +3333,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "MC",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_163.png",
     "options": [
       "موناكو",
       "فرنسا",
@@ -3353,7 +3353,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "SM",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_164.png",
     "options": [
       "سان مارينو",
       "إيطاليا",
@@ -3373,7 +3373,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "VA",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_165.png",
     "options": [
       "الفاتيكان",
       "إيطاليا",
@@ -3395,7 +3395,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "SS",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_166.png",
     "options": [
       "جنوب السودان",
       "السودان",
@@ -3415,7 +3415,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "RW",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_167.png",
     "options": [
       "رواندا",
       "بوروندي",
@@ -3435,7 +3435,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "BI",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_168.png",
     "options": [
       "بوروندي",
       "رواندا",
@@ -3455,7 +3455,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "MW",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_169.png",
     "options": [
       "مالاوي",
       "زامبيا",
@@ -3476,7 +3476,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "SZ",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_170.png",
     "options": [
       "إسواتيني",
       "ليسوتو",
@@ -3499,7 +3499,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "LS",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_171.png",
     "options": [
       "ليسوتو",
       "جنوب أفريقيا",
@@ -3519,7 +3519,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "CG",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_172.png",
     "options": [
       "الكونغو",
       "الكونغو الديمقراطية",
@@ -3541,7 +3541,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "CF",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_173.png",
     "options": [
       "جمهورية أفريقيا الوسطى",
       "تشاد",
@@ -3562,7 +3562,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "TD",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_174.png",
     "options": [
       "تشاد",
       "النيجر",
@@ -3582,7 +3582,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "GA",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_175.png",
     "options": [
       "الغابون",
       "الكونغو",
@@ -3603,7 +3603,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "LI",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_181.png",
     "options": [
       "ليختنشتاين",
       "سويسرا",
@@ -3623,7 +3623,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "LU",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_182.png",
     "options": [
       "لوكسمبورغ",
       "بلجيكا",
@@ -3643,7 +3643,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "KP",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_191.png",
     "options": [
       "كوريا الشمالية",
       "كوريا الجنوبية",
@@ -3664,7 +3664,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "BF",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_192.png",
     "options": [
       "بوركينا فاسو",
       "مالي",
@@ -3684,7 +3684,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "BJ",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_194.png",
     "options": [
       "بنين",
       "توغو",
@@ -3704,7 +3704,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "CV",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_195.png",
     "options": [
       "الرأس الأخضر",
       "السنغال",
@@ -3726,7 +3726,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "KM",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_198.png",
     "options": [
       "جزر القمر",
       "مدغشقر",
@@ -3746,7 +3746,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "CG",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_199.png",
     "options": [
       "جمهورية الكونغو",
       "الكونغو الديمقراطية",
@@ -3769,7 +3769,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "GQ",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_200.png",
     "options": [
       "غينيا الاستوائية",
       "الغابون",
@@ -3789,7 +3789,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "DJ",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_176.png",
     "options": [
       "جيبوتي",
       "الصومال",
@@ -3809,7 +3809,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "ER",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_177.png",
     "options": [
       "إريتريا",
       "إثيوبيا",
@@ -3829,7 +3829,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "GM",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_178.png",
     "options": [
       "غامبيا",
       "السنغال",
@@ -3849,7 +3849,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "GN",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_179.png",
     "options": [
       "غينيا",
       "مالي",
@@ -3869,7 +3869,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "GW",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_180.png",
     "options": [
       "غينيا بيساو",
       "غينيا",
@@ -3889,7 +3889,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "LR",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_183.png",
     "options": [
       "ليبيريا",
       "سيراليون",
@@ -3909,7 +3909,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "ML",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_184.png",
     "options": [
       "مالي",
       "الجزائر",
@@ -3929,7 +3929,7 @@
     "difficulty": "medium",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "MR",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_185.png",
     "options": [
       "موريتانيا",
       "مالي",
@@ -3949,7 +3949,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "MU",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_186.png",
     "options": [
       "موريشيوس",
       "مدغشقر",
@@ -3969,7 +3969,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "NE",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_187.png",
     "options": [
       "النيجر",
       "مالي",
@@ -3989,7 +3989,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "ST",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_188.png",
     "options": [
       "ساو تومي وبرينسيبي",
       "غينيا الاستوائية",
@@ -4009,7 +4009,7 @@
     "difficulty": "impossible",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "SC",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_189.png",
     "options": [
       "سيشل",
       "موريشيوس",
@@ -4029,7 +4029,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "SL",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_190.png",
     "options": [
       "سيراليون",
       "ليبيريا",
@@ -4049,7 +4049,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "TG",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_193.png",
     "options": [
       "توغو",
       "غانا",
