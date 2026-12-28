@@ -1,0 +1,113 @@
+name: Finalize Maps Question Bank
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Deduplicate maps.json and add missing countries
+        run: |
+          python3 - << 'EOF'
+          import json, re
+          from pathlib import Path
+
+          p = Path("question_bank/maps.json")
+          data = json.loads(p.read_text(encoding="utf-8").lstrip("\ufeff"))
+
+          def norm(s):
+              s = str(s or "").strip().lower()
+              s = re.sub(r'[أإآٱ]', 'ا', s)
+              s = s.replace('ة', 'ه').replace('ى', 'ي')
+              s = re.sub(r'\s+', ' ', s).strip()
+              return s
+
+          seen = set()
+          cleaned = []
+          removed = []
+
+          for q in data:
+              acc = q.get("acceptedAnswers") or []
+              key = norm(acc[0] if acc else q.get("mapQuery"))
+              if key in seen:
+                  removed.append((q.get("id"), q.get("mapQuery"), acc[0] if acc else ""))
+                  continue
+              seen.add(key)
+              cleaned.append(q)
+
+          print(f"Removed duplicates: {len(removed)}")
+          for r in removed:
+              print("  -", r)
+
+          missing = [
+            ("DJ","جيبوتي",["جيبوتي","Djibouti"],"hard",["جيبوتي","الصومال","إثيوبيا","إريتريا"]),
+            ("ER","إريتريا",["إريتريا","Eritrea"],"hard",["إريتريا","إثيوبيا","جيبوتي","السودان"]),
+            ("GM","غامبيا",["غامبيا","Gambia"],"hard",["غامبيا","السنغال","غينيا بيساو","غينيا"]),
+            ("GN","غينيا",["غينيا","Guinea"],"hard",["غينيا","مالي","السنغال","سيراليون"]),
+            ("GW","غينيا بيساو",["غينيا بيساو","Guinea-Bissau"],"impossible",["غينيا بيساو","غينيا","السنغال","غامبيا"]),
+            ("LR","ليبيريا",["ليبيريا","Liberia"],"hard",["ليبيريا","سيراليون","غينيا","ساحل العاج"]),
+            ("ML","مالي",["مالي","Mali"],"medium",["مالي","الجزائر","النيجر","موريتانيا"]),
+            ("MR","موريتانيا",["موريتانيا","Mauritania"],"medium",["موريتانيا","مالي","السنغال","الجزائر"]),
+            ("MU","موريشيوس",["موريشيوس","Mauritius"],"impossible",["موريشيوس","مدغشقر","سيشل","جزر القمر"]),
+            ("NE","النيجر",["النيجر","Niger"],"hard",["النيجر","مالي","تشاد","نيجيريا"]),
+            ("ST","ساو تومي وبرينسيبي",["ساو تومي وبرينسيبي","Sao Tome and Principe"],"impossible",["ساو تومي وبرينسيبي","غينيا الاستوائية","الغابون","الرأس الأخضر"]),
+            ("SC","سيشل",["سيشل","Seychelles"],"impossible",["سيشل","موريشيوس","جزر القمر","مدغشقر"]),
+            ("SL","سيراليون",["سيراليون","Sierra Leone"],"hard",["سيراليون","ليبيريا","غينيا","ساحل العاج"]),
+            ("TG","توغو",["توغو","Togo"],"hard",["توغو","غانا","بنين","بوركينا فاسو"]),
+          ]
+
+          existing_ids = {q.get("id") for q in cleaned}
+          next_num = 1
+          added = 0
+
+          for iso, ar_name, accepted, diff, options in missing:
+              key = norm(accepted[0])
+              if key in seen:
+                  continue
+              while f"g_map_{next_num:03d}" in existing_ids:
+                  next_num += 1
+              nid = f"g_map_{next_num:03d}"
+              existing_ids.add(nid)
+              next_num += 1
+
+              cleaned.append({
+                  "id": nid,
+                  "category": "geography",
+                  "subCategory": "maps",
+                  "difficulty": diff,
+                  "question": "ما هذه الدولة الظاهرة بالخريطة",
+                  "mapQuery": iso,
+                  "imageUrl": "",
+                  "options": options,
+                  "correctIndex": 0,
+                  "acceptedAnswers": accepted,
+              })
+              seen.add(key)
+              added += 1
+
+          p.write_text(json.dumps(cleaned, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(f"Added missing: {added}")
+          print(f"Total unique maps: {len(cleaned)}")
+          EOF
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add question_bank/maps.json
+          if [ -n "$(git status --porcelain)" ]; then
+            git commit -m "Deduplicate maps.json and add remaining countries"
+            git push origin HEAD:main
+          else
+            echo "No changes."
+          fi
