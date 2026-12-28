@@ -4005,8 +4005,8 @@
     "subCategory": "maps",
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
-    "mapQuery": "",
-    "imageUrl": "TW",
+    "mapQuery": "TW",
+    "imageUrl": "",
     "options": [
       "تايوان",
       "كوريا الجنوبية",
