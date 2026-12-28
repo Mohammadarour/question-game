@@ -1,0 +1,1002 @@
+[ 
+{
+  "id": "g_gen_001",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هو أكبر محيط في العالم؟",
+  "options": ["المحيط الهادئ", "المحيط الأطلسي", "المحيط الهندي", "المحيط المتجمد الشمالي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["المحيط الهادئ", "الهادئ", "Pacific"]
+},
+{
+  "id": "g_gen_002",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هي أكبر صحراء باردة في العالم؟",
+  "options": ["أنتاركتيكا", "الصحراء الكبرى", "صحراء غوبي", "صحراء كالاهاري"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أنتاركتيكا", "انتاركتيكا", "Antarctica"]
+},
+{
+  "id": "g_gen_003",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هي أعلى قمة في جبال الألب؟",
+  "options": ["مونت بلانك", "إفرست", "كليمنجارو", "كوسيوسكو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["مونت بلانك", "Mont Blanc"]
+},
+{
+  "id": "g_gen_004",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هو النهر الرئيسي الذي يمر في البرازيل؟",
+  "options": ["الأمازون", "النيل", "المسيسيبي", "اليانغتسي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الأمازون", "الامازون", "Amazon"]
+},
+{
+  "id": "g_gen_005",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هو أكبر خليج في العالم؟",
+  "options": ["خليج المكسيك", "خليج البنغال", "الخليج العربي", "خليج غينيا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["خليج المكسيك", "Gulf of Mexico"]
+},
+{
+  "id": "g_gen_006",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هي أكبر جزيرة في البحر الأبيض المتوسط؟",
+  "options": ["صقلية", "قبرص", "كريت", "سردينيا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["صقلية", "صقليه", "Sicily"]
+},
+{
+  "id": "g_gen_007",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هو البحر الذي يفصل بين تركيا وروسيا؟",
+  "options": ["البحر الأسود", "البحر الأحمر", "بحر قزوين", "بحر البلطيق"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["البحر الأسود", "الاسود", "Black Sea"]
+},
+{
+  "id": "g_gen_008",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هي أكبر بحيرة عذبة في العالم من حيث المساحة؟",
+  "options": ["بحيرة سوبيريور", "بحيرة فيكتوريا", "بحيرة بايكال", "بحيرة ميشيغان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سوبيريور", "بحيرة سوبيريور", "Lake Superior"]
+},
+{
+  "id": "g_gen_009",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هو أطول نهر في أوروبا؟",
+  "options": ["الفولغا", "الدانوب", "الراين", "السين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الفولغا", "فولغا", "Volga"]
+},
+{
+  "id": "g_gen_010",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هي أكبر شبه جزيرة في العالم؟",
+  "options": ["شبه الجزيرة العربية", "شبه جزيرة إسكندنافيا", "شبه جزيرة كيبيك", "شبه جزيرة يوكاتان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["شبه الجزيرة العربية", "الجزيرة العربية", "Arabian Peninsula"]
+},
+{
+  "id": "g_gen_011",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هي أعلى قمة جبلية في أمريكا الجنوبية؟",
+  "options": ["أكونكاغوا", "إفرست", "كليمنجارو", "مونت بلانك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أكونكاغوا", "اكونكاغوا", "Aconcagua"]
+},
+{
+  "id": "g_gen_012",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هي أكبر دولة جزرية في العالم؟",
+  "options": ["إندونيسيا", "اليابان", "الفلبين", "مدغشقر"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["إندونيسيا", "اندونيسيا", "Indonesia"]
+},
+{
+  "id": "g_gen_013",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هو المضيق الذي يفصل بين آسيا وأمريكا الشمالية؟",
+  "options": ["مضيق بيرينغ", "مضيق جبل طارق", "مضيق هرمز", "مضيق باب المندب"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بيرينغ", "مضيق بيرينغ", "Bering Strait"]
+},
+{
+  "id": "g_gen_014",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هي أكبر بحيرة في قارة أفريقيا؟",
+  "options": ["بحيرة فيكتوريا", "بحيرة تشاد", "بحيرة تنجانيقا", "بحيرة ملاوي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["فيكتوريا", "بحيرة فيكتوريا", "Lake Victoria"]
+},
+{
+  "id": "g_gen_015",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هو النهر الذي يمر بمدينة باريس؟",
+  "options": ["السين", "اللوار", "الراين", "التيمز"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["السين", "Seine"]
+},
+{
+  "id": "g_gen_016",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هي أكبر جزيرة في المحيط الهندي؟",
+  "options": ["مدغشقر", "سريلانكا", "موريشيوس", "جزر المالديف"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["مدغشقر", "Madagascar"]
+},
+{
+  "id": "g_gen_017",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هي أعمق بحيرة في العالم؟",
+  "options": ["بحيرة بايكال", "بحيرة فيكتوريا", "بحيرة سوبيريور", "البحر الميت"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بايكال", "بحيرة بايكال", "Lake Baikal"]
+},
+{
+  "id": "g_gen_018",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هو النهر الأكثر تصريفاً للمياه في العالم؟",
+  "options": ["الأمازون", "النيل", "المسيسيبي", "اليانغتسي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الأمازون", "الامازون", "Amazon"]
+},
+{
+  "id": "g_gen_019",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هو المضيق الذي يربط البحر الأحمر بالمحيط الهندي؟",
+  "options": ["باب المندب", "هرمز", "جبل طارق", "البوسفور"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["باب المندب", "Bab-el-Mandeb", "Bab el Mandeb"]
+},
+{
+  "id": "g_gen_020",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هي أكبر شبه جزيرة في أوروبا؟",
+  "options": ["إسكندنافيا", "البلقان", "إيبيريا", "إيطاليا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["إسكندنافيا", "اسكندنافيا", "Scandinavia"]
+},
+{
+  "id": "g_gen_021",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هو أعلى جبل في أستراليا؟",
+  "options": ["جبل كوسيوسكو", "جبل أولورو", "مونت بلانك", "جبل إفرست"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كوسيوسكو", "Kosciuszko"]
+},
+{
+  "id": "g_gen_022",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هي أكبر جزيرة في كندا؟",
+  "options": ["جزيرة بافين", "جزيرة فانكوفر", "جزيرة نيوفاوندلاند", "جزيرة إليسمير"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بافين", "جزيرة بافين", "Baffin Island"]
+},
+{
+  "id": "g_gen_023",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هو النهر الذي يمر بمدينة روما؟",
+  "options": ["التيبر", "السين", "الدانوب", "الرون"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["التيبر", "نهر التيبر", "Tiber"]
+},
+{
+  "id": "g_gen_024",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هي أكبر دولة في أمريكا الوسطى من حيث المساحة؟",
+  "options": ["نيكاراغوا", "غواتيمالا", "هندوراس", "كوستاريكا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["نيكاراغوا", "Nicaragua"]
+},
+{
+  "id": "g_gen_025",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "impossible",
+  "question": "ما هو أعمق خندق في المحيط الأطلسي؟",
+  "options": ["خندق بورتوريكو", "خندق ماريانا", "خندق تونغا", "خندق جاوة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بورتوريكو", "خندق بورتوريكو", "Puerto Rico Trench"]
+}, 
+{
+  "id": "g_gen_026",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "في أي قارة تقع دولة مصر؟",
+  "options": ["أفريقيا", "آسيا", "أوروبا", "أمريكا الجنوبية"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["افريقيا", "أفريقيا", "Africa"]
+},
+{
+  "id": "g_gen_027",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هو المحيط الواقع بين أفريقيا وأستراليا؟",
+  "options": ["المحيط الهندي", "المحيط الهادئ", "المحيط الأطلسي", "المحيط المتجمد الجنوبي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["المحيط الهندي", "الهندي", "Indian Ocean"]
+},
+{
+  "id": "g_gen_028",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هو البحر الذي يفصل بين قارتي أوروبا وأفريقيا؟",
+  "options": ["البحر الأبيض المتوسط", "البحر الأحمر", "البحر الأسود", "بحر البلطيق"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["البحر الأبيض المتوسط", "الابيض المتوسط", "المتوسط", "Mediterranean Sea"]
+},
+{
+  "id": "g_gen_029",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هي الدولة الأكثر سكاناً في العالم حالياً؟",
+  "options": ["الهند", "الصين", "الولايات المتحدة", "إندونيسيا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الهند", "India"]
+},
+{
+  "id": "g_gen_030",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هي أكبر بحيرة مالحة في العالم؟",
+  "options": ["بحر قزوين", "البحر الميت", "بحيرة فيكتوريا", "البحر الأحمر"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بحر قزوين", "قزوين", "Caspian Sea"]
+},
+{
+  "id": "g_gen_031",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هي القارة المعروفة باسم القارة السمراء؟",
+  "options": ["أفريقيا", "آسيا", "أوروبا", "أستراليا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["افريقيا", "أفريقيا", "Africa"]
+},
+{
+  "id": "g_gen_032",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "في أي قارة تقع صحراء أتاكاما؟",
+  "options": ["أمريكا الجنوبية", "أمريكا الشمالية", "أفريقيا", "أستراليا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["امريكا الجنوبية", "أمريكا الجنوبية", "South America"]
+},
+{
+  "id": "g_gen_033",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هو المضيق الذي يفصل بين المغرب وإسبانيا؟",
+  "options": ["مضيق جبل طارق", "مضيق هرمز", "مضيق باب المندب", "مضيق البوسفور"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جبل طارق", "مضيق جبل طارق", "Gibraltar"]
+},
+{
+  "id": "g_gen_034",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هي أكبر دولة أوروبية بالكامل من حيث المساحة؟",
+  "options": ["أوكرانيا", "فرنسا", "إسبانيا", "ألمانيا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أوكرانيا", "اوكرانيا", "Ukraine"]
+},
+{
+  "id": "g_gen_035",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هو النهر الذي ينبع من بحيرة فيكتوريا ويصب في البحر المتوسط؟",
+  "options": ["نهر النيل", "نهر الكونغو", "نهر النيجر", "نهر الزمبيزي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["النيل", "نهر النيل", "Nile"]
+},
+{
+  "id": "g_gen_036",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هي أعلى قمة جبلية في قارة أوروبا؟",
+  "options": ["جبل إلبروس", "مونت بلانك", "إفرست", "كليمنجارو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["البروس", "إلبروس", "Elbrus"]
+},
+{
+  "id": "g_gen_037",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هي أكبر صحراء في قارة آسيا؟",
+  "options": ["صحراء غوبي", "صحراء الربع الخالي", "صحراء كالاهاري", "الصحراء الكبرى"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["غوبي", "صحراء غوبي", "Gobi"]
+},
+{
+  "id": "g_gen_038",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هو البحر المغلق الواقع بين قارتي أوروبا وآسيا؟",
+  "options": ["بحر قزوين", "البحر الأحمر", "بحر العرب", "البحر الأسود"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بحر قزوين", "قزوين", "Caspian Sea"]
+},
+{
+  "id": "g_gen_039",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هي البحيرة التي تعتبر أكبر بحيرة عذبة في قارة أفريقيا؟",
+  "options": ["بحيرة فيكتوريا", "بحيرة تشاد", "بحيرة تنجانيقا", "بحيرة ملاوي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["فيكتوريا", "بحيرة فيكتوريا", "Lake Victoria"]
+},
+{
+  "id": "g_gen_040",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هو اسم الرياح الموسمية التي تهب على جنوب آسيا؟",
+  "options": ["المونسون", "التجارية", "القطبية", "الغربية"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["المونسون", "مونسون", "Monsoon"]
+},
+{
+  "id": "g_gen_041",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هو النهر الذي يشكل جزءاً كبيراً من الحدود بين الولايات المتحدة والمكسيك؟",
+  "options": ["نهر ريو غراندي", "نهر كولورادو", "نهر المسيسيبي", "نهر هدسون"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ريو غراندي", "Rio Grande"]
+},
+{
+  "id": "g_gen_042",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هي أعلى قمة جبلية في قارة أنتاركتيكا؟",
+  "options": ["فينسون ماسيف", "إفرست", "أكونكاغوا", "إلبروس"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["فينسون ماسيف", "فينسون", "Vinson Massif"]
+},
+{
+  "id": "g_gen_043",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هو أكبر مضيق في العالم من حيث كمية المياه؟",
+  "options": ["مضيق دريك", "مضيق جبل طارق", "مضيق هرمز", "مضيق بيرينغ"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["دريك", "مضيق دريك", "Drake Passage"]
+},
+{
+  "id": "g_gen_044",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هي أكبر جزيرة في منطقة البحر الكاريبي؟",
+  "options": ["كوبا", "هايتي", "جامايكا", "بورتوريكو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كوبا", "Cuba"]
+},
+{
+  "id": "g_gen_045",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هو النهر الذي ينبع من جبال الألب ويصب في البحر الأسود؟",
+  "options": ["نهر الدانوب", "نهر الراين", "نهر الفولغا", "نهر السين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الدانوب", "نهر الدانوب", "Danube"]
+},
+{
+  "id": "g_gen_046",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هي أكبر شبه جزيرة في قارة آسيا؟",
+  "options": ["شبه الجزيرة العربية", "شبه جزيرة الهند", "شبه جزيرة الأناضول", "شبه جزيرة كامتشاتكا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["شبه الجزيرة العربية", "الجزيرة العربية", "Arabian Peninsula"]
+},
+{
+  "id": "g_gen_047",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هي الدولة التي تتكون من آلاف الجزر وتقع في جنوب شرق آسيا؟",
+  "options": ["إندونيسيا", "اليابان", "الفلبين", "ماليزيا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["إندونيسيا", "اندونيسيا", "Indonesia"]
+},
+{
+  "id": "g_gen_048",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هو البحر الذي يعتبر أكبر خليج في العالم؟",
+  "options": ["خليج البنغال", "خليج المكسيك", "خليج غينيا", "الخليج العربي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["خليج البنغال", "البنغال", "Bay of Bengal"]
+},
+{
+  "id": "g_gen_049",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هي أعلى قمة جبلية في قارة أفريقيا؟",
+  "options": ["كليمنجارو", "كينيا", "توبقال", "راس داشن"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كليمنجارو", "كيليمنجارو", "Kilimanjaro"]
+},
+{
+  "id": "g_gen_050",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "impossible",
+  "question": "ما هو اسم أعلى شلال في العالم؟",
+  "options": ["شلال آنجل", "شلالات نياغرا", "شلالات فيكتوريا", "شلالات إجوازو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["انجل", "أنجل", "Angel Falls", "Kerepakupai Vená"]
+}, 
+  {
+  "id": "g_gen_051",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هي أطول سلسلة جبال في العالم؟",
+  "options": ["جبال الأنديز", "جبال الهيمالايا", "جبال روكي", "جبال الألب"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الانديز", "الأنديز", "جبال الانديز", "Andes"]
+},
+{
+  "id": "g_gen_052",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "في أي قارة تقع الصحراء الكبرى؟",
+  "options": ["أفريقيا", "آسيا", "أمريكا الجنوبية", "أستراليا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["افريقيا", "أفريقيا", "Africa"]
+},
+{
+  "id": "g_gen_053",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هو أكبر بركان نشط في قارة أوروبا؟",
+  "options": ["جبل إتنا", "جبل فيزوف", "جبل إلبروس", "جبل مونت بلانك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["اتنا", "إتنا", "جبل اتنا", "Etna", "Mount Etna"]
+},
+{
+  "id": "g_gen_054",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هو المضيق الذي يفصل بين قارتي آسيا وأوروبا في تركيا؟",
+  "options": ["مضيق البوسفور", "مضيق جبل طارق", "مضيق هرمز", "مضيق باب المندب"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["البوسفور", "مضيق البوسفور", "Bosphorus", "Istanbul Strait"]
+},
+{
+  "id": "g_gen_055",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هو المحيط الواقع حول القطب الجنوبي؟",
+  "options": ["المحيط المتجمد الجنوبي", "المحيط الهادئ", "المحيط الأطلسي", "المحيط الهندي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["المتجمد الجنوبي", "المحيط المتجمد الجنوبي", "الجنوبي", "Southern Ocean"]
+},
+{
+  "id": "g_gen_056",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هي أكبر جزيرة في العالم من حيث المساحة؟",
+  "options": ["جرينلاند", "بورنيو", "مدغشقر", "بابوا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جرينلاند", "غرينلاند", "Greenland"]
+},
+{
+  "id": "g_gen_057",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هي أكبر قارة في العالم من حيث المساحة؟",
+  "options": ["آسيا", "أفريقيا", "أوروبا", "أمريكا الشمالية"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["اسيا", "آسيا", "Asia"]
+},
+{
+  "id": "g_gen_058",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هو الخليج الذي يفصل بين شبه الجزيرة العربية وإيران؟",
+  "options": ["الخليج العربي", "خليج عدن", "خليج عمان", "خليج البنغال"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الخليج العربي", "الخليج الفارسي", "Persian Gulf", "Arabian Gulf"]
+},
+{
+  "id": "g_gen_059",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هي أكبر صحراء في قارة أمريكا الشمالية؟",
+  "options": ["صحراء سونوران", "صحراء موهافي", "صحراء غوبي", "الصحراء الكبرى"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سونوران", "صحراء سونوران", "Sonoran"]
+},
+{
+  "id": "g_gen_060",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هي أكبر بحيرة في قارة أمريكا الجنوبية؟",
+  "options": ["بحيرة تيتيكاكا", "بحيرة ماراكايبو", "بحيرة بوينس آيرس", "بحيرة نيكاراغوا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["تيتيكاكا", "بحيرة تيتيكاكا", "Titicaca"]
+},
+{
+  "id": "g_gen_061",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هو أكبر نهر في قارة أستراليا؟",
+  "options": ["نهر موراي", "نهر دارلينغ", "نهر سوان", "نهر بريسبان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["موراي", "نهر موراي", "Murray"]
+},
+{
+  "id": "g_gen_062",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هو أكبر خليج في قارة أفريقيا؟",
+  "options": ["خليج غينيا", "خليج سرت", "خليج عدن", "خليج موزمبيق"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["غينيا", "خليج غينيا", "Gulf of Guinea"]
+},
+{
+  "id": "g_gen_063",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هي أعلى قمة في جبال روكي بأمريكا الشمالية؟",
+  "options": ["جبل إلبرت", "جبل دينالي", "جبل لوغان", "جبل وود"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["البرت", "إلبرت", "جبل البرت", "Mount Elbert", "Elbert"]
+},
+{
+  "id": "g_gen_064",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هو النهر الذي يمر بمدينة لندن؟",
+  "options": ["نهر التايمز", "نهر السين", "نهر الراين", "نهر السيفيرن"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["التايمز", "التيمز", "نهر التايمز", "Thames"]
+},
+{
+  "id": "g_gen_065",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هي أدنى نقطة يابسة على سطح الأرض؟",
+  "options": ["البحر الميت", "وادي الموت", "منخفض القطارة", "بحر قزوين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["البحر الميت", "الميت", "Dead Sea"]
+},
+{
+  "id": "g_gen_066",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هو أطول نهر في قارة آسيا؟",
+  "options": ["نهر اليانغتسي", "نهر الغانج", "نهر ميكونغ", "نهر السند"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["اليانغتسي", "يانغتسي", "Yangtze"]
+},
+{
+  "id": "g_gen_067",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هي أخفض نقطة يابسة في قارة أمريكا الشمالية؟",
+  "options": ["وادي الموت", "البحر الميت", "بحيرة سوبيريور", "خليج المكسيك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["وادي الموت", "Death Valley"]
+},
+{
+  "id": "g_gen_068",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هو أطول نظام نهري في قارة أمريكا الشمالية؟",
+  "options": ["المسيسيبي-ميزوري", "نهر ريوجراندي", "نهر ماكنزي", "نهر كولورادو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["المسيسيبي", "المسيسيبي ميزوري", "Mississippi", "Mississippi-Missouri"]
+},
+{
+  "id": "g_gen_069",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هو المضيق الذي يفصل بين جزيرة تسمانيا وأستراليا؟",
+  "options": ["مضيق باس", "مضيق دريك", "مضيق كوك", "مضيق توريس"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["باس", "مضيق باس", "Bass Strait"]
+},
+{
+  "id": "g_gen_070",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هي أكبر دولة حبيسة (لا تطل على البحار) في العالم؟",
+  "options": ["كازاخستان", "منغوليا", "تشاد", "بوليفيا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كازاخستان", "Kazakhstan"]
+},
+{
+  "id": "g_gen_071",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هو النهر الأكبر في قارة أفريقيا من حيث كمية تصريف المياه؟",
+  "options": ["نهر الكونغو", "نهر النيل", "نهر النيجر", "نهر الزمبيزي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الكونغو", "نهر الكونغو", "Congo"]
+},
+{
+  "id": "g_gen_072",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "impossible",
+  "question": "ما هو اسم أعمق كهف معروف في العالم؟",
+  "options": ["كهف فيريوفكينا", "كهف كروبيرا", "كهف ماموث", "كهف سون دونغ"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["فيريوفكينا", "Veryovkina", "Veryovkina Cave"]
+},
+{
+  "id": "g_gen_073",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "impossible",
+  "question": "ما هي أعلى قمة جبلية في جزر هاواي من حيث الارتفاع عن سطح البحر؟",
+  "options": ["مونا كيا", "مونا لوا", "هاليكالا", "ماونا كيو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["مونا كيا", "Mauna Kea"]
+},
+{
+  "id": "g_gen_074",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "impossible",
+  "question": "ما هو اسم أكبر دلتا نهرية في العالم؟",
+  "options": ["دلتا الغانج-براهمابوترا", "دلتا النيل", "دلتا المسيسيبي", "دلتا الأمازون"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["دلتا الغانج", "دلتا البنغال", "الغانج براهمابوترا", "Ganges-Brahmaputra", "Ganges Delta"]
+},
+{
+  "id": "g_gen_075",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "impossible",
+  "question": "ما هو اسم أعمق بحيرة في قارة أفريقيا؟",
+  "options": ["بحيرة تنجانيقا", "بحيرة فيكتوريا", "بحيرة ملاوي", "بحيرة تشاد"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["تنجانيقا", "بحيرة تنجانيقا", "Tanganyika", "Lake Tanganyika"]
+}, 
+  {
+  "id": "g_gen_076",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هي سلسلة الجبال الرئيسية في شمال غرب أفريقيا؟",
+  "options": ["جبال الأطلس", "جبال الهيمالايا", "جبال الألب", "جبال روكي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الاطلس", "الأطلس", "جبال الاطلس", "جبال الأطلس", "Atlas"]
+},
+{
+  "id": "g_gen_077",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هي أكبر دولة في قارة أمريكا الجنوبية من حيث المساحة؟",
+  "options": ["البرازيل", "الأرجنتين", "بيرو", "كولومبيا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["البرازيل", "برازيل", "Brazil"]
+},
+{
+  "id": "g_gen_078",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هو البحر الواقع بين اليونان وتركيا؟",
+  "options": ["بحر إيجة", "البحر الأسود", "البحر الأحمر", "بحر الأدرياتيك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ايجه", "إيجة", "بحر ايجة", "بحر إيجة", "Aegean"]
+},
+{
+  "id": "g_gen_079",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هو أصغر محيط في العالم من حيث المساحة؟",
+  "options": ["المحيط المتجمد الشمالي", "المحيط الهندي", "المحيط الأطلسي", "المحيط الهادئ"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["المتجمد الشمالي", "المحيط المتجمد الشمالي", "الشمالي", "Arctic Ocean"]
+},
+{
+  "id": "g_gen_080",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هي أعلى هضبة في العالم؟",
+  "options": ["هضبة التبت", "هضبة الأناضول", "هضبة الدكن", "هضبة كولورادو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["التبت", "هضبة التبت", "Tibetan Plateau"]
+},
+{
+  "id": "g_gen_081",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "في أي دولة يقع جبل فوجي الشهير؟",
+  "options": ["اليابان", "الصين", "كوريا الجنوبية", "تايلاند"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["اليابان", "يابان", "Japan"]
+},
+{
+  "id": "g_gen_082",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هو المضيق الذي يربط الخليج العربي بخليج عمان؟",
+  "options": ["مضيق هرمز", "مضيق جبل طارق", "مضيق باب المندب", "مضيق البوسفور"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["هرمز", "مضيق هرمز", "Hormuz"]
+},
+{
+  "id": "g_gen_083",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هو البحر الواقع بين إيطاليا ودول البلقان؟",
+  "options": ["بحر الأدرياتيك", "البحر التيراني", "بحر إيجة", "البحر الأيوني"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الادرياتيك", "الأدرياتيك", "بحر الادرياتيك", "Adriatic"]
+},
+{
+  "id": "g_gen_084",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هي سلسلة الجبال التي تفصل بين قارتي أوروبا وآسيا؟",
+  "options": ["جبال الأورال", "جبال القوقاز", "جبال الأطلس", "جبال الألب"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الاورال", "الأورال", "جبال الاورال", "جبال الأورال", "Ural"]
+},
+{
+  "id": "g_gen_085",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هي القناة المائية التي تربط بين البحر الأبيض المتوسط والبحر الأحمر؟",
+  "options": ["قناة السويس", "قناة بنما", "قناة كيل", "قناة كورنث"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["السويس", "قناة السويس", "Suez"]
+},
+{
+  "id": "g_gen_086",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هو النهر الطويل الذي يمر في دول جنوب شرق آسيا مثل الصين ولاوس وفيتنام؟",
+  "options": ["نهر الميكونغ", "نهر الغانج", "نهر السند", "نهر اليانغتسي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الميكونغ", "ميكونغ", "Mekong"]
+},
+{
+  "id": "g_gen_087",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هو أعلى بركان نشط في العالم؟",
+  "options": ["أوخوس ديل سالادو", "جبل إتنا", "جبل فيزوف", "ماونا لوا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["اوخوس ديل سالادو", "أوخوس ديل سالادو", "Ojos del Salado"]
+},
+{
+  "id": "g_gen_088",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هو ثاني أكبر محيط في العالم من حيث المساحة؟",
+  "options": ["المحيط الأطلسي", "المحيط الهادئ", "المحيط الهندي", "المحيط المتجمد الشمالي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الاطلسي", "الأطلسي", "المحيط الاطلسي", "المحيط الأطلسي", "Atlantic"]
+},
+{
+  "id": "g_gen_089",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "medium",
+  "question": "ما هو الخليج الواقع بين اليمن والصومال؟",
+  "options": ["خليج عدن", "خليج عمان", "الخليج العربي", "خليج البنغال"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عدن", "خليج عدن", "Aden"]
+},
+{
+  "id": "g_gen_090",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هي الدولة الأفريقية التي تمتلك ثلاث عواصم رسمية؟",
+  "options": ["جنوب أفريقيا", "مصر", "كينيا", "نيجيريا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جنوب افريقيا", "جنوب أفريقيا", "South Africa"]
+},
+{
+  "id": "g_gen_091",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هي أخفض نقطة يابسة في قارة أفريقيا؟",
+  "options": ["بحيرة عسل", "البحر الميت", "منخفض القطارة", "بحيرة تشاد"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بحيرة عسل", "بحيره عسل", "Lake Assal"]
+},
+{
+  "id": "g_gen_092",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هي أعلى قمة جبلية في قارة أمريكا الشمالية؟",
+  "options": ["جبل دينالي", "جبل إلبرت", "جبل لوغان", "جبل روبسون"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["دينالي", "جبل دينالي", "مكيني", "Denali", "McKinley"]
+},
+{
+  "id": "g_gen_093",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هي الدولة التي تقع بالكامل داخل أراضي جنوب أفريقيا؟",
+  "options": ["ليسوتو", "إسواتيني", "بوتسوانا", "ناميبيا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ليسوتو", "Lesotho"]
+},
+{
+  "id": "g_gen_094",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هو أكبر نظام شعاب مرجانية في العالم؟",
+  "options": ["الحيد المرجاني العظيم", "حيد بليز المرجاني", "شعاب البحر الأحمر", "شعاب المالديف"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الحيد المرجاني العظيم", "الحاجز المرجاني العظيم", "Great Barrier Reef"]
+},
+{
+  "id": "g_gen_095",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هو المضيق الذي يفصل بين الجزيرتين الرئيسيتين لنيوزيلندا؟",
+  "options": ["مضيق كوك", "مضيق باس", "مضيق توريس", "مضيق دريك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كوك", "مضيق كوك", "Cook Strait"]
+},
+{
+  "id": "g_gen_096",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "hard",
+  "question": "ما هو أكبر أرخبيل في العالم من حيث عدد الجزر؟",
+  "options": ["أرخبيل الملايو", "أرخبيل اليابان", "أرخبيل المالديف", "أرخبيل هاواي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الملايو", "ارخبيل الملايو", "أرخبيل الملايو", "مالاي", "Malay Archipelago"]
+},
+{
+  "id": "g_gen_097",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "impossible",
+  "question": "ما هو أعمق خندق في المحيط الهندي؟",
+  "options": ["خندق جاوة", "خندق ماريانا", "خندق بورتوريكو", "خندق تونغا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جاوة", "خندق جاوة", "سندا", "Java Trench", "Sunda Trench"]
+},
+{
+  "id": "g_gen_098",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "impossible",
+  "question": "ما هي أكبر جزيرة نهرية في العالم؟",
+  "options": ["جزيرة ماجولي", "جزيرة إيليسمير", "جزيرة بافين", "جزيرة تسمانيا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ماجولي", "جزيرة ماجولي", "Majuli"]
+},
+{
+  "id": "g_gen_099",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "impossible",
+  "question": "ما هو أطول نظام كهوف تحت الأرض في العالم؟",
+  "options": ["كهف ماموث", "كهف فيريوفكينا", "كهف سون دونغ", "كهف كروبيرا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ماموث", "كهف ماموث", "Mammoth Cave"]
+},
+{
+  "id": "g_gen_100",
+  "category": "geography",
+  "subCategory": "general",
+  "difficulty": "impossible",
+  "question": "ما هو أكبر بركان نشط في العالم من حيث الحجم والمساحة؟",
+  "options": ["مونا لوا", "جبل إتنا", "جبل فيزوف", "أوخوس ديل سالادو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["مونا لوا", "Mauna Loa"]
+}
+]
