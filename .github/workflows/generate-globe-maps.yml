@@ -35,7 +35,6 @@ jobs:
           import cartopy.crs as ccrs
           import cartopy.feature as cfeature
 
-          # تحميل بيانات حدود الدول Natural Earth 50m
           geojson_url = "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson"
           print("Downloading Natural Earth data...")
           with urlopen(geojson_url, timeout=120) as r:
@@ -68,8 +67,7 @@ jobs:
               "india": "IN", "australia": "AU", "mexico": "MX",
               "south africa": "ZA", "iran": "IR", "greece": "GR",
               "portugal": "PT", "sweden": "SE", "norway": "NO",
-              "switzerland": "CH",
-              "palestine": "PS", "kosovo": "XK",
+              "switzerland": "CH", "palestine": "PS", "kosovo": "XK",
           }
 
           def get_country_geom(query):
@@ -118,41 +116,80 @@ jobs:
               minx, miny, maxx, maxy = main_poly.bounds
               lon_span = abs(maxx - minx)
               lat_span = abs(maxy - miny)
-              is_small = max(lon_span, lat_span) < 2.5
+              max_span = max(lon_span, lat_span)
+              area_deg2 = main_poly.area
 
-              fig = plt.figure(figsize=(6, 6), dpi=100)
+              fig = plt.figure(figsize=(6, 6), dpi=110)
               proj = ccrs.Orthographic(central_longitude=lon, central_latitude=lat)
               ax = fig.add_subplot(1, 1, 1, projection=proj)
-              ax.set_global()
+
+              use_global = max_span > 80
+              is_small = area_deg2 < 12.0
+
+              if use_global:
+                  ax.set_global()
+                  is_small = False
+              else:
+                  pad_lon = max(18.0, max_span * 1.8)
+                  pad_lon = min(pad_lon, 60.0)
+                  if lon + pad_lon > 180:
+                      pad_lon = 180 - lon
+                  if lon - pad_lon < -180:
+                      pad_lon = lon + 180
+                  pad_lon = max(pad_lon, 8.0)
+                  pad_lat = pad_lon * 0.75
+                  lat_min = max(-90, lat - pad_lat)
+                  lat_max = min(90, lat + pad_lat)
+                  ax.set_extent([lon - pad_lon, lon + pad_lon, lat_min, lat_max], crs=ccrs.PlateCarree())
 
               ax.add_feature(cfeature.OCEAN, facecolor="#cce4f7", zorder=0)
               ax.add_feature(cfeature.LAND, facecolor="#e8e8e8", edgecolor="#999999", linewidth=0.4, zorder=1)
               ax.add_feature(cfeature.BORDERS, edgecolor="#aaaaaa", linewidth=0.3, zorder=1.5)
               ax.gridlines(color="white", alpha=0.35, linestyle="--", linewidth=0.5, zorder=0.5)
 
+              # تلوين الدولة بالأحمر بدون أي نقطة في المركز
               ax.add_geometries(
                   [geom],
                   crs=ccrs.PlateCarree(),
                   facecolor="#e63946",
                   edgecolor="#8d0801",
-                  linewidth=0.8,
+                  linewidth=0.9,
                   zorder=3,
               )
-              ax.plot(lon, lat, marker="o", color="#ffb703", markersize=5, transform=ccrs.PlateCarree(), zorder=5)
 
               if is_small:
-                  axins = fig.add_axes([0.65, 0.03, 0.32, 0.32])
-                  axins.set_facecolor("#cce4f7")
-                  pad = max(0.5, max(lon_span, lat_span) * 0.9)
-                  bx0, by0, bx1, by1 = minx - pad, miny - pad, maxx + pad, maxy + pad
-                  axins.set_xlim(bx0, bx1)
-                  axins.set_ylim(by0, by1)
-                  axins.set_aspect("equal")
+                  cx = (minx + maxx) / 2
+                  cy = (miny + maxy) / 2
+                  cos_cy = max(0.2, math.cos(math.radians(cy)))
+                  half_lat = max(lat_span / 2 * 1.8, 0.25)
+                  half_lon = max(lon_span / 2 * 1.8, 0.25 / cos_cy)
+                  if half_lon * cos_cy < half_lat:
+                      half_lon = half_lat / cos_cy
+                  else:
+                      half_lat = half_lon * cos_cy
+                  x0, x1 = cx - half_lon, cx + half_lon
+                  y0, y1 = cy - half_lat, cy + half_lat
 
-                  # رسم الدول المجاورة
+                  # مربع أصفر على الخريطة يحدد منطقة العدسة
+                  ax.plot(
+                      [x0, x1, x1, x0, x0],
+                      [y0, y0, y1, y1, y0],
+                      transform=ccrs.PlateCarree(),
+                      color="#ffb703",
+                      linewidth=2.0,
+                      zorder=4,
+                  )
+
+                  # العدسة المكبرة
+                  axins = fig.add_axes([0.62, 0.02, 0.36, 0.36])
+                  axins.set_facecolor("#cce4f7")
+                  axins.set_xlim(x0, x1)
+                  axins.set_ylim(y0, y1)
+                  axins.set_aspect(1.0 / cos_cy)
+
                   for sgeom in all_shapes:
                       gx0, gy0, gx1, gy1 = sgeom.bounds
-                      if gx1 < bx0 or gx0 > bx1 or gy1 < by0 or gy0 > by1:
+                      if gx1 < x0 or gx0 > x1 or gy1 < y0 or gy0 > y1:
                           continue
                       if isinstance(sgeom, Polygon):
                           polys = [sgeom]
@@ -162,9 +199,8 @@ jobs:
                           continue
                       for p in polys:
                           x, y = p.exterior.xy
-                          axins.fill(x, y, color="#e0e0e0", edgecolor="#999999", linewidth=0.6, zorder=1)
+                          axins.fill(x, y, color="#e0e0e0", edgecolor="#999999", linewidth=0.7, zorder=1)
 
-                  # رسم الدولة المطلوبة بالأحمر فوق
                   if isinstance(geom, Polygon):
                       polys = [geom]
                   elif isinstance(geom, MultiPolygon):
@@ -173,14 +209,15 @@ jobs:
                       polys = []
                   for p in polys:
                       x, y = p.exterior.xy
-                      axins.fill(x, y, color="#e63946", edgecolor="#8d0801", linewidth=1.2, zorder=3)
+                      axins.fill(x, y, color="#e63946", edgecolor="#8d0801", linewidth=1.3, zorder=3)
 
-                  axins.grid(True, color="white", linestyle="--", linewidth=0.5, alpha=0.6)
+                  axins.grid(True, color="white", linestyle="--", linewidth=0.5, alpha=0.5)
                   axins.set_xticks([])
                   axins.set_yticks([])
+                  axins.set_zorder(10)
                   for sp in axins.spines.values():
                       sp.set_edgecolor("#111111")
-                      sp.set_linewidth(2.5)
+                      sp.set_linewidth(3)
 
               ax.set_axis_off()
               fig.patch.set_facecolor("white")
@@ -192,7 +229,7 @@ jobs:
               raw_url = f"https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/{qid}.png"
               q["imageUrl"] = raw_url
               updated += 1
-              print(f"OK {qid} ({query})")
+              print(f"OK {qid} ({query}) global={use_global} small={is_small} area={area_deg2:.1f}")
 
           maps_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
           print(f"\n✅ Generated {updated} maps. Failed: {len(failed)}")
@@ -220,7 +257,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/maps/ question_bank/maps.json assets/questions/questions.json
           if [ -n "$(git status --porcelain)" ]; then
-            git commit -m "Generate custom orthographic globe maps for countries"
+            git commit -m "Regenerate globe maps: zoomed regional view, no center dot, inset for small countries"
             git push origin HEAD:main
           else
             echo "No changes to commit."
