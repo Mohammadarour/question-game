@@ -13353,6 +13353,27 @@
     ]
   },
   {
+    "id": "g_map_196",
+    "category": "geography",
+    "subCategory": "maps",
+    "difficulty": "hard",
+    "question": "ما هذه الدولة الظاهرة بالخريطة",
+    "mapQuery": "",
+    "imageUrl": "TW",
+    "options": [
+      "تايوان",
+      "كوريا الجنوبية",
+      "لاوس",
+      "فيتنام"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "Taiwan ",
+      " تايوان",
+      " الصين تايبيه"
+    ]
+  },
+  {
     "id": "p_001",
     "category": "personalities",
     "subCategory": "football",
