@@ -4006,7 +4006,7 @@
     "difficulty": "hard",
     "question": "ما هذه الدولة الظاهرة بالخريطة",
     "mapQuery": "TW",
-    "imageUrl": "",
+    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_196.png",
     "options": [
       "تايوان",
       "كوريا الجنوبية",
