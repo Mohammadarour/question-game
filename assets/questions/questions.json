@@ -10873,7 +10873,7 @@
     "correctIndex": 0,
     "acceptedAnswers": [
       "كوريا الجنوبية",
-      "كوريا",
+      "كورياالجنوبية",
       "South Korea"
     ]
   },
@@ -12950,67 +12950,6 @@
     ]
   },
   {
-    "id": "g_map_181",
-    "category": "geography",
-    "subCategory": "maps",
-    "difficulty": "impossible",
-    "question": "ما هذه الدولة الظاهرة بالخريطة",
-    "mapQuery": "LI",
-    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_181.png",
-    "options": [
-      "ليختنشتاين",
-      "سويسرا",
-      "النمسا",
-      "لوكسمبورغ"
-    ],
-    "correctIndex": 0,
-    "acceptedAnswers": [
-      "ليختنشتاين",
-      "Liechtenstein"
-    ]
-  },
-  {
-    "id": "g_map_182",
-    "category": "geography",
-    "subCategory": "maps",
-    "difficulty": "medium",
-    "question": "ما هذه الدولة الظاهرة بالخريطة",
-    "mapQuery": "LU",
-    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_182.png",
-    "options": [
-      "لوكسمبورغ",
-      "بلجيكا",
-      "ألمانيا",
-      "فرنسا"
-    ],
-    "correctIndex": 0,
-    "acceptedAnswers": [
-      "لوكسمبورغ",
-      "Luxembourg"
-    ]
-  },
-  {
-    "id": "g_map_191",
-    "category": "geography",
-    "subCategory": "maps",
-    "difficulty": "medium",
-    "question": "ما هذه الدولة الظاهرة بالخريطة",
-    "mapQuery": "KP",
-    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_191.png",
-    "options": [
-      "كوريا الشمالية",
-      "كوريا الجنوبية",
-      "الصين",
-      "اليابان"
-    ],
-    "correctIndex": 0,
-    "acceptedAnswers": [
-      "كوريا الشمالية",
-      "كوريا",
-      "North Korea"
-    ]
-  },
-  {
     "id": "g_map_192",
     "category": "geography",
     "subCategory": "maps",
@@ -13090,29 +13029,6 @@
     "acceptedAnswers": [
       "جزر القمر",
       "Comoros"
-    ]
-  },
-  {
-    "id": "g_map_199",
-    "category": "geography",
-    "subCategory": "maps",
-    "difficulty": "hard",
-    "question": "ما هذه الدولة الظاهرة بالخريطة",
-    "mapQuery": "CG",
-    "imageUrl": "https://raw.githubusercontent.com/Mohammadarour/question-game/main/assets/maps/g_map_199.png",
-    "options": [
-      "جمهورية الكونغو",
-      "الكونغو الديمقراطية",
-      "الغابون",
-      "الكاميرون"
-    ],
-    "correctIndex": 0,
-    "acceptedAnswers": [
-      "جمهورية الكونغو",
-      "الكونغو",
-      "كونغو برازافيل",
-      "Republic of the Congo",
-      "Congo"
     ]
   },
   {
@@ -13413,6 +13329,27 @@
     "acceptedAnswers": [
       "توغو",
       "Togo"
+    ]
+  },
+  {
+    "id": "g_map_191",
+    "category": "geography",
+    "subCategory": "maps",
+    "difficulty": "medium",
+    "question": "ما هذه الدولة الظاهرة بالخريطة",
+    "mapQuery": "KP",
+    "imageUrl": "",
+    "options": [
+      "كوريا الشمالية",
+      "كوريا الجنوبية",
+      "الصين",
+      "اليابان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كوريا الشمالية",
+      "كوريا الشماليه",
+      "North Korea"
     ]
   },
   {
