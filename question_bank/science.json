@@ -2011,5 +2011,105 @@
       "Carl Linnaeus",
       "Linnaeus"
     ]
-  }
+  }, 
+  {
+  "id": "sc_imp_001",
+  "category": "science",
+  "subCategory": "chemistry",
+  "difficulty": "impossible",
+  "question": "من هو العالم المعروف بأبي الكيمياء الحديثة؟",
+  "options": ["أنطوان لافوازييه", "جون دالتون", "روبرت بويل", "ديمتري مندليف"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أنطوان لافوازييه", "لافوازييه", "Antoine Lavoisier"]
+},
+{
+  "id": "sc_imp_002",
+  "category": "science",
+  "subCategory": "biology",
+  "difficulty": "impossible",
+  "question": "من هو العالم الذي اكتشف الخلية؟",
+  "options": ["روبرت هوك", "أنتوني فان ليفينهوك", "روبرت براون", "ماتياس شلايدن"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["روبرت هوك", "هوك", "Robert Hooke"]
+},
+{
+  "id": "sc_imp_003",
+  "category": "science",
+  "subCategory": "biology",
+  "difficulty": "impossible",
+  "question": "من هو العالم الذي شاهد الميكروبات لأول مرة؟",
+  "options": ["أنتوني فان ليفينهوك", "لويس باستور", "روبرت كوخ", "إدوارد جينر"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أنتوني فان ليفينهوك", "ليفينهوك", "Antonie van Leeuwenhoek"]
+},
+{
+  "id": "sc_imp_004",
+  "category": "science",
+  "subCategory": "physics",
+  "difficulty": "impossible",
+  "question": "من هو العالم الذي اكتشف الحث الكهرومغناطيسي؟",
+  "options": ["مايكل فاراداي", "جيمس كليرك ماكسويل", "نيكولا تسلا", "أندريه ماري أمبير"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["مايكل فاراداي", "فاراداي", "Michael Faraday"]
+},
+{
+  "id": "sc_imp_005",
+  "category": "science",
+  "subCategory": "physics",
+  "difficulty": "impossible",
+  "question": "من هو العالم الذي اكتشف النشاط الإشعاعي؟",
+  "options": ["هنري بيكريل", "ماري كوري", "إرنست رذرفورد", "فيلهلم رونتغن"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["هنري بيكريل", "بيكريل", "Henri Becquerel"]
+},
+{
+  "id": "sc_imp_006",
+  "category": "science",
+  "subCategory": "physics",
+  "difficulty": "impossible",
+  "question": "من هو العالم الذي اكتشف البروتون؟",
+  "options": ["إرنست رذرفورد", "جوزيف طومسون", "نيلز بور", "جيمس شادويك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["إرنست رذرفورد", "رذرفورد", "Ernest Rutherford"]
+},
+{
+  "id": "sc_imp_007",
+  "category": "science",
+  "subCategory": "medicine",
+  "difficulty": "impossible",
+  "question": "من هو العالم الذي اكتشف فيتامين C؟",
+  "options": ["ألبرت سينت جورج", "كازيمير فانك", "جيمس ليند", "روبرت كوخ"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ألبرت سينت جورج", "سينت جورج", "Albert Szent-Györgyi"]
+},
+{
+  "id": "sc_imp_008",
+  "category": "science",
+  "subCategory": "medicine",
+  "difficulty": "impossible",
+  "question": "من هو الطبيب الذي أدخل التعقيم في الجراحة؟",
+  "options": ["جوزيف ليستر", "لويس باستور", "إغناس سيملفيس", "ألكسندر فلمنج"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جوزيف ليستر", "ليستر", "Joseph Lister"]
+},
+{
+  "id": "sc_imp_009",
+  "category": "science",
+  "subCategory": "medicine",
+  "difficulty": "impossible",
+  "question": "من هو العالم الذي طور لقاح الجدري؟",
+  "options": ["إدوارد جينر", "لويس باستور", "روبرت كوخ", "ألكسندر فلمنج"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["إدوارد جينر", "جينر", "Edward Jenner"]
+},
+{
+  "id": "sc_imp_010",
+  "category": "science",
+  "subCategory": "physics",
+  "difficulty": "impossible",
+  "question": "من هو مخترع البطارية الكهربائية؟",
+  "options": ["ألساندرو فولتا", "أندريه ماري أمبير", "جورج أوم", "مايكل فاراداي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ألساندرو فولتا", "فولتا", "Alessandro Volta"]
+}
 ]
