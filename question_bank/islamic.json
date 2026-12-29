@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "is_sah_001",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو الصحابي الملقب بسيف الله المسلول؟",
+    "options": ["خالد بن الوليد", "حمزة بن عبد المطلب", "عمر بن الخطاب", "علي بن أبي طالب"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["خالد بن الوليد", "خالد"]
+  },
+  {
+    "id": "is_sah_002",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو الصحابي الملقب بأسد الله؟",
+    "options": ["حمزة بن عبد المطلب", "خالد بن الوليد", "علي بن أبي طالب", "الزبير بن العوام"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["حمزة بن عبد المطلب", "حمزة"]
+  },
+  {
+    "id": "is_sah_003",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو الصحابي الملقب بأمين هذه الأمة؟",
+    "options": ["أبو عبيدة بن الجراح", "خالد بن الوليد", "سعد بن أبي وقاص", "أبو بكر الصديق"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["أبو عبيدة بن الجراح", "أبو عبيدة", "عامر بن الجراح"]
+  },
+  {
+    "id": "is_sah_004",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو الصحابي الملقب بحبر الأمة وترجمان القرآن؟",
+    "options": ["عبد الله بن عباس", "عبد الله بن مسعود", "أبي بن كعب", "زيد بن ثابت"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["عبد الله بن عباس", "ابن عباس"]
+  },
+  {
+    "id": "is_sah_005",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو الصحابي الملقب بالصديق؟",
+    "options": ["أبو بكر الصديق", "عمر بن الخطاب", "عثمان بن عفان", "علي بن أبي طالب"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["أبو بكر الصديق", "أبو بكر", "عبد الله بن أبي قحافة"]
+  },
+  {
+    "id": "is_sah_006",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو الصحابي الملقب بالفاروق؟",
+    "options": ["عمر بن الخطاب", "أبو بكر الصديق", "عثمان بن عفان", "علي بن أبي طالب"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["عمر بن الخطاب", "عمر"]
+  },
+  {
+    "id": "is_sah_007",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو الصحابي الملقب بذي النورين؟",
+    "options": ["عثمان بن عفان", "علي بن أبي طالب", "عمر بن الخطاب", "أبو بكر الصديق"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["عثمان بن عفان", "عثمان"]
+  },
+  {
+    "id": "is_sah_008",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو الصحابي الملقب بحواري رسول الله؟",
+    "options": ["الزبير بن العوام", "طلحة بن عبيد الله", "سعد بن أبي وقاص", "عبد الرحمن بن عوف"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الزبير بن العوام", "الزبير"]
+  },
+  {
+    "id": "is_sah_009",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو الصحابي الملقب بسيد الشهداء؟",
+    "options": ["حمزة بن عبد المطلب", "خالد بن الوليد", "جعفر بن أبي طالب", "علي بن أبي طالب"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["حمزة بن عبد المطلب", "حمزة"]
+  },
+  {
+    "id": "is_sah_010",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو الصحابي الملقب بذي الجناحين؟",
+    "options": ["جعفر بن أبي طالب", "علي بن أبي طالب", "عقيل بن أبي طالب", "العباس بن عبد المطلب"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["جعفر بن أبي طالب", "جعفر"]
+  },
+  {
+    "id": "is_sah_011",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هو الصحابي الملقب بحكيم هذه الأمة؟",
+    "options": ["أبو الدرداء", "أبو هريرة", "معاذ بن جبل", "سلمان الفارسي"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["أبو الدرداء", "عويمر بن زيد"]
+  },
+  {
+    "id": "is_sah_012",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هو الصحابي الملقب بأعلم الأمة بالحلال والحرام؟",
+    "options": ["معاذ بن جبل", "أبو هريرة", "عبد الله بن مسعود", "زيد بن ثابت"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["معاذ بن جبل", "معاذ"]
+  },
+  {
+    "id": "is_sah_013",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هو الصحابي الملقب بأرطبون العرب؟",
+    "options": ["عمرو بن العاص", "خالد بن الوليد", "أبو عبيدة بن الجراح", "سعد بن أبي وقاص"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["عمرو بن العاص", "عمرو"]
+  },
+  {
+    "id": "is_sah_014",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هو الصحابي الملقب بسابق الروم إلى الإسلام؟",
+    "options": ["صهيب بن سنان الرومي", "سلمان الفارسي", "بلال بن رباح", "عمار بن ياسر"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["صهيب بن سنان", "صهيب الرومي", "صهيب"]
+  },
+  {
+    "id": "is_sah_015",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هو الصحابي الملقب بسابق الفرس إلى الإسلام؟",
+    "options": ["سلمان الفارسي", "صهيب الرومي", "بلال بن رباح", "أبو ذر الغفاري"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["سلمان الفارسي", "سلمان"]
+  },
+  {
+    "id": "is_sah_016",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هو الصحابي الملقب بمؤذن الرسول؟",
+    "options": ["بلال بن رباح", "عبد الله بن زيد", "أبو محذورة", "سعد القرظ"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["بلال بن رباح", "بلال"]
+  },
+  {
+    "id": "is_sah_017",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هو الصحابي الملقب بشاعر الرسول؟",
+    "options": ["حسان بن ثابت", "عبد الله بن رواحة", "كعب بن مالك", "تميم الداري"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["حسان بن ثابت", "حسان"]
+  },
+  {
+    "id": "is_sah_018",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هو الصحابي الملقب بصاحب سر رسول الله؟",
+    "options": ["حذيفة بن اليمان", "أبو هريرة", "عبد الله بن مسعود", "أبو ذر الغفاري"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["حذيفة بن اليمان", "حذيفة"]
+  },
+  {
+    "id": "is_sah_019",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هو الصحابي الملقب بأبي المساكين؟",
+    "options": ["جعفر بن أبي طالب", "أبو ذر الغفاري", "عبد الرحمن بن عوف", "عثمان بن عفان"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["جعفر بن أبي طالب", "جعفر"]
+  },
+  {
+    "id": "is_sah_020",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هو الصحابي الملقب براوي السنة ومحدث الصحابة؟",
+    "options": ["أبو هريرة", "عبد الله بن عمر", "أنس بن مالك", "عبد الله بن عمرو"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["أبو هريرة", "عبد الرحمن بن صخر"]
+  },
+  {
+    "id": "is_sah_021",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "hard",
+    "question": "من هو الصحابي الملقب بغسيل الملائكة؟",
+    "options": ["حنظلة بن أبي عامر", "عبد الله بن جحش", "مصعب بن عمير", "سعد بن معاذ"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["حنظلة بن أبي عامر", "حنظلة"]
+  },
+  {
+    "id": "is_sah_022",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "hard",
+    "question": "من هو الصحابي الملقب بحمى الدبر؟",
+    "options": ["عاصم بن ثابت", "خبيب بن عدي", "سعد بن الربيع", "مرثد بن أبي مرثد"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["عاصم بن ثابت", "عاصم"]
+  },
+  {
+    "id": "is_sah_023",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "hard",
+    "question": "من هو الصحابي الملقب بصقر الصحابة؟",
+    "options": ["خبيب بن عدي", "عاصم بن ثابت", "زيد بن الدثنة", "مرثد بن أبي مرثد"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["خبيب بن عدي", "خبيب"]
+  },
+  {
+    "id": "is_sah_024",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "hard",
+    "question": "من هو الصحابي الملقب بذي الشمالين؟",
+    "options": ["عمير بن عبد عمرو", "عبد الله بن مسعود", "أبو دجانة", "سعد بن عبادة"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["عمير بن عبد عمرو", "عمير"]
+  },
+  {
+    "id": "is_sah_025",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "hard",
+    "question": "من هو الصحابي الملقب بالمعنق ليموت؟",
+    "options": ["المنذر بن عمرو الساعدي", "عاصم بن ثابت", "خبيب بن عدي", "الحارث بن الصمة"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["المنذر بن عمرو", "المنذر"]
+  },
+  {
+    "id": "is_sah_026",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو الصحابي الملقب بأبي تراب؟",
+    "options": ["علي بن أبي طالب", "أبو بكر الصديق", "عمر بن الخطاب", "عثمان بن عفان"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["علي بن أبي طالب", "علي"]
+  },
+  {
+    "id": "is_sah_027",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو الصحابي الملقب بباب مدينة العلم؟",
+    "options": ["علي بن أبي طالب", "معاذ بن جبل", "أبو هريرة", "زيد بن ثابت"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["علي بن أبي طالب", "علي"]
+  },
+  {
+    "id": "is_sah_028",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو أول من لُقّب بأمير المؤمنين؟",
+    "options": ["عمر بن الخطاب", "أبو بكر الصديق", "عثمان بن عفان", "علي بن أبي طالب"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["عمر بن الخطاب", "عمر"]
+  },
+  {
+    "id": "is_sah_029",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو الصحابي الملقب بجامع القرآن؟",
+    "options": ["عثمان بن عفان", "علي بن أبي طالب", "زيد بن ثابت", "أبي بن كعب"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["عثمان بن عفان", "عثمان"]
+  },
+  {
+    "id": "is_sah_030",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو الصحابي الملقب بسيد الفوارس؟",
+    "options": ["أبو دجانة", "خالد بن الوليد", "الزبير بن العوام", "علي بن أبي طالب"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["أبو دجانة", "سماك بن خرشة"]
+  },
+  {
+    "id": "is_sah_031",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو أول سفير في الإسلام؟",
+    "options": ["مصعب بن عمير", "جعفر بن أبي طالب", "بلال بن رباح", "سلمان الفارسي"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["مصعب بن عمير", "مصعب"]
+  },
+  {
+    "id": "is_sah_032",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو أول من جهر بالقرآن في مكة؟",
+    "options": ["عبد الله بن مسعود", "أبو بكر الصديق", "عمر بن الخطاب", "علي بن أبي طالب"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["عبد الله بن مسعود", "ابن مسعود"]
+  },
+  {
+    "id": "is_sah_033",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "easy",
+    "question": "من هو أول مولود في الإسلام بعد الهجرة؟",
+    "options": ["عبد الله بن الزبير", "الحسن بن علي", "الحسين بن علي", "أسامة بن زيد"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["عبد الله بن الزبير", "ابن الزبير"]
+  },
+  {
+    "id": "is_sah_034",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هو الصحابي الملقب بكاتب الوحي؟",
+    "options": ["زيد بن ثابت", "أبي بن كعب", "عبد الله بن مسعود", "معاذ بن جبل"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["زيد بن ثابت", "زيد"]
+  },
+  {
+    "id": "is_sah_035",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هو الصحابي الملقب بسيد القراء؟",
+    "options": ["أبي بن كعب", "زيد بن ثابت", "عبد الله بن مسعود", "أبو الدرداء"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["أبي بن كعب", "أبي"]
+  },
+  {
+    "id": "is_sah_036",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هو الصحابي الملقب بخادم رسول الله؟",
+    "options": ["أنس بن مالك", "عبد الله بن عمر", "أبو هريرة", "زيد بن حارثة"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["أنس بن مالك", "أنس"]
+  },
+  {
+    "id": "is_sah_037",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هي الصحابية الملقبة بأم المؤمنين؟",
+    "options": ["عائشة بنت أبي بكر", "خديجة بنت خويلد", "حفصة بنت عمر", "أم سلمة"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["عائشة", "عائشة بنت أبي بكر"]
+  },
+  {
+    "id": "is_sah_038",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هي الصحابية الملقبة بذات النطاقين؟",
+    "options": ["أسماء بنت أبي بكر", "فاطمة بنت النبي", "أم سلمة", "حفصة بنت عمر"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["أسماء بنت أبي بكر", "أسماء"]
+  },
+  {
+    "id": "is_sah_039",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هي أول شهيدة في الإسلام؟",
+    "options": ["سمية بنت خياط", "خديجة بنت خويلد", "أسماء بنت أبي بكر", "أم عمار"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["سمية بنت خياط", "سمية"]
+  },
+  {
+    "id": "is_sah_040",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هي أول من أسلم من النساء؟",
+    "options": ["خديجة بنت خويلد", "عائشة", "فاطمة", "أم سلمة"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["خديجة", "خديجة بنت خويلد"]
+  },
+  {
+    "id": "is_sah_041",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "medium",
+    "question": "من هو أول من أسلم من الصبيان؟",
+    "options": ["علي بن أبي طالب", "عبد الله بن الزبير", "الحسن بن علي", "أسامة بن زيد"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["علي بن أبي طالب", "علي"]
+  },
+  {
+    "id": "is_sah_042",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "hard",
+    "question": "من هو أول من أسلم من الموالي؟",
+    "options": ["زيد بن حارثة", "بلال بن رباح", "صهيب الرومي", "سلمان الفارسي"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["زيد بن حارثة", "زيد"]
+  },
+  {
+    "id": "is_sah_043",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "hard",
+    "question": "من هو أول من رمى بسهم في سبيل الله؟",
+    "options": ["سعد بن أبي وقاص", "حمزة بن عبد المطلب", "خالد بن الوليد", "علي بن أبي طالب"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["سعد بن أبي وقاص", "سعد"]
+  },
+  {
+    "id": "is_sah_044",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "hard",
+    "question": "من هو الصحابي الذي اهتز لموته عرش الرحمن؟",
+    "options": ["سعد بن معاذ", "سعد بن عبادة", "سعد بن أبي وقاص", "معاذ بن جبل"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["سعد بن معاذ", "سعد"]
+  },
+  {
+    "id": "is_sah_045",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "hard",
+    "question": "من هو الصحابي المعروف باستجابة الدعاء؟",
+    "options": ["سعد بن أبي وقاص", "أبو هريرة", "عبد الله بن مسعود", "حذيفة بن اليمان"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["سعد بن أبي وقاص", "سعد"]
+  },
+  {
+    "id": "is_sah_046",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "hard",
+    "question": "من هو الصحابي الذي جمع القرآن في عهد أبي بكر الصديق؟",
+    "options": ["زيد بن ثابت", "عثمان بن عفان", "أبي بن كعب", "عبد الله بن مسعود"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["زيد بن ثابت", "زيد", "زيد بن ثابت الأنصاري"]
+  },
+  {
+    "id": "is_sah_047",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "hard",
+    "question": "من هو الصحابي الذي أشار بحفر الخندق في غزوة الأحزاب؟",
+    "options": ["سلمان الفارسي", "أبو بكر الصديق", "عمر بن الخطاب", "خالد بن الوليد"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["سلمان الفارسي", "سلمان"]
+  },
+  {
+    "id": "is_sah_048",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "hard",
+    "question": "ما اسم سيف علي بن أبي طالب المشهور؟",
+    "options": ["ذو الفقار", "ذو الجناحين", "ذو النورين", "ذو اليدين"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["ذو الفقار", "الفقار"]
+  },
+  {
+    "id": "is_sah_049",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "hard",
+    "question": "من هو الصحابي المعروف بزهده ورفضه للدنيا؟",
+    "options": ["أبو ذر الغفاري", "أبو الدرداء", "أبو عبيدة بن الجراح", "أبو هريرة"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["أبو ذر الغفاري", "أبو ذر"]
+  },
+  {
+    "id": "is_sah_050",
+    "category": "islamic",
+    "subCategory": "sahaba",
+    "difficulty": "hard",
+    "question": "من هو الصحابي الملقب بذي اليدين؟",
+    "options": ["الخرباق", "أبو ذر الغفاري", "سلمان الفارسي", "بلال بن رباح"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الخرباق", "الخرباق ذو اليدين", "خرباق"]
+  }, 
+  {
+  "id": "is_sah_051",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "easy",
+  "question": "من هو الصحابي الملقب بالصاحب في الغار؟",
+  "options": ["أبو بكر الصديق", "عمر بن الخطاب", "علي بن أبي طالب", "عثمان بن عفان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أبو بكر الصديق", "أبو بكر", "عبد الله بن أبي قحافة"]
+},
+{
+  "id": "is_sah_052",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "easy",
+  "question": "من هو أول من وضع التاريخ الهجري للمسلمين؟",
+  "options": ["عمر بن الخطاب", "أبو بكر الصديق", "علي بن أبي طالب", "عثمان بن عفان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عمر بن الخطاب", "عمر"]
+},
+{
+  "id": "is_sah_053",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "easy",
+  "question": "من هو الصحابي الذي جهّز جيش العسرة من ماله؟",
+  "options": ["عثمان بن عفان", "أبو بكر الصديق", "عبد الرحمن بن عوف", "طلحة بن عبيد الله"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عثمان بن عفان", "عثمان"]
+},
+{
+  "id": "is_sah_054",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "easy",
+  "question": "من هو الصحابي الذي نام في فراش النبي ليلة الهجرة؟",
+  "options": ["علي بن أبي طالب", "أبو بكر الصديق", "حمزة بن عبد المطلب", "الزبير بن العوام"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["علي بن أبي طالب", "علي"]
+},
+{
+  "id": "is_sah_055",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "easy",
+  "question": "من هو الصحابي الذي وقى النبي بجسده يوم أحد حتى أصيب بجراح كثيرة؟",
+  "options": ["طلحة بن عبيد الله", "الزبير بن العوام", "سعد بن أبي وقاص", "سعد بن معاذ"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["طلحة بن عبيد الله", "طلحة"]
+},
+{
+  "id": "is_sah_056",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "easy",
+  "question": "من هو الصحابي الملقب بتاجر الرحمن؟",
+  "options": ["عبد الرحمن بن عوف", "عثمان بن عفان", "أبو بكر الصديق", "سعد بن أبي وقاص"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عبد الرحمن بن عوف", "عبد الرحمن"]
+},
+{
+  "id": "is_sah_057",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "easy",
+  "question": "من هو الصحابي المعروف بأنه خال رسول الله؟",
+  "options": ["سعد بن أبي وقاص", "أبو سفيان بن الحارث", "عبد الله بن عباس", "جعفر بن أبي طالب"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سعد بن أبي وقاص", "سعد"]
+},
+{
+  "id": "is_sah_058",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "easy",
+  "question": "من هو الصحابي الذي نزل عنده النبي عند قدومه إلى المدينة مهاجراً؟",
+  "options": ["أبو أيوب الأنصاري", "سعد بن معاذ", "أسعد بن زرارة", "أبو طلحة الأنصاري"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أبو أيوب الأنصاري", "أبو أيوب", "خالد بن زيد"]
+},
+{
+  "id": "is_sah_059",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "easy",
+  "question": "من هو الصحابي الذي بنى مسجد قباء مع النبي؟",
+  "options": ["عمار بن ياسر", "بلال بن رباح", "سلمان الفارسي", "أبو ذر الغفاري"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عمار بن ياسر", "عمار"]
+},
+{
+  "id": "is_sah_060",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "easy",
+  "question": "من هو الصحابي الذي كان عالماً بالتوراة ثم أسلم وشهد له النبي بالجنة؟",
+  "options": ["عبد الله بن سلام", "كعب الأحبار", "تميم الداري", "سلمان الفارسي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عبد الله بن سلام", "ابن سلام"]
+},
+{
+  "id": "is_sah_061",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "easy",
+  "question": "من هو الصحابي الملقب بخطيب رسول الله؟",
+  "options": ["ثابت بن قيس", "حسان بن ثابت", "عبد الله بن رواحة", "كعب بن مالك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ثابت بن قيس", "ثابت"]
+},
+{
+  "id": "is_sah_062",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "easy",
+  "question": "من هو الصحابي الذي قال فيه النبي: ما أظلت الخضراء ولا أقلت الغبراء أصدق لهجة منه؟",
+  "options": ["أبو ذر الغفاري", "أبو هريرة", "عبد الله بن مسعود", "أبو الدرداء"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أبو ذر الغفاري", "أبو ذر"]
+},
+{
+  "id": "is_sah_063",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "medium",
+  "question": "من هو الصحابي الذي يُقال إنه أول من سلّ سيفاً في سبيل الله؟",
+  "options": ["الزبير بن العوام", "حمزة بن عبد المطلب", "خالد بن الوليد", "طلحة بن عبيد الله"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الزبير بن العوام", "الزبير"]
+},
+{
+  "id": "is_sah_064",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "medium",
+  "question": "من هو الصحابي الذي قاد جيش المسلمين في فتح دمشق وتوفي في طاعون عمواس؟",
+  "options": ["أبو عبيدة بن الجراح", "خالد بن الوليد", "عمرو بن العاص", "شرحبيل بن حسنة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أبو عبيدة بن الجراح", "أبو عبيدة"]
+},
+{
+  "id": "is_sah_065",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "medium",
+  "question": "من هو الصحابي الذي أسلم قبل عمر بن الخطاب وكان زوج أخت عمر؟",
+  "options": ["سعيد بن زيد", "طلحة بن عبيد الله", "عبد الرحمن بن عوف", "سعد بن أبي وقاص"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سعيد بن زيد", "سعيد"]
+},
+{
+  "id": "is_sah_066",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "medium",
+  "question": "من هو القائد الذي انتصر على مسيلمة الكذاب في معركة اليمامة؟",
+  "options": ["خالد بن الوليد", "عكرمة بن أبي جهل", "شرحبيل بن حسنة", "المثنى بن حارثة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["خالد بن الوليد", "خالد"]
+},
+{
+  "id": "is_sah_067",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "medium",
+  "question": "من هو الصحابي الملقب بسيد الخزرج؟",
+  "options": ["سعد بن عبادة", "سعد بن معاذ", "أسعد بن زرارة", "عبد الله بن رواحة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سعد بن عبادة", "سعد"]
+},
+{
+  "id": "is_sah_068",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "medium",
+  "question": "من هو الصحابي الملقب بسيد الأوس؟",
+  "options": ["سعد بن معاذ", "سعد بن عبادة", "أبو أيوب الأنصاري", "عاصم بن ثابت"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سعد بن معاذ", "سعد"]
+},
+{
+  "id": "is_sah_069",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "medium",
+  "question": "من هو أول نقيب للأنصار من الخزرج في بيعة العقبة؟",
+  "options": ["أسعد بن زرارة", "سعد بن معاذ", "سعد بن عبادة", "البراء بن معرور"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أسعد بن زرارة", "أسعد"]
+},
+{
+  "id": "is_sah_070",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "medium",
+  "question": "من هو الصحابي زوج أم سليم الذي ضحك له النبي وأخبره بوفد قومه؟",
+  "options": ["أبو طلحة الأنصاري", "أبو أيوب الأنصاري", "سعد بن الربيع", "أنس بن مالك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أبو طلحة الأنصاري", "أبو طلحة", "زيد بن سهل"]
+},
+{
+  "id": "is_sah_071",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "medium",
+  "question": "من هو الصحابي الذي كان أحد الأمراء الثلاثة في غزوة مؤتة؟",
+  "options": ["عبد الله بن رواحة", "حسان بن ثابت", "سعد بن أبي وقاص", "أبو عبيدة بن الجراح"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عبد الله بن رواحة", "عبد الله"]
+},
+{
+  "id": "is_sah_072",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "medium",
+  "question": "من هو أول أمير عيّنه النبي في غزوة مؤتة؟",
+  "options": ["زيد بن حارثة", "جعفر بن أبي طالب", "عبد الله بن رواحة", "خالد بن الوليد"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["زيد بن حارثة", "زيد"]
+},
+{
+  "id": "is_sah_073",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "medium",
+  "question": "من هو الأمير الثاني في غزوة مؤتة؟",
+  "options": ["جعفر بن أبي طالب", "زيد بن حارثة", "عبد الله بن رواحة", "خالد بن الوليد"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جعفر بن أبي طالب", "جعفر"]
+},
+{
+  "id": "is_sah_074",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "medium",
+  "question": "من هو الصحابي الذي أسلم يوم فتح مكة وكان من فوارس قريش ثم استشهد في اليرموك؟",
+  "options": ["عكرمة بن أبي جهل", "صفوان بن أمية", "سهيل بن عمرو", "أبو سفيان بن حرب"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عكرمة بن أبي جهل", "عكرمة"]
+},
+{
+  "id": "is_sah_075",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "hard",
+  "question": "من هو الصحابي الذي يُقال إنه أول من قتل كافراً في سبيل الله؟",
+  "options": ["المقداد بن الأسود", "حمزة بن عبد المطلب", "علي بن أبي طالب", "الزبير بن العوام"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["المقداد بن الأسود", "المقداد", "المقداد بن عمرو"]
+},
+{
+  "id": "is_sah_076",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "hard",
+  "question": "من هو الصحابي الذي كان الشيطان يفر منه حين يقرأ القرآن؟",
+  "options": ["عباد بن بشر", "عاصم بن ثابت", "أبو دجانة", "حنظلة بن أبي عامر"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عباد بن بشر", "عباد"]
+},
+{
+  "id": "is_sah_077",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "hard",
+  "question": "من هو الصحابي الأنصاري الذي عرض على أخيه المهاجر يوم الهجرة أن يقاسمه ماله؟",
+  "options": ["سعد بن الربيع", "سعد بن معاذ", "سعد بن عبادة", "عبد الله بن رواحة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سعد بن الربيع", "سعد"]
+},
+{
+  "id": "is_sah_078",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "hard",
+  "question": "من هو الصحابي الذي كان من الثلاثة الذين نزل عندهم النبي في أول قدومه إلى المدينة؟",
+  "options": ["أبو الهيثم بن التيهان", "أبو أيوب الأنصاري", "عاصم بن عدي", "سعد بن خيثمة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أبو الهيثم بن التيهان", "أبو الهيثم", "مالك بن التيهان"]
+},
+{
+  "id": "is_sah_079",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "hard",
+  "question": "من هو الصحابي الذي طلب من النبي أن يصلي في بيته ليتخذه مصلى؟",
+  "options": ["عتبان بن مالك", "أبو أيوب الأنصاري", "سعد بن الربيع", "أبو طلحة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عتبان بن مالك", "عتبان"]
+},
+{
+  "id": "is_sah_080",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "hard",
+  "question": "من هو الصحابي الذي كان أول أمير لسرية في الإسلام؟",
+  "options": ["عبد الله بن جحش", "عبيدة بن الحارث", "حمزة بن عبد المطلب", "سعد بن أبي وقاص"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عبد الله بن جحش", "عبد الله"]
+},
+{
+  "id": "is_sah_081",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "hard",
+  "question": "من هو الصحابي الذي كان أول من بارز المشركين يوم بدر؟",
+  "options": ["عبيدة بن الحارث", "حمزة بن عبد المطلب", "علي بن أبي طالب", "الزبير بن العوام"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عبيدة بن الحارث", "عبيدة"]
+},
+{
+  "id": "is_sah_082",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "hard",
+  "question": "من هو الصحابي الأعرج الذي انطلق للجهاد يوم أحد وقتل شهيداً؟",
+  "options": ["عمرو بن الجموح", "عاصم بن ثابت", "أبو دجانة", "سعد بن الربيع"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عمرو بن الجموح", "عمرو"]
+},
+{
+  "id": "is_sah_083",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "hard",
+  "question": "من هو الصحابي المعروف بفارس رسول الله؟",
+  "options": ["أبو قتادة الأنصاري", "خالد بن الوليد", "الزبير بن العوام", "المقداد بن الأسود"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أبو قتادة الأنصاري", "أبو قتادة", "الحارث بن ربعي"]
+},
+{
+  "id": "is_sah_084",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "hard",
+  "question": "من هو الصحابي المعروف بصاحب غزوة ذي قرد ولحاقه بفارس المشركين على قدميه؟",
+  "options": ["سلمة بن الأكوع", "أبو قتادة", "سمرة بن جندب", "عمرو بن عبسة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سلمة بن الأكوع", "سلمة"]
+},
+{
+  "id": "is_sah_085",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "hard",
+  "question": "من هو الصحابي الذي طلب من النبي آية فأضاء الله له سوطه في الليل؟",
+  "options": ["الطفيل بن عمرو الدوسي", "ضمام بن ثعلبة", "عمرو بن عبسة", "أبو محذورة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الطفيل بن عمرو", "الطفيل", "الطفيل الدوسي"]
+},
+{
+  "id": "is_sah_086",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "hard",
+  "question": "من هو الصحابي الذي جاء يسأل النبي عن الإسلام فقال والله لا أزيد على هذا ولا أنقص؟",
+  "options": ["ضمام بن ثعلبة", "الطفيل بن عمرو", "عمرو بن عبسة", "وائل بن حجر"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ضمام بن ثعلبة", "ضمام"]
+},
+{
+  "id": "is_sah_087",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "hard",
+  "question": "من هو الصحابي الذي أذّن لرسول الله بمكة؟",
+  "options": ["أبو محذورة", "بلال بن رباح", "عبد الله بن زيد", "سعد القرظ"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أبو محذورة", "أبو محذورة الأعرج"]
+},
+{
+  "id": "is_sah_088",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "hard",
+  "question": "من هو الصحابي الذي قال عنه النبي إنه رابع أو خامس من أسلم؟",
+  "options": ["عمرو بن عبسة", "أبو ذر الغفاري", "المقداد بن الأسود", "صهيب الرومي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عمرو بن عبسة", "عمرو"]
+},
+{
+  "id": "is_sah_089",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "hard",
+  "question": "من هو الصحابي الذي مزق بجاد أمه وخرج مهاجراً إلى النبي؟",
+  "options": ["عبد الله ذو البجادين", "أبو ذر الغفاري", "سلمان الفارسي", "صهيب الرومي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ذو البجادين", "عبد الله ذو البجادين", "عبد الله"]
+},
+{
+  "id": "is_sah_090",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "hard",
+  "question": "من هو أول الصحابة الذين دُفنوا في البقيع؟",
+  "options": ["عثمان بن مظعون", "إبراهيم بن النبي", "أبو ذر الغفاري", "سعد بن معاذ"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عثمان بن مظعون", "عثمان"]
+},
+{
+  "id": "is_sah_091",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "impossible",
+  "question": "من هو الصحابي الذي اغتسل واستشهد يوم أحد قبل أن يصلي صلاة قط؟",
+  "options": ["ثابت بن الدحداح", "أصيرم عمرو بن ثابت", "عاصم بن ثابت", "عمرو بن الجموح"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ثابت بن الدحداح", "ثابت"]
+},
+{
+  "id": "is_sah_092",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "impossible",
+  "question": "من هو الصحابي الذي لم يسجد لله سجدة قط ثم دخل الجنة؟",
+  "options": ["أصيرم عمرو بن ثابت", "ثابت بن الدحداح", "سعد بن الربيع", "عمرو بن الجموح"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أصيرم", "عمرو بن ثابت", "أصيرم عمرو بن ثابت"]
+},
+{
+  "id": "is_sah_093",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "impossible",
+  "question": "من هو الصحابي الأعمى الذي نزلت فيه سورة عبس؟",
+  "options": ["عبد الله بن أم مكتوم", "عثمان بن مظعون", "أبو ذر الغفاري", "ابن مسعود"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عبد الله بن أم مكتوم", "ابن أم مكتوم", "عبد الله"]
+},
+{
+  "id": "is_sah_094",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "impossible",
+  "question": "من هو الصحابي الذي كان أول من بايع أبا بكر في السقيفة؟",
+  "options": ["بشير بن سعد", "عمر بن الخطاب", "أبو عبيدة بن الجراح", "سعد بن عبادة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بشير بن سعد", "بشير"]
+},
+{
+  "id": "is_sah_095",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "impossible",
+  "question": "من هو الصحابي ابن أخي خديجة الذي عاش مئة وعشرين سنة وأسلم يوم الفتح؟",
+  "options": ["حكيم بن حزام", "أبو سفيان بن الحارث", "العباس بن عبد المطلب", "نوفل بن الحارث"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["حكيم بن حزام", "حكيم"]
+},
+{
+  "id": "is_sah_096",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "impossible",
+  "question": "من هو الصحابي الذي قال فيه عمر بن الخطاب: لو أدركته لاستكتبته؟",
+  "options": ["متمم بن نويرة", "مالك بن نويرة", "زيد الخيل", "وائل بن حجر"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["متمم بن نويرة", "متمم"]
+},
+{
+  "id": "is_sah_097",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "impossible",
+  "question": "من هو الملك الحضرمي الذي وفد على النبي فكتب له كتاباً ومسح على رأسه؟",
+  "options": ["وائل بن حجر", "زيد الخيل", "الأشعث بن قيس", "جرير بن عبد الله"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["وائل بن حجر", "وائل"]
+},
+{
+  "id": "is_sah_098",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "impossible",
+  "question": "من هو الصحابي الفارس الذي سماه النبي زيد الخير؟",
+  "options": ["زيد الخيل", "زيد بن ثابت", "زيد بن حارثة", "زيد بن الخطاب"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["زيد الخيل", "زيد الخير"]
+},
+{
+  "id": "is_sah_099",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "impossible",
+  "question": "من هو سيد ثقيف الذي أسلم على يد النبي ثم قتله قومه عند عودته؟",
+  "options": ["عروة بن مسعود", "غيلان بن سلمة", "مسعود بن معتب", "كنانة بن عبد ياليل"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عروة بن مسعود", "عروة"]
+},
+{
+  "id": "is_sah_100",
+  "category": "islamic",
+  "subCategory": "sahaba",
+  "difficulty": "impossible",
+  "question": "من هو الصحابي الذي نزلت فيه آية (ووصينا الإنسان بوالديه إحسانا)؟",
+  "options": ["صرمة بن أنس", "عبد الله بن أم مكتوم", "سعد بن أبي وقاص", "عاصم بن عدي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["صرمة بن أنس", "صرمة", "صرمة بن أبي أنس"]
+} 
+]
