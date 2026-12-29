@@ -16,15 +16,15 @@ jobs:
           python-version: "3.11"
       - run: pip install requests
 
-      - name: Fix personality images via Wikipedia API
+      - name: Fix missing personality images via Wikipedia API
         run: |
           python3 - << 'EOF'
           import json, re, time
           from pathlib import Path
           import requests
 
-          p = Path("assets/questions/questions.json")
-          data = json.loads(p.read_text(encoding="utf-8"))
+          p = Path("question_bank/personalities.json")
+          data = json.loads(p.read_text(encoding="utf-8").lstrip("\ufeff"))
           session = requests.Session()
           session.headers.update({
               "User-Agent": "QuestionGameImageFixer/1.0 (https://github.com/Mohammadarour/question-game)"
@@ -75,7 +75,7 @@ jobs:
                           results[qid] = page["thumbnail"]["source"]
               return results
 
-          # جمع الشخصيات وتحديد اسم عربي وإنجليزي لكل سؤال
+          # نعالج فقط الأسئلة اللي imageUrl فيها فاضي (مثل p_imp_...)
           ar_map = {}
           en_map = {}
           fallback_search = []
@@ -83,18 +83,19 @@ jobs:
           for q in data:
               if q.get("category") != "personalities":
                   continue
+              if q.get("imageUrl") and str(q.get("imageUrl")).strip():
+                  continue
+
               qid = q.get("id")
               accepted = q.get("acceptedAnswers", [])
               options = q.get("options", [])
 
-              # الاسم العربي: أول عنصر فيه حروف عربية
               ar_name = next((a for a in accepted if is_arabic(a)), None)
               if not ar_name:
                   ar_name = next((o for o in options if is_arabic(o)), None)
               if not ar_name:
                   ar_name = q.get("question", "")
 
-              # الاسم الإنجليزي: أطول عنصر فيه حروف لاتينية
               en_candidates = [a for a in accepted if is_latin(a)]
               en_name = max(en_candidates, key=len) if en_candidates else None
 
@@ -104,20 +105,21 @@ jobs:
                   en_map[qid] = en_name
               fallback_search.append((qid, ar_name, en_name))
 
-          print(f"Personalities count: {len(fallback_search)}")
+          print(f"Questions needing images: {len(fallback_search)}")
+          if not fallback_search:
+              print("Nothing to fix.")
+              raise SystemExit(0)
 
           found = {}
-          # 1) ويكيبيديا العربية
-          found.update(batch_pageimages("ar.wikipedia.org", ar_map))
-          print(f"Found via Arabic Wikipedia: {len(found)}")
+          if ar_map:
+              found.update(batch_pageimages("ar.wikipedia.org", ar_map))
+              print(f"Found via Arabic Wikipedia: {len(found)}")
 
-          # 2) ويكيبيديا الإنجليزية للباقي
           remaining_en = {qid: t for qid, t in en_map.items() if qid not in found}
           if remaining_en:
               found.update(batch_pageimages("en.wikipedia.org", remaining_en))
               print(f"Total found after English Wikipedia: {len(found)}")
 
-          # 3) بحث احتياطي لأي شخصية لسا ما إلها صورة
           missing_ids = [qid for qid, _, _ in fallback_search if qid not in found]
           for qid in missing_ids:
               _, ar_name, en_name = next(x for x in fallback_search if x[0] == qid)
@@ -152,33 +154,47 @@ jobs:
               if q.get("category") != "personalities":
                   continue
               qid = q.get("id")
+              if q.get("imageUrl") and str(q.get("imageUrl")).strip():
+                  continue
               if qid in found:
-                  new_url = found[qid]
-                  if q.get("imageUrl") != new_url:
-                      q["imageUrl"] = new_url
-                      updated += 1
+                  q["imageUrl"] = found[qid]
+                  updated += 1
               else:
                   not_found.append(qid)
 
           if updated > 0:
               p.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-              print(f"✅ Updated {updated} image URLs.")
+              print(f"✅ Updated {updated} image URLs in question_bank/personalities.json")
           else:
               print("No URLs updated.")
 
           if not_found:
               print(f"\n⚠️ Still without image ({len(not_found)}): {', '.join(not_found)}")
           else:
-              print("\n🎉 All personality questions have verified images!")
+              print("\n🎉 All requested personality questions have verified images!")
           EOF
 
-      - name: Commit changes
+      - name: Sync all question_bank into questions.json and commit
         run: |
+          python3 - << 'EOF'
+          import json
+          from pathlib import Path
+          bank = Path("question_bank")
+          all_q = []
+          for f in sorted(bank.glob("*.json")):
+              d = json.loads(f.read_text(encoding="utf-8").lstrip("\ufeff"))
+              if isinstance(d, list):
+                  all_q.extend(d)
+          target = Path("assets/questions/questions.json")
+          target.write_text(json.dumps(all_q, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print(f"Synced {len(all_q)} questions to questions.json")
+          EOF
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add question_bank/personalities.json assets/questions/questions.json
           if [ -n "$(git status --porcelain)" ]; then
-            git add assets/questions/questions.json
-            git commit -m "Auto-fix personality image URLs via Wikipedia API"
+            git commit -m "Auto-fix missing personality image URLs via Wikipedia API"
             git push origin HEAD:main
             echo "Committed updates."
           else
