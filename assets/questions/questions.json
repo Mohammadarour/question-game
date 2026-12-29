@@ -11270,6 +11270,196 @@
     ]
   },
   {
+    "id": "h_imp_001",
+    "category": "history",
+    "subCategory": "islamic_history",
+    "difficulty": "impossible",
+    "question": "من هو مؤسس الدولة الصفوية؟",
+    "options": [
+      "الشاه إسماعيل الأول",
+      "نادر شاه",
+      "الشاه عباس الأول",
+      "كريم خان زند"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الشاه إسماعيل الأول",
+      "إسماعيل الأول",
+      "Shah Ismail I"
+    ]
+  },
+  {
+    "id": "h_imp_002",
+    "category": "history",
+    "subCategory": "islamic_history",
+    "difficulty": "impossible",
+    "question": "من هو آخر خلفاء الأندلس من بني أمية؟",
+    "options": [
+      "هشام الثالث",
+      "عبد الرحمن الناصر",
+      "الحكم المستنصر",
+      "محمد الثاني عشر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "هشام الثالث",
+      "Hisham III"
+    ]
+  },
+  {
+    "id": "h_imp_003",
+    "category": "history",
+    "subCategory": "world_history",
+    "difficulty": "impossible",
+    "question": "من هو الملاح البرتغالي الذي اكتشف طريق رأس الرجاء الصالح؟",
+    "options": [
+      "بارتولوميو دياز",
+      "فاسكو دا غاما",
+      "كريستوفر كولومبوس",
+      "فرديناند ماجلان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بارتولوميو دياز",
+      "دياز",
+      "Bartolomeu Dias"
+    ]
+  },
+  {
+    "id": "h_imp_004",
+    "category": "history",
+    "subCategory": "world_history",
+    "difficulty": "impossible",
+    "question": "من هو القائد القرطاجي الذي عبر جبال الألب لمهاجمة روما؟",
+    "options": [
+      "حنبعل",
+      "الإسكندر الأكبر",
+      "يوليوس قيصر",
+      "نابليون بونابرت"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "حنبعل",
+      "هانيبال",
+      "Hannibal"
+    ]
+  },
+  {
+    "id": "h_imp_005",
+    "category": "history",
+    "subCategory": "islamic_history",
+    "difficulty": "impossible",
+    "question": "من هو الخليفة العباسي الذي أسس مدينة بغداد؟",
+    "options": [
+      "أبو جعفر المنصور",
+      "هارون الرشيد",
+      "المأمون",
+      "المعتصم بالله"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أبو جعفر المنصور",
+      "المنصور",
+      "Abu Ja'far al-Mansur"
+    ]
+  },
+  {
+    "id": "h_imp_006",
+    "category": "history",
+    "subCategory": "islamic_history",
+    "difficulty": "impossible",
+    "question": "ما اسم المعركة التي وقعت عام 751م بين العباسيين والصينيين؟",
+    "options": [
+      "معركة نهر طلاس",
+      "معركة عين جالوت",
+      "معركة الزلاقة",
+      "معركة حطين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "معركة نهر طلاس",
+      "معركة طلاس",
+      "طلاس",
+      "Battle of Talas"
+    ]
+  },
+  {
+    "id": "h_imp_007",
+    "category": "history",
+    "subCategory": "world_history",
+    "difficulty": "impossible",
+    "question": "من هو البحار الإنجليزي الذي وصل إلى الساحل الشرقي لأستراليا؟",
+    "options": [
+      "جيمس كوك",
+      "فرديناند ماجلان",
+      "فاسكو دا غاما",
+      "كريستوفر كولومبوس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جيمس كوك",
+      "كوك",
+      "James Cook"
+    ]
+  },
+  {
+    "id": "h_imp_008",
+    "category": "history",
+    "subCategory": "islamic_history",
+    "difficulty": "impossible",
+    "question": "من هو آخر ملوك غرناطة؟",
+    "options": [
+      "أبو عبد الله الصغير",
+      "محمد الفاتح",
+      "صلاح الدين الأيوبي",
+      "السلطان سليم الأول"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أبو عبد الله الصغير",
+      "محمد الثاني عشر",
+      "Boabdil"
+    ]
+  },
+  {
+    "id": "h_imp_009",
+    "category": "history",
+    "subCategory": "islamic_history",
+    "difficulty": "impossible",
+    "question": "من هو أول خليفة أموي أعلن الخلافة في الأندلس؟",
+    "options": [
+      "عبد الرحمن الناصر",
+      "هشام الثالث",
+      "عبد الرحمن الداخل",
+      "الحكم المستنصر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عبد الرحمن الناصر",
+      "عبد الرحمن الثالث",
+      "Abd al-Rahman III"
+    ]
+  },
+  {
+    "id": "h_imp_010",
+    "category": "history",
+    "subCategory": "islamic_history",
+    "difficulty": "impossible",
+    "question": "من هو القائد المسلم الذي فتح بلاد السند؟",
+    "options": [
+      "محمد بن القاسم الثقفي",
+      "قتيبة بن مسلم",
+      "عقبة بن نافع",
+      "طارق بن زياد"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "محمد بن القاسم الثقفي",
+      "محمد بن القاسم",
+      "Muhammad bin Qasim"
+    ]
+  },
+  {
     "id": "g_map_001",
     "category": "geography",
     "subCategory": "maps",
