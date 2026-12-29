@@ -1892,5 +1892,105 @@
       "اثنتا عشرة",
       "12 جولة"
     ]
-  }
-]
+  }, 
+  {
+  "id": "sp_imp_001",
+  "category": "sports",
+  "subCategory": "football",
+  "difficulty": "impossible",
+  "question": "من هو أول لاعب يفوز بجائزة الكرة الذهبية؟",
+  "options": ["ستانلي ماثيوز", "ألفريدو دي ستيفانو", "فرينك بوشكاش", "يوهان كرويف"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ستانلي ماثيوز", "ماثيوز", "Stanley Matthews"]
+},
+{
+  "id": "sp_imp_002",
+  "category": "sports",
+  "subCategory": "football",
+  "difficulty": "impossible",
+  "question": "من هو اللاعب المجري الذي سجل أربعة أهداف في نهائي دوري أبطال أوروبا عام 1960؟",
+  "options": ["فرينك بوشكاش", "ألفريدو دي ستيفانو", "بيليه", "دييغو مارادونا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["فرينك بوشكاش", "بوشكاش", "Ferenc Puskás"]
+},
+{
+  "id": "sp_imp_003",
+  "category": "sports",
+  "subCategory": "football",
+  "difficulty": "impossible",
+  "question": "من هو اللاعب البرازيلي الملقب بالطائر الصغير؟",
+  "options": ["جارينشا", "بيليه", "رونالدينيو", "ريفالدو"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جارينشا", "Garrincha"]
+},
+{
+  "id": "sp_imp_004",
+  "category": "sports",
+  "subCategory": "basketball",
+  "difficulty": "impossible",
+  "question": "من هو لاعب كرة السلة الذي سجل 100 نقطة في مباراة واحدة بدوري NBA؟",
+  "options": ["ويلت تشامبرلين", "مايكل جوردان", "كوبي براينت", "كريم عبد الجبار"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ويلت تشامبرلين", "تشامبرلين", "Wilt Chamberlain"]
+},
+{
+  "id": "sp_imp_005",
+  "category": "sports",
+  "subCategory": "tennis",
+  "difficulty": "impossible",
+  "question": "من هو أول فائز ببطولة ويمبلدون للتنس؟",
+  "options": ["سبنسر غور", "روجر فيدرر", "بيورن بورغ", "رود ليفر"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سبنسر غور", "Spencer Gore"]
+},
+{
+  "id": "sp_imp_006",
+  "category": "sports",
+  "subCategory": "athletics",
+  "difficulty": "impossible",
+  "question": "من هو أول عداء يكسر حاجز أربع دقائق في سباق الميل؟",
+  "options": ["روجر بانيسر", "يوسين بولت", "هايلي جبريسيلاسي", "إيميل زاتوبيك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["روجر بانيسر", "Roger Bannister"]
+},
+{
+  "id": "sp_imp_007",
+  "category": "sports",
+  "subCategory": "football",
+  "difficulty": "impossible",
+  "question": "من هو اللاعب البرازيلي الذي فاز بكأس العالم كلاعب وكمدرب؟",
+  "options": ["ماريو زاغالو", "فرانز بيكنباور", "بيليه", "دييغو مارادونا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ماريو زاغالو", "زاغالو", "Mário Zagallo"]
+},
+{
+  "id": "sp_imp_008",
+  "category": "sports",
+  "subCategory": "motorsport",
+  "difficulty": "impossible",
+  "question": "من هو أول بطل عالم في رياضة الفورمولا 1؟",
+  "options": ["جوزيبي فارينا", "خوان مانويل فانجيو", "مايكل شوماخر", "أيرتون سينا"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جوزيبي فارينا", "فارينا", "Giuseppe Farina"]
+},
+{
+  "id": "sp_imp_009",
+  "category": "sports",
+  "subCategory": "boxing",
+  "difficulty": "impossible",
+  "question": "من هو أول خصم واجه محمد علي كلاي في مسيرته الاحترافية؟",
+  "options": ["توني هانسيغر", "جو فريزر", "سوني ليستون", "مايك تايسون"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["توني هانسيغر", "Tunney Hunsaker"]
+},
+{
+  "id": "sp_imp_010",
+  "category": "sports",
+  "subCategory": "tennis",
+  "difficulty": "impossible",
+  "question": "من هي أول فائزة ببطولة ويمبلدون للسيدات؟",
+  "options": ["مود واتسون", "سيرينا ويليامز", "مارتينا نافراتيلوفا", "شتيفي غراف"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["مود واتسون", "Maud Watson"]
+}
+] 
