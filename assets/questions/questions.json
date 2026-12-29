@@ -17571,6 +17571,212 @@
     ]
   },
   {
+    "id": "p_imp_001",
+    "category": "personalities",
+    "subCategory": "science",
+    "difficulty": "impossible",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "",
+    "options": [
+      "سرينيفاسا رامانوجان",
+      "كارل فريدريش غاوس",
+      "ليونهارت أويلر",
+      "أرخميدس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سرينيفاسا رامانوجان",
+      "رامانوجان",
+      "Srinivasa Ramanujan",
+      "Ramanujan"
+    ]
+  },
+  {
+    "id": "p_imp_002",
+    "category": "personalities",
+    "subCategory": "science",
+    "difficulty": "impossible",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "",
+    "options": [
+      "إيمي نويثر",
+      "ماري كوري",
+      "روزاليند فرانكلين",
+      "ليز مايتنر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إيمي نويثر",
+      "ايمي نويثر",
+      "Emmy Noether",
+      "Noether"
+    ]
+  },
+  {
+    "id": "p_imp_003",
+    "category": "personalities",
+    "subCategory": "science",
+    "difficulty": "impossible",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "",
+    "options": [
+      "روزاليند فرانكلين",
+      "ماري كوري",
+      "باربرا مكلينتوك",
+      "ريتا ليفي مونتالسيني"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "روزاليند فرانكلين",
+      "روزاليند",
+      "Rosalind Franklin",
+      "Franklin"
+    ]
+  },
+  {
+    "id": "p_imp_004",
+    "category": "personalities",
+    "subCategory": "science",
+    "difficulty": "impossible",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "",
+    "options": [
+      "ماكس بلانك",
+      "ألبرت أينشتاين",
+      "نيلز بور",
+      "فيرنر هايزنبرغ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ماكس بلانك",
+      "بلانك",
+      "Max Planck",
+      "Planck"
+    ]
+  },
+  {
+    "id": "p_imp_005",
+    "category": "personalities",
+    "subCategory": "science",
+    "difficulty": "impossible",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "",
+    "options": [
+      "نيلز بور",
+      "إرنست رذرفورد",
+      "جيمس شادويك",
+      "فيرنر هايزنبرغ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نيلز بور",
+      "بور",
+      "Niels Bohr",
+      "Bohr"
+    ]
+  },
+  {
+    "id": "p_imp_006",
+    "category": "personalities",
+    "subCategory": "football",
+    "difficulty": "impossible",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "",
+    "options": [
+      "ألفريدو دي ستيفانو",
+      "فرينك بوشكاش",
+      "راؤول غونزاليس",
+      "كريستيانو رونالدو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ألفريدو دي ستيفانو",
+      "دي ستيفانو",
+      "Alfredo Di Stefano",
+      "Di Stefano"
+    ]
+  },
+  {
+    "id": "p_imp_007",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "impossible",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "",
+    "options": [
+      "باستر كيتون",
+      "تشارلي شابلن",
+      "هارولد لويد",
+      "ستان لوريل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "باستر كيتون",
+      "كيتون",
+      "Buster Keaton"
+    ]
+  },
+  {
+    "id": "p_imp_008",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "impossible",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "",
+    "options": [
+      "أودري هيبورن",
+      "مارلين مونرو",
+      "غريس كيلي",
+      "إليزابيث تايلور"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أودري هيبورن",
+      "اودري هيبورن",
+      "Audrey Hepburn"
+    ]
+  },
+  {
+    "id": "p_imp_009",
+    "category": "personalities",
+    "subCategory": "acting",
+    "difficulty": "impossible",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "",
+    "options": [
+      "هيدي لامار",
+      "مارلين مونرو",
+      "ريتا هايورث",
+      "غريتا غاربو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "هيدي لامار",
+      "Hedy Lamarr"
+    ]
+  },
+  {
+    "id": "p_imp_010",
+    "category": "personalities",
+    "subCategory": "science",
+    "difficulty": "impossible",
+    "question": "من الشخص الظاهر في الصورة؟",
+    "imageUrl": "",
+    "options": [
+      "جيمس كليرك ماكسويل",
+      "مايكل فاراداي",
+      "إسحاق نيوتن",
+      "لورد كلفن"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جيمس كليرك ماكسويل",
+      "ماكسويل",
+      "James Clerk Maxwell",
+      "Maxwell"
+    ]
+  },
+  {
     "id": "s_001",
     "category": "science",
     "subCategory": "biology",
