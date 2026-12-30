@@ -15129,6 +15129,1923 @@
     ]
   },
   {
+    "id": "is_quran_001",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "easy",
+    "question": "كم عدد سور القرآن الكريم؟",
+    "options": [
+      "114",
+      "110",
+      "120",
+      "100"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "114",
+      "١١٤",
+      "مئة وأربعة عشر",
+      "مائة وأربعة عشر",
+      "مئة واربعة عشر"
+    ]
+  },
+  {
+    "id": "is_quran_002",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "easy",
+    "question": "ما هي أطول سورة في القرآن الكريم؟",
+    "options": [
+      "البقرة",
+      "آل عمران",
+      "النساء",
+      "الأعراف"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البقرة",
+      "سورة البقرة"
+    ]
+  },
+  {
+    "id": "is_quran_003",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "easy",
+    "question": "ما هي السورة التي تُلقب بأم الكتاب؟",
+    "options": [
+      "الفاتحة",
+      "البقرة",
+      "يس",
+      "الإخلاص"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الفاتحة",
+      "سورة الفاتحة",
+      "فاتحة الكتاب"
+    ]
+  },
+  {
+    "id": "is_quran_004",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "easy",
+    "question": "ما هي السورة الوحيدة التي لا تبدأ بالبسملة؟",
+    "options": [
+      "التوبة",
+      "النمل",
+      "الأنفال",
+      "الفتح"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "التوبة",
+      "سورة التوبة",
+      "براءة"
+    ]
+  },
+  {
+    "id": "is_quran_005",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "easy",
+    "question": "من هو أول الأنبياء والمرسلين؟",
+    "options": [
+      "آدم",
+      "نوح",
+      "إبراهيم",
+      "إدريس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "آدم",
+      "ادم",
+      "سيدنا آدم"
+    ]
+  },
+  {
+    "id": "is_quran_006",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "easy",
+    "question": "من هو النبي الذي ابتلعه الحوت؟",
+    "options": [
+      "يونس",
+      "أيوب",
+      "يوسف",
+      "هود"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "يونس",
+      "يونس عليه السلام",
+      "ذو النون",
+      "سيدنا يونس"
+    ]
+  },
+  {
+    "id": "is_quran_007",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "easy",
+    "question": "من هو النبي الذي كلمه الله مباشرة؟",
+    "options": [
+      "موسى",
+      "إبراهيم",
+      "عيسى",
+      "نوح"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "موسى",
+      "سيدنا موسى",
+      "موسى بن عمران"
+    ]
+  },
+  {
+    "id": "is_quran_008",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "easy",
+    "question": "من هو خاتم الأنبياء والمرسلين؟",
+    "options": [
+      "محمد صلى الله عليه وسلم",
+      "عيسى",
+      "موسى",
+      "إبراهيم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "محمد",
+      "سيدنا محمد",
+      "محمد صلى الله عليه وسلم",
+      "رسول الله"
+    ]
+  },
+  {
+    "id": "is_quran_009",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "ما هي السورة التي تعدل ثلث القرآن؟",
+    "options": [
+      "الإخلاص",
+      "الفاتحة",
+      "الكافرون",
+      "الزلزلة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الإخلاص",
+      "سورة الإخلاص",
+      "الاخلاص",
+      "قل هو الله أحد"
+    ]
+  },
+  {
+    "id": "is_quran_010",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "ما هي السورة التي ذُكرت فيها البسملة مرتين؟",
+    "options": [
+      "النمل",
+      "التوبة",
+      "هود",
+      "الأنفال"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النمل",
+      "سورة النمل"
+    ]
+  },
+  {
+    "id": "is_quran_011",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "ما هي السورة التي تُلقب بقلب القرآن؟",
+    "options": [
+      "يس",
+      "الرحمن",
+      "الكهف",
+      "الملك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "يس",
+      "سورة يس",
+      "ياسين"
+    ]
+  },
+  {
+    "id": "is_quran_012",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "في أي سورة توجد آية الكرسي؟",
+    "options": [
+      "البقرة",
+      "آل عمران",
+      "النساء",
+      "المائدة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البقرة",
+      "سورة البقرة"
+    ]
+  },
+  {
+    "id": "is_quran_013",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "medium",
+    "question": "من هو النبي الذي بنى السفينة بأمر الله؟",
+    "options": [
+      "نوح",
+      "هود",
+      "صالح",
+      "يونس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نوح",
+      "سيدنا نوح",
+      "نوح عليه السلام"
+    ]
+  },
+  {
+    "id": "is_quran_014",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "medium",
+    "question": "من هو النبي الذي أُرسل إلى قوم عاد؟",
+    "options": [
+      "هود",
+      "صالح",
+      "شعيب",
+      "لوط"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "هود",
+      "سيدنا هود",
+      "هود عليه السلام"
+    ]
+  },
+  {
+    "id": "is_quran_015",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "medium",
+    "question": "من هو النبي الذي أُرسل إلى قوم ثمود؟",
+    "options": [
+      "صالح",
+      "هود",
+      "شعيب",
+      "موسى"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "صالح",
+      "سيدنا صالح",
+      "صالح عليه السلام"
+    ]
+  },
+  {
+    "id": "is_quran_016",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "medium",
+    "question": "من هو النبي الذي سُخرت له الريح والجن وأُعطي مُلكًا عظيمًا؟",
+    "options": [
+      "سليمان",
+      "داود",
+      "يوسف",
+      "موسى"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سليمان",
+      "سيدنا سليمان",
+      "سليمان عليه السلام"
+    ]
+  },
+  {
+    "id": "is_quran_017",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي السورة التي تُلقب بعروس القرآن؟",
+    "options": [
+      "الرحمن",
+      "يس",
+      "الملك",
+      "مريم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الرحمن",
+      "سورة الرحمن"
+    ]
+  },
+  {
+    "id": "is_quran_018",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي السورة التي تُسمى سورة بني إسرائيل؟",
+    "options": [
+      "الإسراء",
+      "الكهف",
+      "طه",
+      "الأنبياء"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الإسراء",
+      "الاسراء",
+      "سورة الإسراء",
+      "بني إسرائيل"
+    ]
+  },
+  {
+    "id": "is_quran_019",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي السورة التي تُسمى سورة النساء الصغرى؟",
+    "options": [
+      "الطلاق",
+      "التحريم",
+      "المجادلة",
+      "الطلاق"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الطلاق",
+      "سورة الطلاق"
+    ]
+  },
+  {
+    "id": "is_quran_020",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي السورة التي تُسمى سورة المؤمن؟",
+    "options": [
+      "غافر",
+      "فصلت",
+      "الشورى",
+      "الزخرف"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "غافر",
+      "سورة غافر",
+      "سورة المؤمن"
+    ]
+  },
+  {
+    "id": "is_quran_021",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي السورة التي تعدل ربع القرآن؟",
+    "options": [
+      "الكافرون",
+      "الإخلاص",
+      "الزلزلة",
+      "الفاتحة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكافرون",
+      "سورة الكافرون",
+      "قل يا أيها الكافرون"
+    ]
+  },
+  {
+    "id": "is_quran_022",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما اسم أطول آية في القرآن الكريم؟",
+    "options": [
+      "آية الدين",
+      "آية الكرسي",
+      "آية النور",
+      "آية المواريث"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "آية الدين",
+      "اية الدين",
+      "الدين",
+      "آية الداين"
+    ]
+  },
+  {
+    "id": "is_quran_023",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي أقصر سورة في القرآن الكريم من حيث عدد الكلمات؟",
+    "options": [
+      "الكوثر",
+      "العصر",
+      "النصر",
+      "الإخلاص"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكوثر",
+      "سورة الكوثر"
+    ]
+  },
+  {
+    "id": "is_quran_024",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "في أي سورة وردت قصة أصحاب الكهف؟",
+    "options": [
+      "الكهف",
+      "مريم",
+      "طه",
+      "القصص"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكهف",
+      "سورة الكهف"
+    ]
+  },
+  {
+    "id": "is_quran_025",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "impossible",
+    "question": "ما هي السورة التي تُلقب بسورة النِّعَم؟",
+    "options": [
+      "النحل",
+      "الإسراء",
+      "المؤمنون",
+      "لقمان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النحل",
+      "سورة النحل"
+    ]
+  },
+  {
+    "id": "is_quran_026",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "easy",
+    "question": "كم عدد أركان الإسلام؟",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "5",
+      "خمسة",
+      "خمس"
+    ]
+  },
+  {
+    "id": "is_quran_027",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "easy",
+    "question": "كم عدد أركان الإيمان؟",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "7"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "6",
+      "ستة",
+      "ست"
+    ]
+  },
+  {
+    "id": "is_quran_028",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "easy",
+    "question": "في أي شهر فُرض صيام رمضان؟",
+    "options": [
+      "رمضان",
+      "شعبان",
+      "رجب",
+      "محرم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "رمضان",
+      "شهر رمضان",
+      "رمضان المبارك"
+    ]
+  },
+  {
+    "id": "is_quran_029",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "easy",
+    "question": "كم عدد الصلوات المفروضة في اليوم والليلة؟",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "5",
+      "خمسة",
+      "خمس",
+      "خمس صلوات"
+    ]
+  },
+  {
+    "id": "is_quran_030",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "easy",
+    "question": "ما هي الصلاة التي ليس فيها ركوع ولا سجود؟",
+    "options": [
+      "صلاة الجنازة",
+      "صلاة الفجر",
+      "صلاة الكسوف",
+      "صلاة الاستسقاء"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الجنازة",
+      "صلاة الجنازة",
+      "جنازة"
+    ]
+  },
+  {
+    "id": "is_quran_031",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "easy",
+    "question": "ما هو أول شهر في السنة الهجرية؟",
+    "options": [
+      "محرم",
+      "رمضان",
+      "رجب",
+      "شوال"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "محرم",
+      "شهر محرم",
+      "المحرم"
+    ]
+  },
+  {
+    "id": "is_quran_032",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "easy",
+    "question": "من هو النبي الذي ابتلاه الله بالمرض وصبر؟",
+    "options": [
+      "أيوب",
+      "يونس",
+      "يوسف",
+      "يعقوب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أيوب",
+      "ايوب",
+      "سيدنا أيوب"
+    ]
+  },
+  {
+    "id": "is_quran_033",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "easy",
+    "question": "من هو النبي الذي ألقي في النار فجعلها الله برداً وسلاماً؟",
+    "options": [
+      "إبراهيم",
+      "موسى",
+      "نوح",
+      "صالح"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إبراهيم",
+      "ابراهيم",
+      "سيدنا إبراهيم"
+    ]
+  },
+  {
+    "id": "is_quran_034",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "easy",
+    "question": "من هو النبي الذي فداه الله بذبح عظيم؟",
+    "options": [
+      "إسماعيل",
+      "إسحاق",
+      "يعقوب",
+      "يوسف"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إسماعيل",
+      "اسماعيل",
+      "سيدنا إسماعيل"
+    ]
+  },
+  {
+    "id": "is_quran_035",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "easy",
+    "question": "من هو النبي الذي أُعطي الزبور؟",
+    "options": [
+      "داود",
+      "سليمان",
+      "موسى",
+      "عيسى"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "داود",
+      "سيدنا داود",
+      "داوود"
+    ]
+  },
+  {
+    "id": "is_quran_036",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "easy",
+    "question": "ما اسم الكتاب الذي أنزل على موسى؟",
+    "options": [
+      "التوراة",
+      "الإنجيل",
+      "الزبور",
+      "القرآن"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "التوراة",
+      "التوراه",
+      "توراة"
+    ]
+  },
+  {
+    "id": "is_quran_037",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "easy",
+    "question": "ما اسم الكتاب الذي أنزل على عيسى؟",
+    "options": [
+      "الإنجيل",
+      "التوراة",
+      "الزبور",
+      "الصحف"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الإنجيل",
+      "الانجيل",
+      "إنجيل"
+    ]
+  },
+  {
+    "id": "is_quran_038",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "easy",
+    "question": "كم عدد أجزاء القرآن الكريم؟",
+    "options": [
+      "30",
+      "20",
+      "40",
+      "60"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "30",
+      "ثلاثون",
+      "ثلاثين",
+      "30 جزء"
+    ]
+  },
+  {
+    "id": "is_quran_039",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "easy",
+    "question": "ما اسم الملك الموكل بالوحي؟",
+    "options": [
+      "جبريل",
+      "ميكائيل",
+      "إسرافيل",
+      "عزرائيل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جبريل",
+      "جبرائيل",
+      "سيدنا جبريل",
+      "الروح الأمين"
+    ]
+  },
+  {
+    "id": "is_quran_040",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "easy",
+    "question": "ما اسم الملك الموكل بالمطر والنبات؟",
+    "options": [
+      "ميكائيل",
+      "جبريل",
+      "إسرافيل",
+      "مالك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ميكائيل",
+      "ميكال",
+      "سيدنا ميكائيل"
+    ]
+  },
+  {
+    "id": "is_quran_041",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "easy",
+    "question": "ما اسم الملك الموكل بقبض الأرواح؟",
+    "options": [
+      "عزرائيل",
+      "جبريل",
+      "إسرافيل",
+      "رضوان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عزرائيل",
+      "ملك الموت",
+      "سيدنا عزرائيل"
+    ]
+  },
+  {
+    "id": "is_quran_042",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "easy",
+    "question": "كم عدد ركعات صلاة الفجر المفروضة؟",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "2",
+      "اثنتين",
+      "اثنان",
+      "ركعتان",
+      "ركعتين"
+    ]
+  },
+  {
+    "id": "is_quran_043",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "easy",
+    "question": "كم عدد ركعات صلاة المغرب المفروضة؟",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "3",
+      "ثلاث",
+      "ثلاثة",
+      "ثلاث ركعات"
+    ]
+  },
+  {
+    "id": "is_quran_044",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "easy",
+    "question": "كم عدد ركعات صلاة العشاء المفروضة؟",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "4",
+      "أربع",
+      "أربعة",
+      "اربع",
+      "اربعة"
+    ]
+  },
+  {
+    "id": "is_quran_045",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "easy",
+    "question": "ما اسم الغار الذي نزل فيه الوحي على النبي أول مرة؟",
+    "options": [
+      "غار حراء",
+      "غار ثور",
+      "غار الكهف",
+      "غار أحد"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "حراء",
+      "غار حراء",
+      "جبل النور"
+    ]
+  },
+  {
+    "id": "is_quran_046",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "easy",
+    "question": "كم عدد الأشهر الحرم في السنة؟",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "4",
+      "أربعة",
+      "اربعة",
+      "أربع",
+      "اربع"
+    ]
+  },
+  {
+    "id": "is_quran_047",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "easy",
+    "question": "ما اسم الصلاة التي تجب عند حدوث الزلازل والكسوف؟",
+    "options": [
+      "صلاة الكسوف",
+      "صلاة الجنازة",
+      "صلاة الاستخارة",
+      "صلاة العيد"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكسوف",
+      "صلاة الكسوف",
+      "الكسوف والخسوف"
+    ]
+  },
+  {
+    "id": "is_quran_048",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "medium",
+    "question": "من هو النبي الذي كفل مريم عليها السلام؟",
+    "options": [
+      "زكريا",
+      "يحيى",
+      "عيسى",
+      "يوسف"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "زكريا",
+      "سيدنا زكريا",
+      "زكريا عليه السلام"
+    ]
+  },
+  {
+    "id": "is_quran_049",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "ما هي السورة التي نزلت في صلح الحديبية؟",
+    "options": [
+      "الفتح",
+      "النصر",
+      "الأنفال",
+      "التوبة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الفتح",
+      "سورة الفتح"
+    ]
+  },
+  {
+    "id": "is_quran_050",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "ما هي السورة التي نزلت في غزوة بدر؟",
+    "options": [
+      "الأنفال",
+      "الفتح",
+      "آل عمران",
+      "الأحزاب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأنفال",
+      "الانفال",
+      "سورة الأنفال"
+    ]
+  },
+  {
+    "id": "is_quran_051",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "ما هي السورة التي نزلت في غزوة أحد؟",
+    "options": [
+      "آل عمران",
+      "الأنفال",
+      "الفتح",
+      "الأحزاب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "آل عمران",
+      "ال عمران",
+      "سورة آل عمران"
+    ]
+  },
+  {
+    "id": "is_quran_052",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "ما هي السورة التي نزلت في حادثة الملاعنة؟",
+    "options": [
+      "المجادلة",
+      "الطلاق",
+      "التحريم",
+      "النور"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المجادلة",
+      "المجادله",
+      "سورة المجادلة"
+    ]
+  },
+  {
+    "id": "is_quran_053",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "ما هي السورة التي تبدأ بقوله تعالى (قد أفلح المؤمنون)؟",
+    "options": [
+      "المؤمنون",
+      "الأنبياء",
+      "النور",
+      "السجدة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المؤمنون",
+      "سورة المؤمنون"
+    ]
+  },
+  {
+    "id": "is_quran_054",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "medium",
+    "question": "من هو النبي الذي أُرسل إلى أهل مدين؟",
+    "options": [
+      "شعيب",
+      "صالح",
+      "هود",
+      "لوط"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "شعيب",
+      "سيدنا شعيب",
+      "شعيب عليه السلام"
+    ]
+  },
+  {
+    "id": "is_quran_055",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "medium",
+    "question": "من هو النبي الذي كفلته آسيا امرأة فرعون؟",
+    "options": [
+      "موسى",
+      "هارون",
+      "يوسف",
+      "عيسى"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "موسى",
+      "سيدنا موسى",
+      "موسى بن عمران"
+    ]
+  },
+  {
+    "id": "is_quran_056",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "medium",
+    "question": "من هو النبي الذي ذُكر اسمه في القرآن 25 مرة؟",
+    "options": [
+      "عيسى",
+      "موسى",
+      "إبراهيم",
+      "نوح"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عيسى",
+      "سيدنا عيسى",
+      "المسيح عيسى",
+      "عيسى ابن مريم"
+    ]
+  },
+  {
+    "id": "is_quran_057",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "medium",
+    "question": "من هو النبي الذي خرّ صعقاً عندما تجلى الله للجبل؟",
+    "options": [
+      "موسى",
+      "عيسى",
+      "داود",
+      "سليمان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "موسى",
+      "سيدنا موسى",
+      "موسى بن عمران"
+    ]
+  },
+  {
+    "id": "is_quran_058",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "ما هي السورة التي ذُكرت فيها قصة طالوت وجالوت؟",
+    "options": [
+      "البقرة",
+      "آل عمران",
+      "النساء",
+      "المائدة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البقرة",
+      "سورة البقرة"
+    ]
+  },
+  {
+    "id": "is_quran_059",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "ما هي السورة التي تبدأ بقوله تعالى (يا أيها النبي لم تحرم)؟",
+    "options": [
+      "التحريم",
+      "الطلاق",
+      "المجادلة",
+      "الحشر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "التحريم",
+      "سورة التحريم"
+    ]
+  },
+  {
+    "id": "is_quran_060",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "ما هي السورة التي تُلقب بسورة التوديع؟",
+    "options": [
+      "النصر",
+      "الفتح",
+      "التوبة",
+      "الوداع"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النصر",
+      "سورة النصر"
+    ]
+  },
+  {
+    "id": "is_quran_061",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "ما هي السورة التي وردت فيها قصة أصحاب السبت؟",
+    "options": [
+      "الأعراف",
+      "الكهف",
+      "النمل",
+      "القصص"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأعراف",
+      "الاعراف",
+      "سورة الأعراف"
+    ]
+  },
+  {
+    "id": "is_quran_062",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "ما هي السورة التي تُلقب بسورة بني النضير؟",
+    "options": [
+      "الحشر",
+      "الأحزاب",
+      "الفتح",
+      "التوبة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الحشر",
+      "سورة الحشر"
+    ]
+  },
+  {
+    "id": "is_quran_063",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "ما هي أول سورة في جزء عمّ (الجزء الثلاثين)؟",
+    "options": [
+      "النبأ",
+      "النازعات",
+      "عبس",
+      "التكوير"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النبأ",
+      "النبأ العظيم",
+      "سورة النبأ",
+      "عم يتساءلون"
+    ]
+  },
+  {
+    "id": "is_quran_064",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "medium",
+    "question": "ما اسم الملكين اللذين يسألان العبد في القبر؟",
+    "options": [
+      "منكر ونكير",
+      "هاروت وماروت",
+      "جبريل وميكائيل",
+      "رضوان ومالك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "منكر ونكير",
+      "منكر و نكير",
+      "منكر",
+      "نكير"
+    ]
+  },
+  {
+    "id": "is_quran_065",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "في أي ليلة أُنزل القرآن الكريم جملة واحدة إلى السماء الدنيا؟",
+    "options": [
+      "ليلة القدر",
+      "ليلة الإسراء",
+      "ليلة النصف من شعبان",
+      "ليلة عرفة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "القدر",
+      "ليلة القدر",
+      "ليله القدر"
+    ]
+  },
+  {
+    "id": "is_quran_066",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "كم سنة لبث أصحاب الكهف في كهفهم كما ذكر القرآن؟",
+    "options": [
+      "309",
+      "300",
+      "350",
+      "200"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "309",
+      "ثلاثمئة وتسع",
+      "ثلاثمائة وتسع",
+      "ثلاثمئة وتسع سنوات",
+      "309 سنوات"
+    ]
+  },
+  {
+    "id": "is_quran_067",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "medium",
+    "question": "كم عدد ركعات السنن الرواتب المؤكدة في اليوم والليلة؟",
+    "options": [
+      "12",
+      "10",
+      "8",
+      "14"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "12",
+      "اثنتا عشرة",
+      "12 ركعة",
+      "اثنا عشر"
+    ]
+  },
+  {
+    "id": "is_quran_068",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "medium",
+    "question": "ما هي السورة التي تُلقب بالمنجية وتشفع لصاحبها؟",
+    "options": [
+      "الملك",
+      "يس",
+      "الكهف",
+      "الرحمن"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الملك",
+      "سورة الملك",
+      "تبارك"
+    ]
+  },
+  {
+    "id": "is_quran_069",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "medium",
+    "question": "ما اسم الملك الموكل بالنفخ في الصور يوم القيامة؟",
+    "options": [
+      "إسرافيل",
+      "جبريل",
+      "ميكائيل",
+      "عزرائيل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إسرافيل",
+      "اسرافيل",
+      "سيدنا إسرافيل"
+    ]
+  },
+  {
+    "id": "is_quran_070",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي السورة التي تُلقب بسورة العقود؟",
+    "options": [
+      "المائدة",
+      "الأنفال",
+      "التوبة",
+      "الفتح"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المائدة",
+      "سورة المائدة"
+    ]
+  },
+  {
+    "id": "is_quran_071",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي السورة التي تبدأ بقوله تعالى (الر كتاب أحكمت آياته)؟",
+    "options": [
+      "هود",
+      "يونس",
+      "يوسف",
+      "إبراهيم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "هود",
+      "سورة هود"
+    ]
+  },
+  {
+    "id": "is_quran_072",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي السورة التي ذُكر فيها اسم زيد بن حارثة صراحة في القرآن؟",
+    "options": [
+      "الأحزاب",
+      "النور",
+      "المجادلة",
+      "الفتح"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأحزاب",
+      "الاحزاب",
+      "سورة الأحزاب"
+    ]
+  },
+  {
+    "id": "is_quran_073",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي السورة التي تُلقب بسورة النساء الكبرى؟",
+    "options": [
+      "النساء",
+      "البقرة",
+      "المائدة",
+      "الأنعام"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النساء",
+      "سورة النساء"
+    ]
+  },
+  {
+    "id": "is_quran_074",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "hard",
+    "question": "من هو العبد الصالح الذي رافقه موسى عليه السلام في قصته المشهورة؟",
+    "options": [
+      "الخضر",
+      "لقمان",
+      "ذو القرنين",
+      "طالوت"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الخضر",
+      "سيدنا الخضر",
+      "العبد الصالح"
+    ]
+  },
+  {
+    "id": "is_quran_075",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "hard",
+    "question": "من هو النبي الذي سأل ربه مُلكاً لا ينبغي لأحد من بعده؟",
+    "options": [
+      "سليمان",
+      "داود",
+      "يوسف",
+      "موسى"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سليمان",
+      "سيدنا سليمان",
+      "سليمان عليه السلام"
+    ]
+  },
+  {
+    "id": "is_quran_076",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "من هو الرجل الذي كان من قوم موسى فبغى عليهم فخسف الله به وبداره الأرض؟",
+    "options": [
+      "قارون",
+      "هامان",
+      "فرعون",
+      "النمرود"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "قارون",
+      "قارون"
+    ]
+  },
+  {
+    "id": "is_quran_077",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "hard",
+    "question": "من هو الملك الذي حاجّ إبراهيم عليه السلام في ربه؟",
+    "options": [
+      "النمرود",
+      "فرعون",
+      "قارون",
+      "أبو جهل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النمرود",
+      "نمرود",
+      "الملك النمرود"
+    ]
+  },
+  {
+    "id": "is_quran_078",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما اسم زوجة فرعون المؤمنة التي ضرب الله بها مثلاً للذين آمنوا؟",
+    "options": [
+      "آسية",
+      "مريم",
+      "هاجر",
+      "سارة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "آسية",
+      "اسية",
+      "آسية بنت مزاحم",
+      "امرأة فرعون"
+    ]
+  },
+  {
+    "id": "is_quran_079",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "hard",
+    "question": "كم سنة لبث نوح عليه السلام يدعو قومه كما ذكر القرآن؟",
+    "options": [
+      "950",
+      "500",
+      "700",
+      "1000"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "950",
+      "تسعمئة وخمسين",
+      "تسعمائة وخمسين",
+      "تسعمائة و خمسون",
+      "950 سنة"
+    ]
+  },
+  {
+    "id": "is_quran_080",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "hard",
+    "question": "ما هو أول مسجد وُضع للناس على الأرض؟",
+    "options": [
+      "المسجد الحرام",
+      "المسجد الأقصى",
+      "المسجد النبوي",
+      "مسجد قباء"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المسجد الحرام",
+      "الحرام",
+      "الكعبة",
+      "الكعبة المشرفة",
+      "البيت الحرام"
+    ]
+  },
+  {
+    "id": "is_quran_081",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "hard",
+    "question": "ما هو ثاني مسجد وُضع للناس على الأرض؟",
+    "options": [
+      "المسجد الأقصى",
+      "المسجد النبوي",
+      "مسجد قباء",
+      "المسجد الحرام"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المسجد الأقصى",
+      "الاقصى",
+      "الأقصى",
+      "بيت المقدس",
+      "المسجد الاقصى"
+    ]
+  },
+  {
+    "id": "is_quran_082",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي السورة التي تُلقب بسورة الإنسان؟",
+    "options": [
+      "الدهر",
+      "الإنسان",
+      "الرحمن",
+      "الملك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الدهر",
+      "سورة الدهر",
+      "هل أتى",
+      "هل اتى"
+    ]
+  },
+  {
+    "id": "is_quran_083",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي السورة التي تُلقب بسورة القتال؟",
+    "options": [
+      "محمد",
+      "الفتح",
+      "الصف",
+      "الحشر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "محمد",
+      "سورة محمد"
+    ]
+  },
+  {
+    "id": "is_quran_084",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي السورة التي تُلقب بسورة الحواريين؟",
+    "options": [
+      "الصف",
+      "المائدة",
+      "الفتح",
+      "التوبة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الصف",
+      "سورة الصف"
+    ]
+  },
+  {
+    "id": "is_quran_085",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي السورة التي تبدأ بقوله تعالى (سورة أنزلناها وفرضناها)؟",
+    "options": [
+      "النور",
+      "الطلاق",
+      "التحريم",
+      "المجادلة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النور",
+      "سورة النور"
+    ]
+  },
+  {
+    "id": "is_quran_086",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "كم عدد سجدات التلاوة في القرآن الكريم؟",
+    "options": [
+      "15",
+      "14",
+      "11",
+      "16"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "15",
+      "خمس عشرة",
+      "خمسة عشر",
+      "15 سجدة"
+    ]
+  },
+  {
+    "id": "is_quran_087",
+    "category": "islamic",
+    "subCategory": "rulings",
+    "difficulty": "hard",
+    "question": "ما هي الأشهر التي تكون فيها أشهر الحج؟",
+    "options": [
+      "شوال وذو القعدة وعشر من ذي الحجة",
+      "رمضان وشوال",
+      "رجب وشعبان",
+      "محرم وصفر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "شوال وذو القعدة وعشر من ذي الحجة",
+      "شوال وذو القعدة وذي الحجة",
+      "شوال ذو القعدة ذو الحجة",
+      "عشر ذي الحجة"
+    ]
+  },
+  {
+    "id": "is_quran_088",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي السورة التي تُلقب بسورة الفاضحة؟",
+    "options": [
+      "التوبة",
+      "النور",
+      "الأحزاب",
+      "المجادلة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "التوبة",
+      "سورة التوبة",
+      "براءة"
+    ]
+  },
+  {
+    "id": "is_quran_089",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي السورة التي وردت فيها قصة أصحاب الفيل؟",
+    "options": [
+      "الفيل",
+      "قريش",
+      "الماعون",
+      "الهمزة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الفيل",
+      "سورة الفيل"
+    ]
+  },
+  {
+    "id": "is_quran_090",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي السورة التي بدأت بقوله تعالى (سبح لله ما في السماوات والأرض)؟",
+    "options": [
+      "الحديد",
+      "الحشر",
+      "الصف",
+      "التغابن"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الحديد",
+      "سورة الحديد"
+    ]
+  },
+  {
+    "id": "is_quran_091",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "hard",
+    "question": "ما هي السورة التي تُلقب بسورة المنافقين؟",
+    "options": [
+      "المنافقون",
+      "التوبة",
+      "النور",
+      "الأحزاب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المنافقون",
+      "سورة المنافقون"
+    ]
+  },
+  {
+    "id": "is_quran_092",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "impossible",
+    "question": "ما هي السورة الوحيدة التي سُميت باسم امرأة صراحة في القرآن الكريم؟",
+    "options": [
+      "مريم",
+      "النساء",
+      "المجادلة",
+      "الممتحنة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مريم",
+      "سورة مريم"
+    ]
+  },
+  {
+    "id": "is_quran_093",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "impossible",
+    "question": "من هو النبي الذي يُقال إنه أول من خط بالقلم وخاط الثياب؟",
+    "options": [
+      "إدريس",
+      "آدم",
+      "نوح",
+      "شيث"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إدريس",
+      "ادريس",
+      "سيدنا إدريس"
+    ]
+  },
+  {
+    "id": "is_quran_094",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "impossible",
+    "question": "من هو الملك الذي ذُكر اسمه صراحة في سورة التحريم؟",
+    "options": [
+      "جبريل",
+      "ميكائيل",
+      "إسرافيل",
+      "مالك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جبريل",
+      "جبرائيل",
+      "سيدنا جبريل"
+    ]
+  },
+  {
+    "id": "is_quran_095",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "impossible",
+    "question": "ما اسم الصحف التي ذُكر في القرآن أنها أُنزلت على إبراهيم؟",
+    "options": [
+      "الصحف الأولى",
+      "التوراة",
+      "الزبور",
+      "الإنجيل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الصحف الأولى",
+      "الصحف الاولى",
+      "صحف إبراهيم",
+      "صحف ابراهيم",
+      "الصحف"
+    ]
+  },
+  {
+    "id": "is_quran_096",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "impossible",
+    "question": "ما هي السورة التي نزلت في أبي لهب؟",
+    "options": [
+      "المسد",
+      "الكافرون",
+      "قريش",
+      "الهمزة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المسد",
+      "تبت",
+      "سورة المسد",
+      "تبت يدا"
+    ]
+  },
+  {
+    "id": "is_quran_097",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "impossible",
+    "question": "كم عدد السور المدنية في القرآن الكريم؟",
+    "options": [
+      "28",
+      "86",
+      "20",
+      "30"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "28",
+      "ثمان وعشرون",
+      "ثمانية وعشرون",
+      "ثمانية وعشرين",
+      "28 سورة"
+    ]
+  },
+  {
+    "id": "is_quran_098",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "impossible",
+    "question": "كم عدد السور المكية في القرآن الكريم؟",
+    "options": [
+      "86",
+      "28",
+      "100",
+      "90"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "86",
+      "ست وثمانون",
+      "ستة وثمانون",
+      "ستة وثمانين",
+      "86 سورة"
+    ]
+  },
+  {
+    "id": "is_quran_099",
+    "category": "islamic",
+    "subCategory": "quran",
+    "difficulty": "impossible",
+    "question": "ما هي السورة التي وردت فيها قصة أصحاب الجنة (الحديقة)؟",
+    "options": [
+      "القلم",
+      "الكهف",
+      "يس",
+      "الواقعة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "القلم",
+      "سورة القلم",
+      "نون"
+    ]
+  },
+  {
+    "id": "is_quran_100",
+    "category": "islamic",
+    "subCategory": "prophets",
+    "difficulty": "impossible",
+    "question": "كم عدد الأنبياء والرسل الذين ذُكروا بأسمائهم صراحة في القرآن الكريم؟",
+    "options": [
+      "25",
+      "20",
+      "30",
+      "40"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "25",
+      "خمسة وعشرون",
+      "خمس وعشرون",
+      "25 نبياً",
+      "خمسة وعشرين"
+    ]
+  },
+  {
     "id": "g_map_001",
     "category": "geography",
     "subCategory": "maps",
