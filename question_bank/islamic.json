@@ -998,5 +998,1005 @@
   "options": ["صرمة بن أنس", "عبد الله بن أم مكتوم", "سعد بن أبي وقاص", "عاصم بن عدي"],
   "correctIndex": 0,
   "acceptedAnswers": ["صرمة بن أنس", "صرمة", "صرمة بن أبي أنس"]
+}, 
+  {
+  "id": "is_hist_001",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "ما هي أول غزوة كبرى في الإسلام؟",
+  "options": ["غزوة بدر", "غزوة أحد", "غزوة الخندق", "غزوة خيبر"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بدر", "غزوة بدر", "بدر الكبرى"]
+},
+{
+  "id": "is_hist_002",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "في أي غزوة انتصر المسلمون على قريش في السنة الثانية للهجرة؟",
+  "options": ["بدر", "أحد", "حنين", "تبوك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بدر", "غزوة بدر"]
+},
+{
+  "id": "is_hist_003",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "من هو أول خليفة للمسلمين بعد وفاة النبي؟",
+  "options": ["أبو بكر الصديق", "عمر بن الخطاب", "عثمان بن عفان", "علي بن أبي طالب"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أبو بكر الصديق", "أبو بكر", "عبد الله بن أبي قحافة"]
+},
+{
+  "id": "is_hist_004",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "كم سنة دامت الدعوة السرية للإسلام في مكة؟",
+  "options": ["3 سنوات", "5 سنوات", "10 سنوات", "13 سنة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["3", "ثلاثة", "3 سنوات", "ثلاث سنوات"]
+},
+{
+  "id": "is_hist_005",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "إلى أي مدينة هاجر النبي صلى الله عليه وسلم من مكة؟",
+  "options": ["المدينة المنورة", "الطائف", "الحبشة", "اليمن"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["المدينة المنورة", "المدينة", "يثرب", "المدينه"]
+},
+{
+  "id": "is_hist_006",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "ما اسم الغار الذي مكث فيه النبي وأبو بكر أثناء الهجرة؟",
+  "options": ["غار ثور", "غار حراء", "غار الكهف", "غار أحد"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ثور", "غار ثور"]
+},
+{
+  "id": "is_hist_007",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "ما اسم المسجد الذي بناه النبي عند وصوله إلى المدينة؟",
+  "options": ["المسجد النبوي", "مسجد قباء", "المسجد الأقصى", "مسجد القبلتين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["المسجد النبوي", "النبوي"]
+},
+{
+  "id": "is_hist_008",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "كم سنة استمرت الدعوة في مكة قبل الهجرة؟",
+  "options": ["13 سنة", "10 سنوات", "8 سنوات", "3 سنوات"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["13", "ثلاث عشرة", "13 سنة", "ثلاثة عشر"]
+},
+{
+  "id": "is_hist_009",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "ما هي أول سورة نزلت على النبي صلى الله عليه وسلم؟",
+  "options": ["العلق", "الفاتحة", "المدثر", "الإسراء"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["العلق", "سورة العلق", "اقرأ", "اقرأ باسم ربك"]
+},
+{
+  "id": "is_hist_010",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "في أي غزوة حفر المسلمون الخندق حول المدينة؟",
+  "options": ["الخندق", "أحد", "بدر", "حنين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الخندق", "الأحزاب", "غزوة الخندق", "غزوة الأحزاب"]
+},
+{
+  "id": "is_hist_011",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "ما اسم الغزوة التي فتح فيها المسلمون مكة؟",
+  "options": ["فتح مكة", "حنين", "تبوك", "الحديبية"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["فتح مكة", "الفتح", "فتح"]
+},
+{
+  "id": "is_hist_012",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "في أي سنة هجرية فُتحت مكة؟",
+  "options": ["الثامنة", "الثانية", "الخامسة", "العاشرة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["8", "الثامنة", "8 هـ", "السنة الثامنة"]
+},
+{
+  "id": "is_hist_013",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "ما اسم الصلح الذي عقده النبي مع قريش قبل فتح مكة؟",
+  "options": ["صلح الحديبية", "صلح القادسية", "معاهدة تبوك", "صلح خيبر"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الحديبية", "صلح الحديبية"]
+},
+{
+  "id": "is_hist_014",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "من هو الخليفة الذي نسخ المصاحف ووزعها على الأمصار؟",
+  "options": ["عثمان بن عفان", "أبو بكر الصديق", "عمر بن الخطاب", "علي بن أبي طالب"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عثمان", "عثمان بن عفان"]
+},
+{
+  "id": "is_hist_015",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "كم عدد الخلفاء الراشدين؟",
+  "options": ["4", "3", "5", "6"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["4", "أربعة", "اربعة"]
+},
+{
+  "id": "is_hist_016",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "من هو الخليفة الذي تسلم مفاتيح بيت المقدس؟",
+  "options": ["عمر بن الخطاب", "أبو بكر الصديق", "صلاح الدين الأيوبي", "عثمان بن عفان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عمر", "عمر بن الخطاب"]
+},
+{
+  "id": "is_hist_017",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "ما اسم المعركة التي انتصر فيها المسلمون على المغول عام 1260م؟",
+  "options": ["عين جالوت", "حطين", "الزلاقة", "اليرموك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عين جالوت", "عين جالوت"]
+},
+{
+  "id": "is_hist_018",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "من هو القائد الذي انتصر في معركة عين جالوت؟",
+  "options": ["سيف الدين قطز", "صلاح الدين", "بيبرس", "خالد بن الوليد"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["قطز", "سيف الدين قطز"]
+},
+{
+  "id": "is_hist_019",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "في أي معركة استعاد صلاح الدين الأيوبي القدس؟",
+  "options": ["حطين", "عين جالوت", "اليرموك", "الزلاقة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["حطين", "معركة حطين"]
+},
+{
+  "id": "is_hist_020",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "من هو القائد المسلم الذي فتح الأندلس؟",
+  "options": ["طارق بن زياد", "خالد بن الوليد", "عمرو بن العاص", "سعد بن أبي وقاص"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["طارق بن زياد", "طارق"]
+},
+{
+  "id": "is_hist_021",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "في أي سنة هجرية وقعت غزوة بدر؟",
+  "options": ["الثانية", "الثالثة", "الخامسة", "السابعة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["2", "الثانية", "2 هـ", "السنة الثانية"]
+},
+{
+  "id": "is_hist_022",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "من هي أول زوجة للنبي صلى الله عليه وسلم؟",
+  "options": ["خديجة بنت خويلد", "عائشة", "حفصة", "أم سلمة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["خديجة", "خديجة بنت خويلد"]
+},
+{
+  "id": "is_hist_023",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "من هو قائد المشركين في غزوة بدر؟",
+  "options": ["أبو جهل", "أبو سفيان", "خالد بن الوليد", "عمرو بن هشام"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أبو جهل", "عمرو بن هشام", "ابو جهل"]
+},
+{
+  "id": "is_hist_024",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "من هو الذي مثل قريشاً في مفاوضات صلح الحديبية؟",
+  "options": ["سهيل بن عمرو", "أبو سفيان", "عكرمة بن أبي جهل", "صفوان بن أمية"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سهيل بن عمرو", "سهيل"]
+},
+{
+  "id": "is_hist_025",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "ما هي أول قبلة للمسلمين قبل تحويلها إلى الكعبة؟",
+  "options": ["المسجد الأقصى", "المسجد النبوي", "مسجد قباء", "مسجد القبلتين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["المسجد الأقصى", "بيت المقدس", "الاقصى", "الأقصى"]
+},
+{
+  "id": "is_hist_026",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "في أي غزوة استشهد حمزة بن عبد المطلب؟",
+  "options": ["أحد", "بدر", "الخندق", "خيبر"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أحد", "غزوة أحد"]
+},
+{
+  "id": "is_hist_027",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "إلى أي بلد كانت الهجرة الأولى للمسلمين؟",
+  "options": ["الحبشة", "المدينة", "الطائف", "الشام"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الحبشة", "الحبشه", "أرض الحبشة"]
+},
+{
+  "id": "is_hist_028",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "من هو ملك الحبشة الذي أجار المسلمين المهاجرين إليه؟",
+  "options": ["النجاشي", "هرقل", "كسرى", "المقوقس"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["النجاشي", "اصحمة", "أصحمة"]
+},
+{
+  "id": "is_hist_029",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "ما اسم أول مسجد بُني في تاريخ الإسلام؟",
+  "options": ["مسجد قباء", "المسجد النبوي", "المسجد الأقصى", "مسجد القبلتين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["قباء", "مسجد قباء"]
+},
+{
+  "id": "is_hist_030",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "easy",
+  "question": "من هو أول من أذّن للمسلمين في عهد النبي؟",
+  "options": ["بلال بن رباح", "أبو محذورة", "عبد الله بن زيد", "سعد القرظ"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بلال", "بلال بن رباح"]
+},
+{
+  "id": "is_hist_031",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "في أي سنة هجرية كانت غزوة أحد؟",
+  "options": ["الثالثة", "الثانية", "الخامسة", "السادسة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["3", "الثالثة", "3 هـ", "السنة الثالثة"]
+},
+{
+  "id": "is_hist_032",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "في أي سنة هجرية وقعت غزوة الخندق؟",
+  "options": ["الخامسة", "الثالثة", "الرابعة", "السابعة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["5", "الخامسة", "5 هـ", "السنة الخامسة"]
+},
+{
+  "id": "is_hist_033",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "ما اسم المعركة التي انتصر فيها المسلمون على الفرس عام 15 هـ؟",
+  "options": ["القادسية", "نهاوند", "اليرموك", "الجمل"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["القادسية", "القادسيه"]
+},
+{
+  "id": "is_hist_034",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "من هو القائد المسلم في معركة القادسية؟",
+  "options": ["سعد بن أبي وقاص", "خالد بن الوليد", "عمرو بن العاص", "المثنى بن حارثة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سعد بن أبي وقاص", "سعد"]
+},
+{
+  "id": "is_hist_035",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "ما اسم المعركة التي انتصر فيها المسلمون على الروم في عهد عمر؟",
+  "options": ["اليرموك", "القادسية", "حطين", "نهاوند"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["اليرموك", "معركة اليرموك"]
+},
+{
+  "id": "is_hist_036",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "من هو القائد الذي توفي في طاعون عمواس بعد فتح بيت المقدس؟",
+  "options": ["أبو عبيدة بن الجراح", "خالد بن الوليد", "عمرو بن العاص", "سعد بن أبي وقاص"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أبو عبيدة", "أبو عبيدة بن الجراح"]
+},
+{
+  "id": "is_hist_037",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "في أي سنة هجرية تم صلح الحديبية؟",
+  "options": ["السادسة", "الرابعة", "الثامنة", "العاشرة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["6", "السادسة", "6 هـ", "السنة السادسة"]
+},
+{
+  "id": "is_hist_038",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "في أي سنة هجرية كانت غزوة خيبر؟",
+  "options": ["السابعة", "الخامسة", "السادسة", "الثامنة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["7", "السابعة", "7 هـ", "السنة السابعة"]
+},
+{
+  "id": "is_hist_039",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "ما اسم الغزوة التي خرج فيها النبي شمالاً نحو الروم عام 9 هـ؟",
+  "options": ["تبوك", "مؤتة", "خيبر", "حنين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["تبوك", "غزوة تبوك"]
+},
+{
+  "id": "is_hist_040",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "ما اسم أول معركة بحرية كبرى في تاريخ الإسلام؟",
+  "options": ["ذات الصواري", "اليرموك", "القادسية", "عين جالوت"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ذات الصواري", "ذات الصوارى"]
+},
+{
+  "id": "is_hist_041",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "من هو الخليفة الذي أمر ببناء أسطول بحري قوي وفتح قبرص؟",
+  "options": ["عثمان بن عفان", "أبو بكر الصديق", "عمر بن الخطاب", "علي بن أبي طالب"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عثمان", "عثمان بن عفان"]
+},
+{
+  "id": "is_hist_042",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "من هو الخليفة الذي أمر بتأسيس مدينة الكوفة؟",
+  "options": ["عمر بن الخطاب", "عثمان بن عفان", "علي بن أبي طالب", "معاوية بن أبي سفيان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عمر", "عمر بن الخطاب"]
+},
+{
+  "id": "is_hist_043",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "من هو القائد الذي أسس مدينة القيروان في تونس؟",
+  "options": ["عقبة بن نافع", "طارق بن زياد", "موسى بن نصير", "عمرو بن العاص"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عقبة بن نافع", "عقبة"]
+},
+{
+  "id": "is_hist_044",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "من هو مؤسس الدولة الأموية؟",
+  "options": ["معاوية بن أبي سفيان", "عبد الملك بن مروان", "مروان بن الحكم", "يزيد بن معاوية"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["معاوية", "معاوية بن أبي سفيان"]
+},
+{
+  "id": "is_hist_045",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "ما هي عاصمة الدولة الأموية؟",
+  "options": ["دمشق", "بغداد", "الكوفة", "القاهرة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["دمشق", "دمشق"]
+},
+{
+  "id": "is_hist_046",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "ما هي العاصمة الثانية للدولة الأموية بعد دمشق؟",
+  "options": ["حران", "الرقة", "سامراء", "الكوفة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["حران", "الرقة"]
+},
+{
+  "id": "is_hist_047",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "من هو مؤسس الدولة العباسية؟",
+  "options": ["أبو العباس السفاح", "أبو جعفر المنصور", "هارون الرشيد", "المأمون"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أبو العباس", "السفاح", "أبو العباس السفاح"]
+},
+{
+  "id": "is_hist_048",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "من هو الخليفة العباسي الذي أنشأ بيت الحكمة في بغداد؟",
+  "options": ["المأمون", "هارون الرشيد", "المعتصم", "الأمين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["المأمون", "عبد الله المأمون"]
+},
+{
+  "id": "is_hist_049",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "من هو القائد المسلم الذي فتح بلاد طبرستان؟",
+  "options": ["يزيد بن المهلب", "قتيبة بن مسلم", "المثنى بن حارثة", "النعمان بن مقرن"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["يزيد بن المهلب", "المهلب", "يزيد"]
+},
+{
+  "id": "is_hist_050",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "من هو القائد المسلم الذي فتح بلاد ما وراء النهر؟",
+  "options": ["قتيبة بن مسلم الباهلي", "محمد بن القاسم", "عقبة بن نافع", "خالد بن الوليد"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["قتيبة بن مسلم", "قتيبة", "قتيبة الباهلي"]
+},
+{
+  "id": "is_hist_051",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "من هو قائد المسلمين في فتح مصر؟",
+  "options": ["عمرو بن العاص", "خالد بن الوليد", "أبو عبيدة بن الجراح", "سعد بن أبي وقاص"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عمرو بن العاص", "عمرو"]
+},
+{
+  "id": "is_hist_052",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "من هو قائد المسلمين في معركة نهاوند؟",
+  "options": ["النعمان بن مقرن", "سعد بن أبي وقاص", "خالد بن الوليد", "المثنى بن حارثة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["النعمان بن مقرن", "النعمان"]
+},
+{
+  "id": "is_hist_053",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "ما اسم المعركة التي سماها العرب فتح الفتوح؟",
+  "options": ["نهاوند", "القادسية", "اليرموك", "الجمل"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["نهاوند", "معركة نهاوند"]
+},
+{
+  "id": "is_hist_054",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "ما هي المدينة التي اتخذها الخلفاء العباسيون عاصمة بعد بغداد؟",
+  "options": ["سامراء", "دمشق", "الرقة", "الفوستاط"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سامراء", "سامرا"]
+},
+{
+  "id": "is_hist_055",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "من هو الخليفة الذي قُتل في فتنة الخوارج على يد عبد الرحمن بن ملجم؟",
+  "options": ["علي بن أبي طالب", "عمر بن الخطاب", "عثمان بن عفان", "أبو بكر الصديق"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["علي", "علي بن أبي طالب"]
+},
+{
+  "id": "is_hist_056",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "في أي معركة وقعت مواجهة بين معاوية وعلي وانتهت بالتحكيم؟",
+  "options": ["صفين", "الجمل", "كربلاء", "النهروان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["صفين", "معركة صفين"]
+},
+{
+  "id": "is_hist_057",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "ما اسم المكان الذي قتل فيه الحسين بن علي؟",
+  "options": ["كربلاء", "صفين", "الجمل", "النهروان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["كربلاء", "كربلا"]
+},
+{
+  "id": "is_hist_058",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "من هو القائد المسلم الذي فتح جزيرة صقلية؟",
+  "options": ["أسد بن الفرات", "عقبة بن نافع", "طارق بن زياد", "جوهر الصقلي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أسد بن الفرات", "أسد"]
+},
+{
+  "id": "is_hist_059",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "من هو القائد المرابطي الذي انتصر في معركة الزلاقة؟",
+  "options": ["يوسف بن تاشفين", "طارق بن زياد", "موسى بن نصير", "عبد الرحمن الناصر"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["يوسف بن تاشفين", "يوسف", "ابن تاشفين"]
+},
+{
+  "id": "is_hist_060",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "medium",
+  "question": "من هو السلطان العثماني الذي فتح القسطنطينية عام 1453م؟",
+  "options": ["محمد الفاتح", "سليمان القانوني", "سليم الأول", "عثمان الأول"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["محمد الفاتح", "الفاتح", "محمد الثاني"]
+},
+{
+  "id": "is_hist_061",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "ما اسم أول سرية أرسلها النبي خارج المدينة؟",
+  "options": ["سرية حمزة بن عبد المطلب", "سرية عبد الله بن جحش", "سرية زيد بن حارثة", "سرية عمرو بن العاص"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سرية حمزة", "حمزة بن عبد المطلب", "حمزة"]
+},
+{
+  "id": "is_hist_062",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "ما اسم الغزوة التي وقعت بين النبي وبني النضير؟",
+  "options": ["غزوة بني النضير", "غزوة بني قريظة", "غزوة خيبر", "غزوة بدر"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["بني النضير", "غزوة بني النضير"]
+},
+{
+  "id": "is_hist_063",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "ما اسم الغزوة التي وقعت بعد غزوة أحد بسنة؟",
+  "options": ["حمراء الأسد", "بدر الموعد", "الخندق", "الراجيع"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["حمراء الأسد", "حمراء الاسد"]
+},
+{
+  "id": "is_hist_064",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "في أي سنة هجرية وقعت غزوة مؤتة؟",
+  "options": ["الثامنة", "الخامسة", "السادسة", "التاسعة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["8", "الثامنة", "8 هـ", "السنة الثامنة"]
+},
+{
+  "id": "is_hist_065",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو الخليفة الأموي المعروف بزهده وعدله؟",
+  "options": ["عمر بن عبد العزيز", "معاوية بن أبي سفيان", "عبد الملك بن مروان", "هشام بن عبد الملك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عمر بن عبد العزيز", "عمر الثاني"]
+},
+{
+  "id": "is_hist_066",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو الخليفة الأموي الذي أنشأ أسطولاً بحرياً قوياً وحاصر القسطنطينية؟",
+  "options": ["معاوية بن أبي سفيان", "عمر بن عبد العزيز", "الوليد بن عبد الملك", "يزيد بن معاوية"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["معاوية", "معاوية بن أبي سفيان"]
+},
+{
+  "id": "is_hist_067",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "ماذا تسمى فترة الدول التي حكمت الأندلس بعد سقوط الخلافة الأموية فيها؟",
+  "options": ["ملوك الطوائف", "الدولة المرابطية", "الدولة الموحدية", "بنو الأحمر"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ملوك الطوائف", "الطوائف"]
+},
+{
+  "id": "is_hist_068",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "ما اسم آخر مملكة إسلامية سقطت في الأندلس عام 1492م؟",
+  "options": ["غرناطة", "إشبيلية", "قرطبة", "طليطلة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["غرناطة", "غرناطه", "بنو الأحمر"]
+},
+{
+  "id": "is_hist_069",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو مؤسس الدولة الفاطمية في المغرب؟",
+  "options": ["عبيد الله المهدي", "جوهر الصقلي", "المعز لدين الله", "الحاكم بأمر الله"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عبيد الله المهدي", "المهدي", "عبيد الله"]
+},
+{
+  "id": "is_hist_070",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "ما هي عاصمة الدولة الفاطمية التي بناها جوهر الصقلي في مصر؟",
+  "options": ["القاهرة", "الفوستاط", "الإسكندرية", "القيروان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["القاهرة", "القاهره"]
+},
+{
+  "id": "is_hist_071",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو القائد الفاطمي الذي بنى مدينة القاهرة؟",
+  "options": ["جوهر الصقلي", "عبيد الله المهدي", "المعز لدين الله", "صلاح الدين الأيوبي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جوهر الصقلي", "جوهر"]
+},
+{
+  "id": "is_hist_072",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو القائد المسلم الذي فتح جزيرة رودس في عهد معاوية؟",
+  "options": ["جنادة بن أبي أمية", "فضالة بن عبيد", "عبد الله بن سعد", "عقبة بن نافع"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جنادة بن أبي أمية", "جنادة"]
+},
+{
+  "id": "is_hist_073",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو مؤسس الدولة الأيوبية؟",
+  "options": ["صلاح الدين الأيوبي", "العادل أبو بكر", "الكامل محمد", "نور الدين محمود"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["صلاح الدين", "صلاح الدين الأيوبي"]
+},
+{
+  "id": "is_hist_074",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو القائد المملوكي الذي طرد الصليبيين من عكا عام 1291م؟",
+  "options": ["الأشرف خليل بن قلاوون", "قطز", "بيبرس", "قلاوون"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الأشرف خليل", "خليل بن قلاوون", "الأشرف"]
+},
+{
+  "id": "is_hist_075",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "ما اسم المعركة التي انتصر فيها العثمانيون على الصرب عام 1389م؟",
+  "options": ["قوصوه", "جالديران", "ملاذكرد", "الزاب"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["قوصوه", "كوسوفو"]
+},
+{
+  "id": "is_hist_076",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو السلطان العثماني الذي نقل الخلافة الإسلامية إلى إسطنبول؟",
+  "options": ["سليم الأول", "محمد الفاتح", "سليمان القانوني", "بايزيد الثاني"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سليم الأول", "سليم"]
+},
+{
+  "id": "is_hist_077",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "ما اسم المعركة التي انتصر فيها العثمانيون على الصفويين عام 1514م؟",
+  "options": ["جالديران", "قوصوه", "الزاب", "ملاذكرد"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جالديران", "جالديران"]
+},
+{
+  "id": "is_hist_078",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو السلطان العثماني المعروف بالقانوني؟",
+  "options": ["سليمان الأول", "سليمان الثاني", "سليم الثاني", "مراد الثالث"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سليمان الأول", "سليمان"]
+},
+{
+  "id": "is_hist_079",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "ما اسم المعركة التي انتصر فيها طارق بن زياد على القوط عام 711م؟",
+  "options": ["وادي لكة", "الزلاقة", "حطين", "الأرك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["وادي لكة", "جوادالكه", "وادي لكه", "لكة"]
+},
+{
+  "id": "is_hist_080",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو أشهر وزراء هارون الرشيد من البرامكة؟",
+  "options": ["جعفر البرمكي", "يحيى بن خالد", "الفضل بن الربيع", "أبو سلمة الخلال"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["جعفر البرمكي", "جعفر", "البرمكي"]
+},
+{
+  "id": "is_hist_081",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو مؤلف كتاب تاريخ الرسل والملوك؟",
+  "options": ["الطبري", "ابن كثير", "ابن الأثير", "المسعودي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الطبري", "محمد بن جرير الطبري"]
+},
+{
+  "id": "is_hist_082",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو مؤلف كتاب البداية والنهاية؟",
+  "options": ["ابن كثير", "ابن تيمية", "الذهبي", "السيوطي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ابن كثير", "إسماعيل بن كثير"]
+},
+{
+  "id": "is_hist_083",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو مؤلف كتاب الكامل في التاريخ؟",
+  "options": ["ابن الأثير", "الطبري", "ابن خلدون", "المقدسي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ابن الأثير", "عز الدين بن الأثير"]
+},
+{
+  "id": "is_hist_084",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو الفقيه الذي أسس نواة دولة المرابطين في المغرب؟",
+  "options": ["عبد الله بن ياسين", "يوسف بن تاشفين", "ابن تومرت", "ابن رشد"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عبد الله بن ياسين", "ابن ياسين"]
+},
+{
+  "id": "is_hist_085",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو مؤسس الدولة الموحدية في المغرب؟",
+  "options": ["محمد بن تومرت", "عبد المؤمن بن علي", "يعقوب المنصور", "يوسف بن تاشفين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ابن تومرت", "محمد بن تومرت", "المهدي بن تومرت"]
+},
+{
+  "id": "is_hist_086",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو السلطان الموحدي الذي انتصر في معركة الأرك؟",
+  "options": ["يعقوب المنصور", "عبد المؤمن بن علي", "ابن تومرت", "أبو يعقوب"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["المنصور", "يعقوب المنصور", "المنصور الموحدي"]
+},
+{
+  "id": "is_hist_087",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو الخليفة الفاطمي المعروف بأمره بهدم كنيسة القيامة؟",
+  "options": ["الحاكم بأمر الله", "المعز لدين الله", "العزيز بالله", "المستنصر بالله"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الحاكم بأمر الله", "الحاكم"]
+},
+{
+  "id": "is_hist_088",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو العالم الذي وضع النقاط على الحروف العربية؟",
+  "options": ["نصر بن عاصم", "أبو الأسود الدؤلي", "الخليل بن أحمد", "سيبويه"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["نصر بن عاصم", "نصر"]
+},
+{
+  "id": "is_hist_089",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "من هو مؤسس علم النحو بأمر من علي بن أبي طالب؟",
+  "options": ["أبو الأسود الدؤلي", "نصر بن عاصم", "الخليل بن أحمد", "يونس بن حبيب"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أبو الأسود الدؤلي", "أبو الأسود", "الدؤلي"]
+},
+{
+  "id": "is_hist_090",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "hard",
+  "question": "في أي غزوة قال النبي صلى الله عليه وسلم: الآن حمي الوطيس؟",
+  "options": ["حنين", "بدر", "أحد", "تبوك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["حنين", "غزوة حنين"]
+},
+{
+  "id": "is_hist_091",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "impossible",
+  "question": "من هو آخر خلفاء الدولة الأموية؟",
+  "options": ["مروان بن محمد", "هشام بن عبد الملك", "الوليد بن يزيد", "إبراهيم بن الوليد"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["مروان بن محمد", "مروان الحمار", "مروان الثاني"]
+},
+{
+  "id": "is_hist_092",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "impossible",
+  "question": "ما اسم المعركة التي انتهت بها الدولة الأموية وبدأت العباسية؟",
+  "options": ["الزاب", "صفين", "مرج راهط", "دابق"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["الزاب", "نهر الزاب"]
+},
+{
+  "id": "is_hist_093",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "impossible",
+  "question": "من هو قائد أول حملة بحرية إسلامية لفتح قبرص؟",
+  "options": ["عبد الله بن سعد بن أبي سرح", "جنادة بن أبي أمية", "فضالة بن عبيد", "معاوية بن أبي سفيان"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["عبد الله بن أبي سرح", "ابن أبي سرح", "عبد الله بن سعد بن أبي سرح"]
+},
+{
+  "id": "is_hist_094",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "impossible",
+  "question": "من هو مؤسس الدولة الطولونية في مصر؟",
+  "options": ["أحمد بن طولون", "محمد بن طغج", "خمارويه", "كافور"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أحمد بن طولون", "ابن طولون"]
+},
+{
+  "id": "is_hist_095",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "impossible",
+  "question": "من هو مؤسس الدولة الإخشيدية في مصر؟",
+  "options": ["محمد بن طغج الإخشيد", "أحمد بن طولون", "المعز لدين الله", "صلاح الدين"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["محمد بن طغج", "الإخشيد", "ابن طغج"]
+},
+{
+  "id": "is_hist_096",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "impossible",
+  "question": "من هو مؤسس الدولة الغزنوية؟",
+  "options": ["سبكتكين", "محمود الغزنوي", "ألب أرسلان", "طغرل بك"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["سبكتكين", "سبكتكين"]
+},
+{
+  "id": "is_hist_097",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "impossible",
+  "question": "من هو السلطان الغزنوي الذي قاد الحملات على الهند ولُقب بيمين الدولة؟",
+  "options": ["محمود الغزنوي", "سبكتكين", "بهاء الدولة", "مسعود الغزنوي"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["محمود الغزنوي", "محمود"]
+},
+{
+  "id": "is_hist_098",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "impossible",
+  "question": "ما اسم المعركة التي انتصر فيها السلاجقة على البيزنطيين عام 1071م؟",
+  "options": ["ملاذكرد", "جالديران", "قوصوه", "الزاب"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ملاذكرد", "منزيكرت", "مانزيكرت"]
+},
+{
+  "id": "is_hist_099",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "impossible",
+  "question": "من هو السلطان السلجوقي الذي انتصر في معركة ملاذكرد؟",
+  "options": ["ألب أرسلان", "طغرل بك", "ملكشاه", "سانجار"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["ألب أرسلان", "الب أرسلان"]
+},
+{
+  "id": "is_hist_100",
+  "category": "islamic",
+  "subCategory": "islamic_history",
+  "difficulty": "impossible",
+  "question": "من هو مؤسس الدولة السامانية في بلاد فارس؟",
+  "options": ["أحمد بن أسد", "إسماعيل الساماني", "نصر الثاني", "نوح الأول"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["أحمد بن أسد", "أحمد الساماني", "أسد"]
 } 
 ]
