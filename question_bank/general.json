@@ -1619,16 +1619,16 @@
     "correctIndex": 0,
     "acceptedAnswers": ["الأرض", "الارض", "ارض"]
   },
-  {
-    "id": "gn_163",
-    "category": "general",
-    "subCategory": "general",
-    "difficulty": "easy",
-    "question": "ما هي أطول سلسلة جبال في العالم؟",
-    "options": ["جبال الأنديز", "جبال الهيمالايا", "جبال روكي", "جبال الألب"],
-    "correctIndex": 0,
-    "acceptedAnswers": ["الأنديز", "الانديز", "جبال الانديز"]
-  },
+ { 
+  "id": "gn_163",
+  "category": "general",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هو الكائن الحي الذي يُستخرج منه الحرير الطبيعي؟",
+  "options": ["دودة القز", "النحلة", "العنكبوت", "الفراشة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["دودة القز", "دوده القز", "القز"]
+},
   {
   "id": "gn_164",
   "category": "general",
