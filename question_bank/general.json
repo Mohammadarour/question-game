@@ -295,7 +295,7 @@
     "subCategory": "general",
     "difficulty": "medium",
     "question": "ما هي الجائزة العالمية الشهيرة التي تُمنح في مجالات الأدب والسلام والعلوم؟",
-    "options": ["نوبل", "بوكر", "أوسكار", "بوليitzer"],
+    "options": ["نوبل", "بوكر", "أوسكار", "بوليتيزر"],
     "correctIndex": 0,
     "acceptedAnswers": ["نوبل", "جائزة نوبل", "Nobel"]
   },
