@@ -3831,6 +3831,1922 @@
     ]
   },
   {
+    "id": "gn_001",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي العملة الرسمية في اليابان؟",
+    "options": [
+      "الين",
+      "اليوان",
+      "الوون",
+      "الدولار"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الين",
+      "ين"
+    ]
+  },
+  {
+    "id": "gn_002",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي العملة الرسمية في المملكة المتحدة؟",
+    "options": [
+      "الجنيه الإسترليني",
+      "اليورو",
+      "الدولار",
+      "الفرنك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الجنيه الإسترليني",
+      "الجنيه",
+      "استرليني",
+      "إسترليني"
+    ]
+  },
+  {
+    "id": "gn_003",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "كم عدد ألوان إشارة المرور الضوئية؟",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "3",
+      "ثلاثة",
+      "ثلاث"
+    ]
+  },
+  {
+    "id": "gn_004",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو الشهر الميلادي الأقصر من حيث عدد الأيام؟",
+    "options": [
+      "فبراير",
+      "يناير",
+      "مارس",
+      "أبريل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فبراير",
+      "شباط"
+    ]
+  },
+  {
+    "id": "gn_005",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "كم عدد أيام السنة الكبيسة؟",
+    "options": [
+      "366",
+      "365",
+      "360",
+      "367"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "366",
+      "ثلاثمئة وستة وستون",
+      "ثلاثمائة وستة وستون"
+    ]
+  },
+  {
+    "id": "gn_006",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو الجهاز المستخدم لقياس درجة الحرارة؟",
+    "options": [
+      "الترمومتر",
+      "البارومتر",
+      "الأميتر",
+      "الفولتميتر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الترمومتر",
+      "ميزان الحرارة",
+      "ترمومتر",
+      "ميزان حرارة"
+    ]
+  },
+  {
+    "id": "gn_007",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي العملة الموحدة لمعظم دول أوروبا؟",
+    "options": [
+      "اليورو",
+      "الدولار",
+      "الجنيه",
+      "الفرنك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "اليورو",
+      "يورو"
+    ]
+  },
+  {
+    "id": "gn_008",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "من هو مؤلف مسرحية روميو وجولييت؟",
+    "options": [
+      "شكسبير",
+      "تشارلز ديكنز",
+      "فيكتور هوجو",
+      "تولستوي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "شكسبير",
+      "وليام شكسبير",
+      "William Shakespeare"
+    ]
+  },
+  {
+    "id": "gn_009",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي الشركة المصنعة لهواتف الآيفون؟",
+    "options": [
+      "آبل",
+      "سامسونج",
+      "هواوي",
+      "جوجل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "آبل",
+      "ابل",
+      "Apple"
+    ]
+  },
+  {
+    "id": "gn_010",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي أكبر منظمة دولية في العالم؟",
+    "options": [
+      "الأمم المتحدة",
+      "الناتو",
+      "اليونسكو",
+      "منظمة الصحة العالمية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأمم المتحدة",
+      "الامم المتحدة",
+      "هيئة الأمم المتحدة"
+    ]
+  },
+  {
+    "id": "gn_011",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "في أي مدينة يوجد المقر الرئيسي لمنظمة الأمم المتحدة؟",
+    "options": [
+      "نيويورك",
+      "جنيف",
+      "باريس",
+      "فيينا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نيويورك",
+      "نيو يورك",
+      "New York"
+    ]
+  },
+  {
+    "id": "gn_012",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي العملة الرسمية في الصين؟",
+    "options": [
+      "اليوان",
+      "الين",
+      "الوون",
+      "الدولار"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "اليوان",
+      "يوان",
+      "اليوان الصيني"
+    ]
+  },
+  {
+    "id": "gn_013",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "كم عدد الدقائق في الساعة الواحدة؟",
+    "options": [
+      "60",
+      "30",
+      "90",
+      "100"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "60",
+      "ستون",
+      "ستين"
+    ]
+  },
+  {
+    "id": "gn_014",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي اللغة الرسمية في النمسا؟",
+    "options": [
+      "الألمانية",
+      "الفرنسية",
+      "الإيطالية",
+      "السويسرية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الألمانية",
+      "الالمانية",
+      "ألمانية",
+      "المانية"
+    ]
+  },
+  {
+    "id": "gn_015",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "كم عدد الحروف في اللغة الإنجليزية؟",
+    "options": [
+      "26",
+      "28",
+      "24",
+      "30"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "26",
+      "ستة وعشرون",
+      "ست وعشرون"
+    ]
+  },
+  {
+    "id": "gn_016",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي العملة الرسمية في سويسرا؟",
+    "options": [
+      "الفرنك السويسري",
+      "اليورو",
+      "الكرونة",
+      "الدولار"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الفرنك السويسري",
+      "الفرنك",
+      "فرنك سويسري"
+    ]
+  },
+  {
+    "id": "gn_017",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي الشركة المالكة لتطبيقي واتساب وإنستغرام؟",
+    "options": [
+      "ميتا",
+      "جوجل",
+      "تويتر",
+      "آبل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ميتا",
+      "Meta",
+      "فيسبوك",
+      "شركة ميتا"
+    ]
+  },
+  {
+    "id": "gn_018",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي العملة الرسمية في الهند؟",
+    "options": [
+      "الروبية الهندية",
+      "الروبل",
+      "اليوان",
+      "البات"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الروبية",
+      "روبية",
+      "الروبية الهندية",
+      "روبية هندية"
+    ]
+  },
+  {
+    "id": "gn_019",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي اللغة الرسمية في المكسيك؟",
+    "options": [
+      "الإسبانية",
+      "البرتغالية",
+      "الإنجليزية",
+      "الفرنسية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الإسبانية",
+      "الاسبانية",
+      "اسبانية"
+    ]
+  },
+  {
+    "id": "gn_020",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو الحيوان الذي يُعد رمزاً وطنياً في أستراليا؟",
+    "options": [
+      "الكنغر",
+      "الكوالا",
+      "الباندا",
+      "النعامة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكنغر",
+      "كنغر",
+      "الكوالا",
+      "كوالا"
+    ]
+  },
+  {
+    "id": "gn_021",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو المشروب الياباني التقليدي المصنوع من الأرز؟",
+    "options": [
+      "الساكي",
+      "الشاي الأخضر",
+      "القهوة",
+      "العصير"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الساكي",
+      "ساكي",
+      "Sake"
+    ]
+  },
+  {
+    "id": "gn_022",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي العملة الرسمية في روسيا؟",
+    "options": [
+      "الروبل",
+      "الهريفنيا",
+      "الليرة",
+      "اليوان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الروبل",
+      "روبل",
+      "الروبل الروسي"
+    ]
+  },
+  {
+    "id": "gn_023",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي الدولة الأكثر إنتاجاً للقهوة في العالم؟",
+    "options": [
+      "البرازيل",
+      "كولومبيا",
+      "فيتنام",
+      "إثيوبيا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البرازيل",
+      "برازيل",
+      "Brazil"
+    ]
+  },
+  {
+    "id": "gn_024",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو أغلى التوابل ثمناً في العالم من حيث الوزن؟",
+    "options": [
+      "الزعفران",
+      "الفلفل الأسود",
+      "القرفة",
+      "القرنفل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الزعفران",
+      "زعفران"
+    ]
+  },
+  {
+    "id": "gn_025",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو اسم أول متصفح ويب في العالم؟",
+    "options": [
+      "وورلد وايد ويب",
+      "موزاييك",
+      "كروم",
+      "إنترنت إكسبلورر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "وورلد وايد ويب",
+      "WorldWideWeb",
+      "الويب العالمي"
+    ]
+  },
+  {
+    "id": "gn_026",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي أول لعبة فيديو تجارية حققت انتشاراً واسعاً؟",
+    "options": [
+      "بونغ",
+      "باك مان",
+      "تتريس",
+      "سوبر ماريو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بونغ",
+      "Pong",
+      "بونج"
+    ]
+  },
+  {
+    "id": "gn_027",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي العلامة التجارية البريطانية الشهيرة لسيارات الفخامة؟",
+    "options": [
+      "رولز رويس",
+      "فيراري",
+      "بنتلي",
+      "بورش"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "رولز رويس",
+      "رولزرويس",
+      "Rolls-Royce"
+    ]
+  },
+  {
+    "id": "gn_028",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي العملة الرسمية في تايلاند؟",
+    "options": [
+      "البات",
+      "الريال",
+      "الدونغ",
+      "الرينغيت"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البات",
+      "بات",
+      "البات التايلاندي"
+    ]
+  },
+  {
+    "id": "gn_029",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو الكتاب الأدبي الأكثر مبيعاً في العالم؟",
+    "options": [
+      "دون كيشوت",
+      "مئة عام من العزلة",
+      "الخيميائي",
+      "الأمير"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "دون كيشوت",
+      "دون كيخوتي",
+      "Don Quixote"
+    ]
+  },
+  {
+    "id": "gn_030",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي الجائزة العالمية الشهيرة التي تُمنح في مجالات الأدب والسلام والعلوم؟",
+    "options": [
+      "نوبل",
+      "بوكر",
+      "أوسكار",
+      "بوليitzer"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نوبل",
+      "جائزة نوبل",
+      "Nobel"
+    ]
+  },
+  {
+    "id": "gn_031",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي العملة الرسمية في بولندا؟",
+    "options": [
+      "الزلوتي",
+      "الفورنت",
+      "الكرونة",
+      "اليورو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الزلوتي",
+      "زلوتي",
+      "Zloty"
+    ]
+  },
+  {
+    "id": "gn_032",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي العملة الرسمية في المجر؟",
+    "options": [
+      "الفورنت",
+      "الزلوتي",
+      "الليو",
+      "اليورو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الفورنت",
+      "فورنت",
+      "Forint"
+    ]
+  },
+  {
+    "id": "gn_033",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو الاسم الحقيقي للكاتب مارك توين؟",
+    "options": [
+      "صموئيل كليمنس",
+      "توماس هاردي",
+      "تشارلز ديكنز",
+      "إرنست همنغواي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "صموئيل كليمنس",
+      "صمويل كليمنس",
+      "Samuel Clemens"
+    ]
+  },
+  {
+    "id": "gn_034",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "كم عدد المربعات في رقعة الشطرنج القياسية؟",
+    "options": [
+      "64",
+      "60",
+      "72",
+      "81"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "64",
+      "أربعة وستون",
+      "اربعة وستون"
+    ]
+  },
+  {
+    "id": "gn_035",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي العملة الرسمية في منغوليا؟",
+    "options": [
+      "التوغروغ",
+      "التينغي",
+      "اليوان",
+      "الوون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "التوغروغ",
+      "توغروغ",
+      "Tugrik",
+      "Tögrög"
+    ]
+  },
+  {
+    "id": "gn_036",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي الشركة اليابانية التي ابتكرت سلسلة ألعاب بوكيمون؟",
+    "options": [
+      "نينتندو",
+      "سوني",
+      "سيجا",
+      "كابكوم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نينتندو",
+      "Nintendo"
+    ]
+  },
+  {
+    "id": "gn_037",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي العملة الرسمية في كازاخستان؟",
+    "options": [
+      "التينغي",
+      "التوغروغ",
+      "السوم",
+      "الروبل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "التينغي",
+      "تينغي",
+      "Tenge"
+    ]
+  },
+  {
+    "id": "gn_038",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي العملة الرسمية في بوتان؟",
+    "options": [
+      "النغولترم",
+      "الروبية",
+      "التاكا",
+      "الكيات"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النغولترم",
+      "نغولترم",
+      "Ngultrum"
+    ]
+  },
+  {
+    "id": "gn_039",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي العملة الرسمية في غواتيمالا؟",
+    "options": [
+      "الكتزال",
+      "الليك",
+      "الكولون",
+      "البوليفار"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكتزال",
+      "كتزال",
+      "Quetzal"
+    ]
+  },
+  {
+    "id": "gn_040",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي الدولة التي تُعد الأكثر امتلاكاً للجزر في العالم؟",
+    "options": [
+      "السويد",
+      "إندونيسيا",
+      "الفلبين",
+      "اليابان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "السويد",
+      "Sweden"
+    ]
+  },
+  {
+    "id": "gn_041",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو اسم أقدم فندق يعمل باستمرار حتى اليوم في العالم؟",
+    "options": [
+      "كونغو غومي",
+      "فندق باريس",
+      "فندق ريتز",
+      "فندق هيلتون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كونغو غومي",
+      "كونجو غومي",
+      "Nisiyama Onsen Keiunkan"
+    ]
+  },
+  {
+    "id": "gn_042",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي أول عملة ورقية في التاريخ؟",
+    "options": [
+      "الجياوز",
+      "الدينار",
+      "الدرهم",
+      "الجنيه"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الجياوز",
+      "جياو",
+      "Jiaozi"
+    ]
+  },
+  {
+    "id": "gn_043",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي العملة الرسمية في إثيوبيا؟",
+    "options": [
+      "البر",
+      "الشلن",
+      "الدينار",
+      "الروبية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البر",
+      "بر",
+      "Birr"
+    ]
+  },
+  {
+    "id": "gn_044",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي العملة الرسمية في غانا؟",
+    "options": [
+      "السيدي",
+      "النيرا",
+      "الفرنك",
+      "الشلن"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "السيدي",
+      "سيدي",
+      "Cedi"
+    ]
+  },
+  {
+    "id": "gn_045",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي الدولة الأكثر استهلاكاً للشاي للفرد الواحد سنوياً؟",
+    "options": [
+      "تركيا",
+      "الصين",
+      "الهند",
+      "بريطانيا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "تركيا",
+      "Turkey",
+      "Türkiye"
+    ]
+  },
+  {
+    "id": "gn_046",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ما هي العملة الرسمية في لاوس؟",
+    "options": [
+      "الكيب",
+      "البات",
+      "الدونغ",
+      "الرييل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكيب",
+      "كيب",
+      "Kip"
+    ]
+  },
+  {
+    "id": "gn_047",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ما هي العملة الرسمية في كمبوديا؟",
+    "options": [
+      "الرييل",
+      "البات",
+      "الكيب",
+      "الدونغ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الرييل",
+      "رييل",
+      "Riel"
+    ]
+  },
+  {
+    "id": "gn_048",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ما هي العملة الرسمية في ميانمار؟",
+    "options": [
+      "الكيات",
+      "البات",
+      "الروبية",
+      "الرييل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكيات",
+      "كيات",
+      "Kyat"
+    ]
+  },
+  {
+    "id": "gn_049",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ما هي أغلى عملة في العالم من حيث القيمة مقابل الدولار؟",
+    "options": [
+      "الدينار الكويتي",
+      "الدينار البحريني",
+      "الريال العماني",
+      "الجنيه الإسترليني"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الدينار الكويتي",
+      "دينار كويتي",
+      "Kuwaiti Dinar"
+    ]
+  },
+  {
+    "id": "gn_050",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ما هو الرمز التقليدي الذي يُعبّر به عن السلام حول العالم؟",
+    "options": [
+      "الحمامة",
+      "النسر",
+      "الغراب",
+      "البومة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الحمامة",
+      "حمامة",
+      "حمامة السلام",
+      "حمامه"
+    ]
+  },
+  {
+    "id": "gn_051",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "كم عدد أضلاع المثلث؟",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "3",
+      "ثلاثة",
+      "ثلاث"
+    ]
+  },
+  {
+    "id": "gn_052",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو الشكل الهندسي الذي له أربعة أضلاع متساوية وزوايا قائمة؟",
+    "options": [
+      "المربع",
+      "المستطيل",
+      "المعين",
+      "الدائرة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المربع",
+      "مربع"
+    ]
+  },
+  {
+    "id": "gn_053",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي العملة الرسمية في مصر؟",
+    "options": [
+      "الجنيه المصري",
+      "الريال",
+      "الدينار",
+      "الدرهم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الجنيه المصري",
+      "الجنيه",
+      "جنيه مصري",
+      "جنيه"
+    ]
+  },
+  {
+    "id": "gn_054",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي العملة الرسمية في المملكة العربية السعودية؟",
+    "options": [
+      "الريال السعودي",
+      "الدرهم",
+      "الدينار",
+      "الجنيه"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الريال السعودي",
+      "الريال",
+      "ريال سعودي",
+      "ريال"
+    ]
+  },
+  {
+    "id": "gn_055",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي العملة الرسمية في الإمارات العربية المتحدة؟",
+    "options": [
+      "الدرهم الإماراتي",
+      "الريال",
+      "الدينار",
+      "الجنيه"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الدرهم الإماراتي",
+      "الدرهم",
+      "درهم اماراتي",
+      "درهم"
+    ]
+  },
+  {
+    "id": "gn_056",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي الشركة المطورة لجهاز الألعاب بلايستيشن؟",
+    "options": [
+      "سوني",
+      "نينتندو",
+      "مايكروسوفت",
+      "سيجا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سوني"
+    ]
+  },
+  {
+    "id": "gn_057",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "في أي فصل تتساقط أوراق الأشجار غالباً؟",
+    "options": [
+      "الخريف",
+      "الربيع",
+      "الصيف",
+      "الشتاء"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الخريف",
+      "خريف",
+      "فصل الخريف"
+    ]
+  },
+  {
+    "id": "gn_058",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "كم عدد أيام الأسبوع؟",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "7",
+      "سبعة",
+      "سبع"
+    ]
+  },
+  {
+    "id": "gn_059",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي أكبر شركة لتصنيع السيارات في اليابان؟",
+    "options": [
+      "تويوتا",
+      "هوندا",
+      "نيسان",
+      "مازدا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "تويوتا",
+      "Toyota"
+    ]
+  },
+  {
+    "id": "gn_060",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو المشروب الذي يُصنع من حبوب البن؟",
+    "options": [
+      "القهوة",
+      "الشاي",
+      "الكاكاو",
+      "العصير"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "القهوة",
+      "قهوة"
+    ]
+  },
+  {
+    "id": "gn_061",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي الفاكهة الشهيرة التي ارتبطت بقصة العالم نيوتن؟",
+    "options": [
+      "التفاح",
+      "البرتقال",
+      "الموز",
+      "العنب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "التفاح",
+      "تفاحة",
+      "تفاح",
+      "التفاحة"
+    ]
+  },
+  {
+    "id": "gn_062",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو الحيوان الذي ينتج العسل؟",
+    "options": [
+      "النحل",
+      "الدب",
+      "النمل",
+      "الفراشة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النحل",
+      "نحل",
+      "النحلة"
+    ]
+  },
+  {
+    "id": "gn_063",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو اللون الناتج عن خلط الأزرق والأصفر؟",
+    "options": [
+      "الأخضر",
+      "البرتقالي",
+      "البنفسجي",
+      "البني"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأخضر",
+      "الاخضر",
+      "اخضر",
+      "أخضر"
+    ]
+  },
+  {
+    "id": "gn_064",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو اللون الناتج عن خلط الأحمر والأبيض؟",
+    "options": [
+      "الوردي",
+      "الأخضر",
+      "الأسود",
+      "البرتقالي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الوردي",
+      "وردي",
+      "الزهري",
+      "زهري"
+    ]
+  },
+  {
+    "id": "gn_065",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي العملة الرسمية في تركيا؟",
+    "options": [
+      "الليرة التركية",
+      "اليورو",
+      "الدولار",
+      "الدرهم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الليرة التركية",
+      "الليرة",
+      "ليرة تركية",
+      "ليرة"
+    ]
+  },
+  {
+    "id": "gn_066",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي العملة الرسمية في البرازيل؟",
+    "options": [
+      "الريال البرازيلي",
+      "البيزو",
+      "الدولار",
+      "السول"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الريال البرازيلي",
+      "الريال",
+      "ريال برازيلي"
+    ]
+  },
+  {
+    "id": "gn_067",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي العملة الرسمية في المكسيك؟",
+    "options": [
+      "البيزو المكسيكي",
+      "الريال",
+      "الدولار",
+      "الكيتزال"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البيزو المكسيكي",
+      "البيزو",
+      "بيزو مكسيكي"
+    ]
+  },
+  {
+    "id": "gn_068",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي العملة الرسمية في كندا؟",
+    "options": [
+      "الدولار الكندي",
+      "الدولار الأمريكي",
+      "الجنيه",
+      "اليورو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الدولار الكندي",
+      "دولار كندي"
+    ]
+  },
+  {
+    "id": "gn_069",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي العملة الرسمية في أستراليا؟",
+    "options": [
+      "الدولار الأسترالي",
+      "الدولار النيوزيلندي",
+      "الجنيه",
+      "اليورو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الدولار الأسترالي",
+      "دولار استرالي",
+      "دولار أسترالي"
+    ]
+  },
+  {
+    "id": "gn_070",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي العملة الرسمية في كوريا الجنوبية؟",
+    "options": [
+      "الوون",
+      "الين",
+      "اليوان",
+      "الدولار"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الوون",
+      "وون",
+      "الوون الكوري"
+    ]
+  },
+  {
+    "id": "gn_071",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "من هو مخترع الهاتف؟",
+    "options": [
+      "غراهام بيل",
+      "توماس إديسون",
+      "نيكولا تسلا",
+      "ماركوني"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "غراهام بيل",
+      "جراهام بيل",
+      "الكسندر غراهام بيل",
+      "بيل"
+    ]
+  },
+  {
+    "id": "gn_072",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "في أي دولة صُنعت أول سيارة تعمل بمحرك احتراق داخلي؟",
+    "options": [
+      "ألمانيا",
+      "فرنسا",
+      "أمريكا",
+      "بريطانيا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ألمانيا",
+      "المانيا",
+      "Germany"
+    ]
+  },
+  {
+    "id": "gn_073",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي الدولة التي تُعد الموطن الأصلي للبيتزا؟",
+    "options": [
+      "إيطاليا",
+      "اليونان",
+      "فرنسا",
+      "إسبانيا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إيطاليا",
+      "ايطاليا",
+      "Italy"
+    ]
+  },
+  {
+    "id": "gn_074",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي الدولة التي تُعد الموطن الأصلي للسوشي؟",
+    "options": [
+      "اليابان",
+      "الصين",
+      "كوريا",
+      "تايلاند"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "اليابان",
+      "يابان",
+      "Japan"
+    ]
+  },
+  {
+    "id": "gn_075",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي الدولة الأكثر إنتاجاً لزيت الزيتون في العالم؟",
+    "options": [
+      "إسبانيا",
+      "إيطاليا",
+      "اليونان",
+      "تونس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إسبانيا",
+      "اسبانيا",
+      "Spain"
+    ]
+  },
+  {
+    "id": "gn_076",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "من هو مؤلف رواية «مئة عام من العزلة»؟",
+    "options": [
+      "غابرييل غارسيا ماركيز",
+      "بابلو نيرودا",
+      "خورخي لويس بورخيس",
+      "ماريو بارغاس يوسا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "غابرييل غارسيا ماركيز",
+      "ماركيز",
+      "غارسيا ماركيز"
+    ]
+  },
+  {
+    "id": "gn_077",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "من هو مؤلف رواية «الجريمة والعقاب»؟",
+    "options": [
+      "دوستويفسكي",
+      "تولستوي",
+      "تشيخوف",
+      "غوغول"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "دوستويفسكي",
+      "فيودور دوستويفسكي",
+      "دستويفسكي"
+    ]
+  },
+  {
+    "id": "gn_078",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي الجائزة السينمائية الأشهر عالمياً؟",
+    "options": [
+      "الأوسكار",
+      "غولدن غلوب",
+      "بافتا",
+      "مهرجان كان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأوسكار",
+      "الاوسكار",
+      "أوسكار",
+      "Oscar"
+    ]
+  },
+  {
+    "id": "gn_079",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو أكبر طائر في العالم لا يستطيع الطيران؟",
+    "options": [
+      "النعامة",
+      "البطريق",
+      "الطاووس",
+      "الديك الرومي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النعامة",
+      "نعامة",
+      "النعام"
+    ]
+  },
+  {
+    "id": "gn_080",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "كم عدد القلوب التي يمتلكها الأخطبوط؟",
+    "options": [
+      "3",
+      "1",
+      "2",
+      "4"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "3",
+      "ثلاثة",
+      "ثلاث"
+    ]
+  },
+  {
+    "id": "gn_081",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو الاسم الحقيقي للكاتب «فولتير»؟",
+    "options": [
+      "فرانسوا ماري أرويه",
+      "جان جاك روسو",
+      "فيكتور هوجو",
+      "مونتسكيو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فرانسوا ماري أرويه",
+      "فرانسوا ماري",
+      "أرويه",
+      "Francois-Marie Arouet"
+    ]
+  },
+  {
+    "id": "gn_082",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو الاسم الحقيقي للكاتب «جورج أورويل»؟",
+    "options": [
+      "إريك آرثر بلير",
+      "صموئيل كليمنس",
+      "توماس هاردي",
+      "جورج إليوت"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إريك آرثر بلير",
+      "اريك آرثر بلير",
+      "إريك بلير",
+      "اريك بلير"
+    ]
+  },
+  {
+    "id": "gn_083",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو الاسم الحقيقي للكاتب «لويس كارول» مؤلف أليس في بلاد العجائب؟",
+    "options": [
+      "تشارلز دودجسون",
+      "تشارلز ديكنز",
+      "جيمس باري",
+      "روديارد كيبلينغ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "تشارلز دودجسون",
+      "تشارلز لوتويدج دودجسون",
+      "دودجسون",
+      "Charles Dodgson"
+    ]
+  },
+  {
+    "id": "gn_084",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو الاسم الحقيقي للمغني «بوب ديلان»؟",
+    "options": [
+      "روبرت ألين زيمرمان",
+      "بول سايمون",
+      "جون لينون",
+      "إلفيس بريسلي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "روبرت ألين زيمرمان",
+      "روبرت زيمرمان",
+      "زيمرمان",
+      "Robert Zimmerman"
+    ]
+  },
+  {
+    "id": "gn_085",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "من هو مخترع التلفزيون؟",
+    "options": [
+      "جون لوجي بيرد",
+      "غراهام بيل",
+      "توماس إديسون",
+      "ماركوني"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جون لوجي بيرد",
+      "جون بيرد",
+      "بيرد",
+      "John Logie Baird"
+    ]
+  },
+  {
+    "id": "gn_086",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "في أي عام هبط الإنسان على سطح القمر لأول مرة؟",
+    "options": [
+      "1969",
+      "1965",
+      "1972",
+      "1959"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1969",
+      "الف وتسعمئة وتسعة وستون",
+      "ألف وتسعمائة وتسعة وستون"
+    ]
+  },
+  {
+    "id": "gn_087",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما اسم أول قمر صناعي أُطلق إلى الفضاء؟",
+    "options": [
+      "سبوتنيك 1",
+      "أبولو 11",
+      "فوياجر 1",
+      "إكسبلورر 1"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سبوتنيك 1",
+      "سبوتنيك",
+      "سبوتنك 1",
+      "Sputnik 1"
+    ]
+  },
+  {
+    "id": "gn_088",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "من هو أول رائد فضاء في تاريخ البشرية؟",
+    "options": [
+      "يوري غاغارين",
+      "نيل أرمسترونغ",
+      "باز ألدرين",
+      "جون غلين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "يوري غاغارين",
+      "غاغارين",
+      "Yuri Gagarin"
+    ]
+  },
+  {
+    "id": "gn_089",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي العملة الرسمية في نيجيريا؟",
+    "options": [
+      "النيرا",
+      "السيدي",
+      "البر",
+      "الراند"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النيرا",
+      "نيرا",
+      "Naira"
+    ]
+  },
+  {
+    "id": "gn_090",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي العملة الرسمية في جنوب أفريقيا؟",
+    "options": [
+      "الراند",
+      "النيرا",
+      "الدولار",
+      "البر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الراند",
+      "راند",
+      "Rand"
+    ]
+  },
+  {
+    "id": "gn_091",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي العملة الرسمية في ماليزيا؟",
+    "options": [
+      "الرينغيت",
+      "البات",
+      "الروبية",
+      "الدينار"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الرينغيت",
+      "رينغيت",
+      "Ringgit"
+    ]
+  },
+  {
+    "id": "gn_092",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي العملة الرسمية في فيتنام؟",
+    "options": [
+      "الدونغ",
+      "البات",
+      "الكيب",
+      "الرييل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الدونغ",
+      "دونغ",
+      "Dong"
+    ]
+  },
+  {
+    "id": "gn_093",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي العملة الرسمية في بنما؟",
+    "options": [
+      "البالبوا",
+      "الكولون",
+      "الكيتزال",
+      "البيزو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البالبوا",
+      "بالبوا",
+      "Balboa"
+    ]
+  },
+  {
+    "id": "gn_094",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي العملة الرسمية في بيرو؟",
+    "options": [
+      "السول",
+      "البوليفار",
+      "البيزو",
+      "البالبوا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "السول",
+      "سول",
+      "Sol"
+    ]
+  },
+  {
+    "id": "gn_095",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي الدولة التي تمتلك أكبر عدد من المطارات المدنية في العالم؟",
+    "options": [
+      "الولايات المتحدة",
+      "البرازيل",
+      "الصين",
+      "روسيا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الولايات المتحدة",
+      "امريكا",
+      "أمريكا",
+      "الولايات المتحدة الأمريكية"
+    ]
+  },
+  {
+    "id": "gn_096",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ما هي العملة الرسمية في موريتانيا؟",
+    "options": [
+      "الأوقية",
+      "الدينار",
+      "الدرهم",
+      "الفرنك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأوقية",
+      "اوقية",
+      "أوقية",
+      "Ouguiya"
+    ]
+  },
+  {
+    "id": "gn_097",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ما هي العملة الرسمية في الصومال؟",
+    "options": [
+      "الشلن الصومالي",
+      "البر",
+      "النيرا",
+      "الدينار"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الشلن الصومالي",
+      "الشلن",
+      "شلن صومالي"
+    ]
+  },
+  {
+    "id": "gn_098",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ما هي العملة الرسمية في مدغشقر؟",
+    "options": [
+      "الأرياري",
+      "الروبية",
+      "الشلن",
+      "الفرنك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأرياري",
+      "ارياري",
+      "أرياري",
+      "Ariary"
+    ]
+  },
+  {
+    "id": "gn_099",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ما هو أطول نهر يقع بالكامل داخل دولة واحدة في العالم؟",
+    "options": [
+      "نهر اليانغتسي",
+      "نهر الفولغا",
+      "نهر المسيسيبي",
+      "نهر الأمازون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "اليانغتسي",
+      "يانغتسي",
+      "نهر اليانغتسي",
+      "Yangtze"
+    ]
+  },
+  {
+    "id": "gn_100",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ما هو الاسم الحقيقي للممثلة «مارلين مونرو»؟",
+    "options": [
+      "نورما جين بيكر",
+      "إليزابيث تايلور",
+      "أودري هيبورن",
+      "غريس كيلي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نورما جين بيكر",
+      "نورما جين",
+      "نورما جين مورتنسون",
+      "Norma Jeane Baker"
+    ]
+  },
+  {
     "id": "g_cap_001",
     "category": "geography",
     "subCategory": "capitals",
