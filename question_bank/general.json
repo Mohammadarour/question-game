@@ -998,5 +998,1005 @@
     "options": ["نورما جين بيكر", "إليزابيث تايلور", "أودري هيبورن", "غريس كيلي"],
     "correctIndex": 0,
     "acceptedAnswers": ["نورما جين بيكر", "نورما جين", "نورما جين مورتنسون", "Norma Jeane Baker"]
+  }, 
+  {
+    "id": "gn_101",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي اللغة الرسمية في البرازيل؟",
+    "options": ["البرتغالية", "الإسبانية", "الإنجليزية", "الفرنسية"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["البرتغالية", "برتغالية"]
+  },
+  {
+    "id": "gn_102",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو الشيء الذي كلما زاد نقص؟",
+    "options": ["العمر", "المال", "الماء", "الوقت"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["العمر", "عمر"]
+  },
+  {
+    "id": "gn_103",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو الشيء الذي يمشي بلا أرجل ويبكي بلا عيون؟",
+    "options": ["السحاب", "الريح", "النهر", "الظل"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["السحاب", "الغيم", "سحاب", "غيم"]
+  },
+  {
+    "id": "gn_104",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي المادة الأساسية التي يُصنع منها الورق؟",
+    "options": ["الخشب", "القطن", "البلاستيك", "الحديد"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الخشب", "خشب", "أخشاب", "اخشاب"]
+  },
+  {
+    "id": "gn_105",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "كم عدد اللترات الموجودة في المتر المكعب الواحد؟",
+    "options": ["1000", "100", "500", "10000"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["1000", "ألف", "الف"]
+  },
+  {
+    "id": "gn_106",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي الفاكهة التي تحتوي على أعلى نسبة ماء؟",
+    "options": ["البطيخ", "الموز", "التفاح", "العنب"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["البطيخ", "بطيخ", "الحبحب", "الجح", "الرقي"]
+  },
+  {
+    "id": "gn_107",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو العضو الذي لا يتوقف عن العمل حتى أثناء نوم الإنسان؟",
+    "options": ["القلب", "المعدة", "العين", "الرئة"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["القلب", "قلب"]
+  },
+  {
+    "id": "gn_108",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "كم عدد أسنان الإنسان البالغ؟",
+    "options": ["32", "28", "30", "36"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["32", "اثنان وثلاثون", "اثنين وثلاثين"]
+  },
+  {
+    "id": "gn_109",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي القارة التي لا يوجد بها سكان أصليون دائمون؟",
+    "options": ["أنتاركتيكا", "أستراليا", "أوروبا", "أمريكا الجنوبية"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["أنتاركتيكا", "انتاركتيكا", "القارة القطبية الجنوبية", "القطب الجنوبي"]
+  },
+  {
+    "id": "gn_110",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو الشيء الذي إذا دخل الماء لم يبتل؟",
+    "options": ["الضوء", "الظل", "الحجر", "الإسفنج"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الضوء", "ضوء", "النور", "نور"]
+  },
+  {
+    "id": "gn_111",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي المادة التي تُصنع منها إطارات السيارات؟",
+    "options": ["المطاط", "البلاستيك", "الحديد", "الزجاج"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["المطاط", "مطاط"]
+  },
+  {
+    "id": "gn_112",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو الحيوان المعروف بقدرته على تغيير لون جلده للتمويه؟",
+    "options": ["الحرباء", "التمساح", "السلحفاة", "الأفعى"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الحرباء", "حرباء", "حرباية"]
+  },
+  {
+    "id": "gn_113",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو المشروب الذي يُستخرج من أوراق نبات الكاميليا؟",
+    "options": ["الشاي", "القهوة", "الكاكاو", "اليانسون"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الشاي", "شاي"]
+  },
+  {
+    "id": "gn_114",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي الدولة الأوروبية الأشهر عالمياً بصناعة العطور الفاخرة؟",
+    "options": ["فرنسا", "ألمانيا", "إسبانيا", "السويد"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["فرنسا"]
+  },
+  {
+    "id": "gn_115",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو الشيء الذي يُكسر بمجرد ذكر اسمه؟",
+    "options": ["الصمت", "الزجاج", "الوعد", "الحجر"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الصمت", "صمت", "السكوت"]
+  },
+  {
+    "id": "gn_116",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "كم عدد العيون التي تمتلكها النحلة؟",
+    "options": ["5", "2", "3", "8"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["5", "خمسة", "خمس"]
+  },
+  {
+    "id": "gn_117",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو الكائن البحري المعروف بذكائه العالي وقدرته على التعلم؟",
+    "options": ["الدلفين", "سمك القرش", "الأخطبوط", "السلحفاة"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الدلفين", "دلفين"]
+  },
+  {
+    "id": "gn_118",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي المادة التي تُصنع منها أقلام الرصاص فعلياً؟",
+    "options": ["الغرافيت", "الرصاص", "الفحم الحجري", "الحديد"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الغرافيت", "غرافيت", "الجرافيت", "جرافيت"]
+  },
+  {
+    "id": "gn_119",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو أكبر حيوان بري على وجه الأرض؟",
+    "options": ["الفيل الأفريقي", "الفيل الهندي", "وحيد القرن", "الزرافة"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الفيل الأفريقي", "الفيل الافريقي", "فيل افريقي"]
+  },
+  {
+    "id": "gn_120",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي أول دولة في العالم منحت المرأة حق الانتخاب؟",
+    "options": ["نيوزيلندا", "بريطانيا", "الولايات المتحدة", "فرنسا"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["نيوزيلندا", "نيوزيلاندا"]
+  },
+  {
+    "id": "gn_121",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو الاسم الذي يُطلق على صوت الأسد؟",
+    "options": ["الزئير", "الصهيل", "النهيق", "المواء"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الزئير", "زئير", "الزأر"]
+  },
+  {
+    "id": "gn_122",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي الحاسة التي يُقال إنها لا تنام أبداً عند الإنسان؟",
+    "options": ["السمع", "البصر", "الشم", "التذوق"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["السمع", "سمع", "حاسة السمع"]
+  },
+  {
+    "id": "gn_123",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو الطائر الوحيد الذي يستطيع الطيران للخلف؟",
+    "options": ["الطائر الطنان", "النسر", "البطريق", "الحمامة"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الطائر الطنان", "الطنان", "طائر الطنان", "الرفراف"]
+  },
+  {
+    "id": "gn_124",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو اللون الحقيقي للصندوق الأسود في الطائرات؟",
+    "options": ["البرتقالي", "الأسود", "الأحمر", "الأبيض"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["البرتقالي", "برتقالي"]
+  },
+  {
+    "id": "gn_125",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو العضو المسؤول عن إنتاج العصارة الصفراوية في جسم الإنسان؟",
+    "options": ["الكبد", "المرارة", "البنكرياس", "المعدة"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الكبد", "كبد"]
+  },
+  {
+    "id": "gn_126",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي اللغة الأكثر تحدثاً في العالم كلغة أم؟",
+    "options": ["الماندرين الصينية", "الإنجليزية", "الإسبانية", "العربية"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الماندرين الصينية", "الماندرين", "الصينية", "لغة الماندرين"]
+  },
+  {
+    "id": "gn_127",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو الطائر الذي لا يستطيع الطيران ويعيش في القطب الجنوبي؟",
+    "options": ["البطريق", "النعامة", "الديك الرومي", "الطاووس"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["البطريق", "بطريق", "البطاريق", "بطاريق"]
+  },
+  {
+    "id": "gn_128",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي الشجرة التي يُستخرج منها شراب القيقب الحلو؟",
+    "options": ["شجرة القيقب", "شجرة الزيتون", "شجرة الصنوبر", "شجرة التوت"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["القيقب", "شجرة القيقب", "الاسفندان"]
+  },
+  {
+    "id": "gn_129",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو أكبر مبنى تاريخي دفاعي ممتد في العالم؟",
+    "options": ["سور الصين العظيم", "برج إيفل", "الكولوسيوم", "تاج محل"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["سور الصين العظيم", "سور الصين", "الصين العظيم"]
+  },
+  {
+    "id": "gn_130",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو الثديي الوحيد القادر على الطيران؟",
+    "options": ["الخفاش", "البومة", "النسر", "الغراب"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الخفاش", "خفاش", "الوطواط", "وطواط"]
+  },
+  {
+    "id": "gn_131",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "كم عدد أرجل العنكبوت؟",
+    "options": ["8", "6", "4", "10"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["8", "ثمانية", "ثماني", "ثمان", "٨"]
+  },
+  {
+    "id": "gn_132",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو أطول عظم في جسم الإنسان؟",
+    "options": ["عظم الفخذ", "عظم العضد", "عظم الساق", "العمود الفقري"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["عظم الفخذ", "الفخذ", "فخذ"]
+  },
+  {
+    "id": "gn_133",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي المدينة الإيطالية الشهيرة ببناء بيوتها على الماء والقنوات؟",
+    "options": ["البندقية", "روما", "ميلانو", "نابولي"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["البندقية", "البندقيه", "بندقية", "فينيسيا", "فينيسيه"]
+  },
+  {
+    "id": "gn_134",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو الغاز الخامل الذي يُستخدم عادةً في ملء المصابيح الكهربائية؟",
+    "options": ["الأرجون", "الأكسجين", "النيتروجين", "الهيليوم"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الأرجون", "ارجون", "أرجون"]
+  },
+  {
+    "id": "gn_135",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو الكائن الحي الذي يمتلك 32 دماغاً صغيراً موزعة في جسمه؟",
+    "options": ["العلقة", "الأخطبوط", "الحلزون", "دودة الأرض"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["العلقة", "علقة", "علق"]
+  },
+  {
+    "id": "gn_136",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي الدولة التي تضم أكبر عدد من البراكين النشطة في العالم؟",
+    "options": ["إندونيسيا", "اليابان", "إيطاليا", "المكسيك"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["إندونيسيا", "اندونيسيا"]
+  },
+  {
+    "id": "gn_137",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو أكبر زهرة في العالم من حيث الحجم والوزن؟",
+    "options": ["الرافليسيا", "دوار الشمس", "زهرة التوليب", "زهرة اللوتس"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الرافليسيا", "رافليسيا", "زهرة الجثة", "رافليسيا أرنولدية"]
+  },
+  {
+    "id": "gn_138",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو الفيتامين الذي تصنعه البكتيريا النافعة في أمعاء الإنسان؟",
+    "options": ["فيتامين ك", "فيتامين أ", "فيتامين ج", "فيتامين هـ"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["فيتامين ك", "ك"]
+  },
+  {
+    "id": "gn_139",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي وحدة قياس الطول الأساسية في النظام الدولي؟",
+    "options": ["المتر", "الغرام", "الثانية", "اللتر"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["المتر", "متر"]
+  },
+  {
+    "id": "gn_140",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو المرض الوراثي الذي يُلقب بالمرض الملكي؟",
+    "options": ["الهيموفيليا", "السكري", "الربو", "فقر الدم المنجلي"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الهيموفيليا", "هيموفيليا", "نزف الدم", "الناعور"]
+  },
+  {
+    "id": "gn_141",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو أسرع طائر في العالم عند الانقضاض؟",
+    "options": ["الصقر الشاهين", "النسر الذهبي", "العصفور", "البطريق"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الصقر الشاهين", "الشاهين", "صقر الشاهين"]
+  },
+  {
+    "id": "gn_142",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو الحيوان الذي يمتلك ثلاث جفون لكل عين؟",
+    "options": ["الجمل", "الأسد", "النسر", "الأرنب"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الجمل", "جمل", "البعير", "بعير"]
+  },
+  {
+    "id": "gn_143",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو أول كتاب طُبع بآلة الطباعة الحديثة في أوروبا؟",
+    "options": ["الكتاب المقدس", "الإلياذة", "كتاب الطب", "القاموس"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الكتاب المقدس", "إنجيل غوتنبرغ", "انجيل غوتنبرغ", "الإنجيل"]
+  },
+  {
+    "id": "gn_144",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي المادة الكيميائية التي تعطي الفلفل الحار طعمه الحار؟",
+    "options": ["الكابسيسين", "الكافيين", "الكولاجين", "الكيراتين"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الكابسيسين", "كابسيسين"]
+  },
+  {
+    "id": "gn_145",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو المعدن الطبيعي الأكثر صلابة بعد الألماس؟",
+    "options": ["الكوروندوم", "الكوارتز", "الحديد", "التوباز"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الكوروندوم", "كوروندوم", "الياقوت الأزرق", "الياقوت"]
+  },
+  {
+    "id": "gn_146",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "في أي عام غرقت سفينة تيتانيك؟",
+    "options": ["1912", "1915", "1905", "1920"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["1912", "1912م", "الف وتسعمائة واثني عشر", "الف وتسعمئة واثني عشر"]
+  },
+  {
+    "id": "gn_147",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ما هو الحيوان الذي يمتلك أطول فترة حمل في العالم؟",
+    "options": ["الفيل", "الحوت الأزرق", "الزرافة", "وحيد القرن"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الفيل", "فيل"]
+  },
+  {
+    "id": "gn_148",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ما هو أطول جسر بحري في العالم؟",
+    "options": ["جسر دانيانغ-كونشان", "جسر أكاشي كايكيو", "جسر هونغ كونغ", "جسر البوسفور"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["دانيانغ كونشان", "دانينغ كونشان", "جسر دانيانغ كونشان", "دانينج كونشان"]
+  },
+  {
+    "id": "gn_149",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ما هو أعمق نفق للسكك الحديدية في العالم؟",
+    "options": ["نفق غوتهارد", "نفق سيكان", "نفق المانش", "نفق ليفربول"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["غوتهارد", "نفق غوتهارد", "غوتارد", "نفق غوتارد"]
+  },
+  {
+    "id": "gn_150",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ما هو الغاز الذي يُستخدم عادةً في نفخ البالونات الطائرة؟",
+    "options": ["الهيليوم", "الأكسجين", "النيتروجين", "ثاني أكسيد الكربون"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الهيليوم", "هيليوم"]
+  },
+  {
+    "id": "gn_151",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي الدولة التي تشتهر بصناعة الساعات الفاخرة؟",
+    "options": ["سويسرا", "ألمانيا", "فرنسا", "إيطاليا"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["سويسرا", "سويسرة"]
+  },
+  {
+    "id": "gn_152",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي المادة التي تُصنع منها الشموع تقليدياً؟",
+    "options": ["الشمع", "الطين", "الزجاج", "الحديد"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الشمع", "شمع", "البارافين", "بارافين"]
+  },
+  {
+    "id": "gn_153",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو البهار الذي يُستخرج من لحاء شجرة ويُستخدم في الحلويات؟",
+    "options": ["القرفة", "الكمون", "الفلفل", "الزعفران"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["القرفة", "قرفة"]
+  },
+  {
+    "id": "gn_154",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو المكون الرئيسي لصلصة الغواكامولي؟",
+    "options": ["الأفوكادو", "الطماطم", "الخيار", "الباذنجان"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الأفوكادو", "افوكادو", "أفوكادو"]
+  },
+  {
+    "id": "gn_155",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي الدولة التي تشتهر ببرج بيزا المائل؟",
+    "options": ["إيطاليا", "فرنسا", "إسبانيا", "اليونان"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["إيطاليا", "ايطاليا"]
+  },
+  {
+    "id": "gn_156",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو أطول مبنى في العالم حالياً؟",
+    "options": ["برج خليفة", "برج إيفل", "برج شنغهاي", "برج المملكة"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["برج خليفة", "برج خليفه", "خليفة"]
+  },
+  {
+    "id": "gn_157",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي الآلة الموسيقية التي تمتلك 88 مفتاحاً؟",
+    "options": ["البيانو", "الجيتار", "الكمان", "العود"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["البيانو", "بيانو"]
+  },
+  {
+    "id": "gn_158",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي القارة التي تضم أكبر عدد من الدول؟",
+    "options": ["أفريقيا", "آسيا", "أوروبا", "أمريكا الجنوبية"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["أفريقيا", "افريقيا"]
+  },
+  {
+    "id": "gn_159",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي المادة التي تغطي معظم سطح كوكب الأرض؟",
+    "options": ["الماء", "الرمل", "الصخور", "الغاز"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الماء", "ماء", "المياه", "مياه"]
+  },
+  {
+    "id": "gn_160",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو الفيتامين المتوفر بكثرة في الحمضيات كالبرتقال والليمون؟",
+    "options": ["فيتامين سي", "فيتامين أ", "فيتامين د", "فيتامين ك"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["فيتامين سي", "فيتامين ج", "سي"]
+  },
+  {
+    "id": "gn_161",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي الفاكهة التي يُستخرج منها زيت يُستخدم في الطبخ؟",
+    "options": ["الزيتون", "الموز", "التفاح", "البرتقال"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الزيتون", "زيتون"]
+  },
+  {
+    "id": "gn_162",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو الكوكب الذي يُعرف بالكوكب الأزرق؟",
+    "options": ["الأرض", "نبتون", "أورانوس", "الزهرة"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الأرض", "الارض", "ارض"]
+  },
+  {
+    "id": "gn_163",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هي أطول سلسلة جبال في العالم؟",
+    "options": ["جبال الأنديز", "جبال الهيمالايا", "جبال روكي", "جبال الألب"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الأنديز", "الانديز", "جبال الانديز"]
+  },
+  {
+    "id": "gn_164",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو الحيوان الذي يستطيع العيش في الماء والبر؟",
+    "options": ["الضفدع", "الأسد", "النسر", "الحصان"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الضفدع", "ضفدع"]
+  },
+  {
+    "id": "gn_165",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "easy",
+    "question": "ما هو المشروب الأكثر استهلاكاً في العالم بعد الماء؟",
+    "options": ["الشاي", "القهوة", "العصير", "الحليب"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الشاي", "شاي"]
+  },
+  {
+    "id": "gn_166",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "كم عدد حجرات القلب في جسم الإنسان؟",
+    "options": ["4", "2", "3", "5"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["4", "أربعة", "اربعة", "أربع", "اربع"]
+  },
+  {
+    "id": "gn_167",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو المكون الرئيسي لصناعة الزجاج؟",
+    "options": ["الرمل", "الطين", "الحديد", "البلاستيك"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الرمل", "رمل", "السيليكا", "سيليكا"]
+  },
+  {
+    "id": "gn_168",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي العملية التي تفقد بها النباتات الماء على شكل بخار؟",
+    "options": ["النتح", "البناء الضوئي", "التنفس", "الامتصاص"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["النتح", "نتح", "النتح النباتي"]
+  },
+  {
+    "id": "gn_169",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ماذا يسمى صوت الحصان؟",
+    "options": ["الصهيل", "النهيق", "الخوار", "المواء"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الصهيل", "صهيل"]
+  },
+  {
+    "id": "gn_170",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو الحيوان الذي يتغذى على الخيزران بشكل شبه حصري؟",
+    "options": ["الباندا", "الدب القطبي", "الكوالا", "النمر"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الباندا", "باندا", "الباندا العملاقة", "دب الباندا"]
+  },
+  {
+    "id": "gn_171",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "من أي خام يُستخرج معدن الألمنيوم؟",
+    "options": ["البوكسيت", "الحديد", "النحاس", "الكوارتز"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["البوكسيت", "بوكسيت"]
+  },
+  {
+    "id": "gn_172",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو الحيوان الذي يستطيع فصل ذيله عند الخطر ليهرب؟",
+    "options": ["السحلية", "السلحفاة", "التمساح", "الأفعى"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["السحلية", "سحلية", "الوزغة", "وزغة", "الوزغ"]
+  },
+  {
+    "id": "gn_173",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو البحر الأكثر ملوحة في العالم؟",
+    "options": ["البحر الميت", "البحر الأحمر", "البحر الأسود", "بحر قزوين"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["البحر الميت", "الميت"]
+  },
+  {
+    "id": "gn_174",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "في أي قارة تقع صحراء غوبي؟",
+    "options": ["آسيا", "أفريقيا", "أوروبا", "أمريكا الجنوبية"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["اسيا", "آسيا"]
+  },
+  {
+    "id": "gn_175",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو الغاز الذي يتفاعل مع الحديد والرطوبة ليسبب الصدأ؟",
+    "options": ["الأكسجين", "النيتروجين", "الهيليوم", "الأرجون"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الأكسجين", "اكسجين", "أكسجين"]
+  },
+  {
+    "id": "gn_176",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "كم عدد أوتار آلة الجيتار الكلاسيكي؟",
+    "options": ["6", "4", "5", "7"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["6", "ستة", "ست"]
+  },
+  {
+    "id": "gn_177",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي وحدة قياس شدة الصوت؟",
+    "options": ["الديسيبل", "الهرتز", "الواط", "الفولت"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الديسيبل", "ديسيبل", "ديسيبيل"]
+  },
+  {
+    "id": "gn_178",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو الحمض الموجود في معدة الإنسان الذي يساعد في الهضم؟",
+    "options": ["حمض الهيدروكلوريك", "حمض الستريك", "حمض الكبريتيك", "حمض الأسيتيك"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["حمض الهيدروكلوريك", "الهيدروكلوريك", "حمض كلور الماء"]
+  },
+  {
+    "id": "gn_179",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هو الحيوان الذي يمتلك أكبر عين بين الكائنات الحية؟",
+    "options": ["الحبار العملاق", "الحوت الأزرق", "القرش الأبيض", "الأخطبوط"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الحبار العملاق", "حبار عملاق", "الحبار"]
+  },
+  {
+    "id": "gn_180",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "medium",
+    "question": "ما هي الدولة الأوروبية المعروفة ببلد الألف بحيرة؟",
+    "options": ["فنلندا", "السويد", "النرويج", "سويسرا"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["فنلندا", "فنلندة"]
+  },
+  {
+    "id": "gn_181",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي المدينة المعروفة بمدينة الألف مئذنة؟",
+    "options": ["القاهرة", "إسطنبول", "دمشق", "بغداد"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["القاهرة", "القاهره"]
+  },
+  {
+    "id": "gn_182",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو الحيوان البحري الذي يمتلك ثلاثة قلوب؟",
+    "options": ["الأخطبوط", "الدلفين", "القرش", "السلحفاة"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الأخطبوط", "الاخطبوط", "اخطبوط", "أخطبوط"]
+  },
+  {
+    "id": "gn_183",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ماذا يسمى علم رسم الخرائط؟",
+    "options": ["الكارتوجرافيا", "الجيولوجيا", "الطبوغرافيا", "الفلك"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الكارتوجرافيا", "كارتوجرافيا"]
+  },
+  {
+    "id": "gn_184",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو الطائر الذي يُعد الرمز الوطني للولايات المتحدة؟",
+    "options": ["النسر الأصلع", "الصقر الحر", "الغراب", "البومة"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["النسر الأصلع", "النسر الاصلع", "النسر"]
+  },
+  {
+    "id": "gn_185",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو الكوكب القزم الذي كان يُعد الكوكب التاسع سابقاً؟",
+    "options": ["بلوتو", "نبتون", "أورانوس", "سيريس"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["بلوتو"]
+  },
+  {
+    "id": "gn_186",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي الدولة التي تمتلك أطول ساحل بحري في العالم؟",
+    "options": ["كندا", "روسيا", "إندونيسيا", "أستراليا"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["كندا"]
+  },
+  {
+    "id": "gn_187",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "لمن بُني الهرم الأكبر في الجيزة؟",
+    "options": ["خوفو", "خفرع", "منقرع", "رمسيس الثاني"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["خوفو", "الملك خوفو"]
+  },
+  {
+    "id": "gn_188",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو العلم الذي يدرس الأجرام السماوية والنجوم؟",
+    "options": ["علم الفلك", "علم النفس", "علم الأحياء", "علم الأرض"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["علم الفلك", "الفلك"]
+  },
+  {
+    "id": "gn_189",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي المدينة الأوروبية الشهيرة بالكولوسيوم والواقعة على سبع تلال؟",
+    "options": ["روما", "أثينا", "باريس", "مدريد"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["روما"]
+  },
+  {
+    "id": "gn_190",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو الجهاز المستخدم لقياس سرعة الرياح؟",
+    "options": ["الأنيمومتر", "البارومتر", "الترمومتر", "الهيغرومتر"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الأنيمومتر", "انيمومتر"]
+  },
+  {
+    "id": "gn_191",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو الجهاز المستخدم لقياس الضغط الجوي؟",
+    "options": ["البارومتر", "الترمومتر", "الأنيمومتر", "الأميتر"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["البارومتر", "بارومتر"]
+  },
+  {
+    "id": "gn_192",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو الاسم العلمي لعملية تحول بخار الماء إلى ماء سائل؟",
+    "options": ["التكاثف", "التبخر", "التجمد", "الانصهار"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["التكاثف", "تكاثف"]
+  },
+  {
+    "id": "gn_193",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو الحيوان الذي يُلقب بمهندس السدود؟",
+    "options": ["القندس", "النمل", "النحل", "العنكبوت"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["القندس", "قندس", "السمور"]
+  },
+  {
+    "id": "gn_194",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هي الغدة التي تُلقب بسيدة الغدد الصماء في جسم الإنسان؟",
+    "options": ["الغدة النخامية", "الغدة الدرقية", "الغدة الكظرية", "البنكرياس"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الغدة النخامية", "النخامية", "الغده النخاميه"]
+  },
+  {
+    "id": "gn_195",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "hard",
+    "question": "ما هو الجزء من النبات الذي ينقل الماء من الجذور إلى الأوراق؟",
+    "options": ["الساق", "الجذر", "الورقة", "الزهرة"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الساق", "ساق", "الجذع", "جذع"]
+  },
+  {
+    "id": "gn_196",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "كم عدد قطع الشطرنج لكل لاعب في بداية المباراة؟",
+    "options": ["16", "12", "20", "18"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["16", "ستة عشر", "ست عشرة"]
+  },
+  {
+    "id": "gn_197",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ماذا يسمى العلم الذي يدرس الحشرات؟",
+    "options": ["الإنتومولوجيا", "علم الطيور", "علم الأسماك", "علم النبات"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الإنتومولوجيا", "انتومولوجيا"]
+  },
+  {
+    "id": "gn_198",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ما هو أول فيلم رسوم متحركة طويل أنتجته شركة ديزني؟",
+    "options": ["بياض الثلج والأقزام السبعة", "بينوكيو", "سندريلا", "الفيل دامبو"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["بياض الثلج والأقزام السبعة", "بياض الثلج", "سنو وايت"]
+  },
+  {
+    "id": "gn_199",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ماذا يسمى صغير الأسد؟",
+    "options": ["الشبل", "الجرو", "المهر", "الحمل"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الشبل", "شبل"]
+  },
+  {
+    "id": "gn_200",
+    "category": "general",
+    "subCategory": "general",
+    "difficulty": "impossible",
+    "question": "ماذا يسمى العلم الذي يدرس المحيطات والبحار؟",
+    "options": ["الأوقيانوغرافيا", "علم الزلازل", "علم البراكين", "علم النبات"],
+    "correctIndex": 0,
+    "acceptedAnswers": ["الأوقيانوغرافيا", "اوقيانوغرافيا"]
   }
-]
+  ]
