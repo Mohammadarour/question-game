@@ -1187,7 +1187,7 @@
     "question": "ما هو أكبر حيوان بري على وجه الأرض؟",
     "options": ["الفيل الأفريقي", "الفيل الهندي", "وحيد القرن", "الزرافة"],
     "correctIndex": 0,
-    "acceptedAnswers": ["الفيل الأفريقي", "الفيل الافريقي", "فيل افريقي"]
+    "acceptedAnswers": ["الفيل الأفريقي", "الفيل", "فيل "]
   },
   {
     "id": "gn_120",
@@ -1630,15 +1630,15 @@
     "acceptedAnswers": ["الأنديز", "الانديز", "جبال الانديز"]
   },
   {
-    "id": "gn_164",
-    "category": "general",
-    "subCategory": "general",
-    "difficulty": "easy",
-    "question": "ما هو الحيوان الذي يستطيع العيش في الماء والبر؟",
-    "options": ["الضفدع", "الأسد", "النسر", "الحصان"],
-    "correctIndex": 0,
-    "acceptedAnswers": ["الضفدع", "ضفدع"]
-  },
+  "id": "gn_164",
+  "category": "general",
+  "subCategory": "general",
+  "difficulty": "easy",
+  "question": "ما هي الأداة التي تُستخدم لتحديد الاتجاهات الأربعة؟",
+  "options": ["البوصلة", "الميزان", "الترمومتر", "الساعة"],
+  "correctIndex": 0,
+  "acceptedAnswers": ["البوصلة", "بوصلة"]
+}, 
   {
     "id": "gn_165",
     "category": "general",
