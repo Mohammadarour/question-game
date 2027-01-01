@@ -31448,5 +31448,1847 @@
       "مود واتسون",
       "Maud Watson"
     ]
+  },
+  {
+    "id": "tech_001",
+    "category": "technology",
+    "subCategory": "companies",
+    "difficulty": "easy",
+    "question": "ما هي الشركة المطورة لنظام أندرويد؟",
+    "options": [
+      "جوجل",
+      "آبل",
+      "مايكروسوفت",
+      "سامسونج"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جوجل"
+    ]
+  },
+  {
+    "id": "tech_002",
+    "category": "technology",
+    "subCategory": "companies",
+    "difficulty": "easy",
+    "question": "ما هي الشركة المطورة لنظام ويندوز؟",
+    "options": [
+      "مايكروسوفت",
+      "جوجل",
+      "آبل",
+      "آي بي إم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مايكروسوفت"
+    ]
+  },
+  {
+    "id": "tech_003",
+    "category": "technology",
+    "subCategory": "software",
+    "difficulty": "easy",
+    "question": "ما هو المتصفح الأشهر في العالم حالياً؟",
+    "options": [
+      "كروم",
+      "فايرفوكس",
+      "إنترنت إكسبلورر",
+      "سفاري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كروم",
+      "جوجل كروم"
+    ]
+  },
+  {
+    "id": "tech_004",
+    "category": "technology",
+    "subCategory": "founders",
+    "difficulty": "easy",
+    "question": "من هو مؤسس شركة مايكروسوفت؟",
+    "options": [
+      "بيل غيتس",
+      "ستيف جوبز",
+      "مارك زوكربيرغ",
+      "إيلون ماسك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بيل غيتس",
+      "غيتس"
+    ]
+  },
+  {
+    "id": "tech_005",
+    "category": "technology",
+    "subCategory": "platforms",
+    "difficulty": "easy",
+    "question": "ما هي أشهر منصة لمشاركة الفيديوهات في العالم؟",
+    "options": [
+      "يوتيوب",
+      "تيك توك",
+      "فيميو",
+      "دايلي موشن"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "يوتيوب"
+    ]
+  },
+  {
+    "id": "tech_006",
+    "category": "technology",
+    "subCategory": "platforms",
+    "difficulty": "easy",
+    "question": "ما هو أشهر متجر لتطبيقات أندرويد؟",
+    "options": [
+      "جوجل بلاي",
+      "آب ستور",
+      "هواوي أب جاليري",
+      "أمازون أب ستور"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جوجل بلاي",
+      "متجر جوجل بلاي",
+      "بلاي ستور"
+    ]
+  },
+  {
+    "id": "tech_007",
+    "category": "technology",
+    "subCategory": "hardware",
+    "difficulty": "easy",
+    "question": "ما هي الشركة الأشهر في صناعة معالجات الحواسيب؟",
+    "options": [
+      "إنتل",
+      "أوراكل",
+      "سيسكو",
+      "آي بي إم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إنتل",
+      "انتل"
+    ]
+  },
+  {
+    "id": "tech_008",
+    "category": "technology",
+    "subCategory": "programming",
+    "difficulty": "easy",
+    "question": "ما هي اللغة الأكثر استخداماً في تطوير صفحات الويب التفاعلية؟",
+    "options": [
+      "جافاسكريبت",
+      "بايثون",
+      "جافا",
+      "سي شارب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جافاسكريبت",
+      "جافا سكريبت"
+    ]
+  },
+  {
+    "id": "tech_009",
+    "category": "technology",
+    "subCategory": "platforms",
+    "difficulty": "easy",
+    "question": "ما هي أشهر شبكة اجتماعية للتواصل في العالم؟",
+    "options": [
+      "فيسبوك",
+      "تويتر",
+      "لينكد إن",
+      "سناب شات"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فيسبوك"
+    ]
+  },
+  {
+    "id": "tech_010",
+    "category": "technology",
+    "subCategory": "software",
+    "difficulty": "easy",
+    "question": "ما هي الشركة المطورة لبرنامج فوتوشوب؟",
+    "options": [
+      "أدوبي",
+      "مايكروسوفت",
+      "آبل",
+      "جوجل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أدوبي",
+      "ادوبي"
+    ]
+  },
+  {
+    "id": "tech_011",
+    "category": "technology",
+    "subCategory": "platforms",
+    "difficulty": "easy",
+    "question": "ما هي أشهر منصة لمشاركة الفيديوهات القصيرة؟",
+    "options": [
+      "تيك توك",
+      "يوتيوب",
+      "إنستغرام",
+      "فيسبوك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "تيك توك",
+      "تيكتوك"
+    ]
+  },
+  {
+    "id": "tech_012",
+    "category": "technology",
+    "subCategory": "companies",
+    "difficulty": "easy",
+    "question": "ما هي الشركة الكورية الأشهر في صناعة الهواتف الذكية؟",
+    "options": [
+      "سامسونج",
+      "إل جي",
+      "سوني",
+      "هواوي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سامسونج"
+    ]
+  },
+  {
+    "id": "tech_013",
+    "category": "technology",
+    "subCategory": "companies",
+    "difficulty": "easy",
+    "question": "ما هي الشركة المصنعة لجهاز بلايستيشن؟",
+    "options": [
+      "سوني",
+      "نينتندو",
+      "مايكروسوفت",
+      "سيجا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سوني"
+    ]
+  },
+  {
+    "id": "tech_014",
+    "category": "technology",
+    "subCategory": "platforms",
+    "difficulty": "easy",
+    "question": "ما هي أشهر منصة ألعاب على الحاسوب؟",
+    "options": [
+      "ستيم",
+      "إيبيك غيمز",
+      "يو بلاي",
+      "أوريجين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ستيم"
+    ]
+  },
+  {
+    "id": "tech_015",
+    "category": "technology",
+    "subCategory": "software",
+    "difficulty": "easy",
+    "question": "ما هي أشهر منصة للاجتماعات الافتراضية عن بُعد؟",
+    "options": [
+      "زوم",
+      "سكايب",
+      "تيمز",
+      "ديسكورد"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "زوم"
+    ]
+  },
+  {
+    "id": "tech_016",
+    "category": "technology",
+    "subCategory": "founders",
+    "difficulty": "medium",
+    "question": "من هو مؤسس فيسبوك؟",
+    "options": [
+      "مارك زوكربيرغ",
+      "بيل غيتس",
+      "جاك دورسي",
+      "إيلون ماسك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مارك زوكربيرغ",
+      "زوكربيرغ",
+      "مارك"
+    ]
+  },
+  {
+    "id": "tech_017",
+    "category": "technology",
+    "subCategory": "founders",
+    "difficulty": "medium",
+    "question": "من هو مؤسس تويتر؟",
+    "options": [
+      "جاك دورسي",
+      "مارك زوكربيرغ",
+      "بيل غيتس",
+      "جيف بيزوس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جاك دورسي",
+      "دورسي"
+    ]
+  },
+  {
+    "id": "tech_018",
+    "category": "technology",
+    "subCategory": "founders",
+    "difficulty": "medium",
+    "question": "من هو مؤسس أمازون؟",
+    "options": [
+      "جيف بيزوس",
+      "إيلون ماسك",
+      "بيل غيتس",
+      "مارك زوكربيرغ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جيف بيزوس",
+      "بيزوس"
+    ]
+  },
+  {
+    "id": "tech_019",
+    "category": "technology",
+    "subCategory": "founders",
+    "difficulty": "medium",
+    "question": "من هو مؤسس شركة سبيس إكس؟",
+    "options": [
+      "إيلون ماسك",
+      "جيف بيزوس",
+      "ريتشارد برانسون",
+      "بيل غيتس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إيلون ماسك",
+      "ايلون ماسك",
+      "ماسك"
+    ]
+  },
+  {
+    "id": "tech_020",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "medium",
+    "question": "في أي سنة أُطلق أول هاتف آيفون؟",
+    "options": [
+      "2007",
+      "2005",
+      "2010",
+      "2003"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "2007",
+      "الفين وسبعة",
+      "الفين وسبعه",
+      "ألفين وسبعة"
+    ]
+  },
+  {
+    "id": "tech_021",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "medium",
+    "question": "في أي سنة تأسست شركة جوجل؟",
+    "options": [
+      "1998",
+      "1995",
+      "2000",
+      "2002"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1998",
+      "الف وتسعمئة وثمانية وتسعون",
+      "ألف وتسعمئة وثمانية وتسعون"
+    ]
+  },
+  {
+    "id": "tech_022",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "medium",
+    "question": "في أي سنة تأسس موقع فيسبوك؟",
+    "options": [
+      "2004",
+      "2002",
+      "2006",
+      "2008"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "2004",
+      "الفين واربعة",
+      "الفين واربع",
+      "ألفين وأربعة"
+    ]
+  },
+  {
+    "id": "tech_023",
+    "category": "technology",
+    "subCategory": "programming",
+    "difficulty": "medium",
+    "question": "ما هي اللغة الأشهر في تطوير تطبيقات الذكاء الاصطناعي؟",
+    "options": [
+      "بايثون",
+      "جافا",
+      "جافاسكريبت",
+      "سي بلس بلس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بايثون"
+    ]
+  },
+  {
+    "id": "tech_024",
+    "category": "technology",
+    "subCategory": "platforms",
+    "difficulty": "medium",
+    "question": "ما هي أشهر منصة لاستضافة الأكواد البرمجية؟",
+    "options": [
+      "جيت هب",
+      "جيت لاب",
+      "بت بكت",
+      "سورس فورج"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جيت هب",
+      "جيتهاب"
+    ]
+  },
+  {
+    "id": "tech_025",
+    "category": "technology",
+    "subCategory": "companies",
+    "difficulty": "medium",
+    "question": "ما هي الشركة المطورة لمعالجات الرسوميات الأشهر في العالم؟",
+    "options": [
+      "إنفيديا",
+      "إيه إم دي",
+      "إنتل",
+      "كوالكوم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إنفيديا",
+      "انفيديا",
+      "انفديا",
+      "إنفديا"
+    ]
+  },
+  {
+    "id": "tech_026",
+    "category": "technology",
+    "subCategory": "software",
+    "difficulty": "medium",
+    "question": "ما هو نظام التشغيل الخاص بشركة آبل للحواسيب؟",
+    "options": [
+      "ماك أو إس",
+      "لينكس",
+      "ويندوز",
+      "أندرويد"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ماك أو إس",
+      "ماك او اس",
+      "ماك",
+      "ماكوس"
+    ]
+  },
+  {
+    "id": "tech_027",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "medium",
+    "question": "في أي سنة أُطلق نظام ويندوز 10؟",
+    "options": [
+      "2015",
+      "2012",
+      "2018",
+      "2010"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "2015",
+      "الفين وخمستاشر",
+      "الفين وخمسة عشر",
+      "ألفين وخمسة عشر"
+    ]
+  },
+  {
+    "id": "tech_028",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "medium",
+    "question": "في أي سنة تأسست شركة آبل؟",
+    "options": [
+      "1976",
+      "1970",
+      "1980",
+      "1984"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1976",
+      "الف وتسعمئة وستة وسبعون",
+      "ألف وتسعمئة وستة وسبعون"
+    ]
+  },
+  {
+    "id": "tech_029",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "medium",
+    "question": "في أي سنة تأسست شركة مايكروسوفت؟",
+    "options": [
+      "1975",
+      "1970",
+      "1980",
+      "1985"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1975",
+      "الف وتسعمئة وخمسة وسبعون",
+      "ألف وتسعمئة وخمسة وسبعون"
+    ]
+  },
+  {
+    "id": "tech_030",
+    "category": "technology",
+    "subCategory": "companies",
+    "difficulty": "medium",
+    "question": "ما هي الشركة المطورة للعبة ماين كرافت؟",
+    "options": [
+      "موجانغ",
+      "روكستار",
+      "إيبيك غيمز",
+      "فالف"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "موجانغ",
+      "موجانج"
+    ]
+  },
+  {
+    "id": "tech_031",
+    "category": "technology",
+    "subCategory": "founders",
+    "difficulty": "hard",
+    "question": "من هو مخترع شبكة الويب العالمية؟",
+    "options": [
+      "تيم بيرنرز لي",
+      "بيل غيتس",
+      "ستيف جوبز",
+      "مارك زوكربيرغ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "تيم بيرنرز لي",
+      "بيرنرز لي",
+      "تيم بيرنرز"
+    ]
+  },
+  {
+    "id": "tech_032",
+    "category": "technology",
+    "subCategory": "programming",
+    "difficulty": "hard",
+    "question": "ما هي اللغة التي طورها جيمس غوسلينغ؟",
+    "options": [
+      "جافا",
+      "بايثون",
+      "سي شارب",
+      "روبي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جافا"
+    ]
+  },
+  {
+    "id": "tech_033",
+    "category": "technology",
+    "subCategory": "founders",
+    "difficulty": "hard",
+    "question": "من هو مؤسس نظام لينكس؟",
+    "options": [
+      "لينوس تورفالدس",
+      "ريتشي دينيس",
+      "كين تومسون",
+      "ريتشارد ستولمان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "لينوس تورفالدس",
+      "تورفالدس",
+      "لينوس"
+    ]
+  },
+  {
+    "id": "tech_034",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "hard",
+    "question": "في أي سنة أُطلق أول إصدار من نظام لينكس؟",
+    "options": [
+      "1991",
+      "1988",
+      "1995",
+      "2000"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1991",
+      "الف وتسعمئة وواحد وتسعون",
+      "ألف وتسعمئة وواحد وتسعون"
+    ]
+  },
+  {
+    "id": "tech_035",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "hard",
+    "question": "في أي سنة أُطلقت لغة البرمجة جافا؟",
+    "options": [
+      "1995",
+      "1990",
+      "2000",
+      "1998"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1995",
+      "الف وتسعمئة وخمسة وتسعون",
+      "ألف وتسعمئة وخمسة وتسعون"
+    ]
+  },
+  {
+    "id": "tech_036",
+    "category": "technology",
+    "subCategory": "founders",
+    "difficulty": "hard",
+    "question": "من هي أول مبرمجة في التاريخ؟",
+    "options": [
+      "آدا لوفلايس",
+      "جرايس هوبر",
+      "مارغريت هاميلتون",
+      "ماري كوري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "آدا لوفلايس",
+      "ادا لوفلايس",
+      "لوفلايس"
+    ]
+  },
+  {
+    "id": "tech_037",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "hard",
+    "question": "في أي سنة صدر أول جهاز هاتف يعمل بنظام أندرويد؟",
+    "options": [
+      "2008",
+      "2005",
+      "2010",
+      "2012"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "2008",
+      "الفين وتمانية",
+      "الفين وثمانية",
+      "ألفين وثمانية"
+    ]
+  },
+  {
+    "id": "tech_038",
+    "category": "technology",
+    "subCategory": "hardware",
+    "difficulty": "hard",
+    "question": "ما هو أول جهاز هاتف يعمل بنظام أندرويد؟",
+    "options": [
+      "إتش تي سي دريم",
+      "سامسونج جالاكسي إس",
+      "موتورولا درويد",
+      "جوجل نكسس ون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إتش تي سي دريم",
+      "اتش تي سي دريم",
+      "اتش تي سي",
+      "جي ون"
+    ]
+  },
+  {
+    "id": "tech_039",
+    "category": "technology",
+    "subCategory": "founders",
+    "difficulty": "hard",
+    "question": "من هو مخترع الهاتف المحمول؟",
+    "options": [
+      "مارتن كوبر",
+      "غراهام بيل",
+      "نيكولا تسلا",
+      "توماس إديسون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مارتن كوبر",
+      "كوبر"
+    ]
+  },
+  {
+    "id": "tech_040",
+    "category": "technology",
+    "subCategory": "programming",
+    "difficulty": "hard",
+    "question": "ما هي اللغة التي طورها دينيس ريتشي؟",
+    "options": [
+      "سي",
+      "جافا",
+      "بايثون",
+      "روبي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سي",
+      "لغة سي"
+    ]
+  },
+  {
+    "id": "tech_041",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "hard",
+    "question": "في أي سنة تم اختراع الترانزستور؟",
+    "options": [
+      "1947",
+      "1935",
+      "1955",
+      "1960"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1947",
+      "الف وتسعمئة وسبعة وأربعون",
+      "ألف وتسعمئة وسبعة وأربعون"
+    ]
+  },
+  {
+    "id": "tech_042",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "hard",
+    "question": "ما هو أول حاسوب إلكتروني في العالم؟",
+    "options": [
+      "إينياك",
+      "يونيفاك",
+      "آي بي إم 360",
+      "ألطير"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إينياك",
+      "اينياك"
+    ]
+  },
+  {
+    "id": "tech_043",
+    "category": "technology",
+    "subCategory": "founders",
+    "difficulty": "hard",
+    "question": "من هو مؤسس شركة أوراكل؟",
+    "options": [
+      "لاري إليسون",
+      "بيل غيتس",
+      "ستيف جوبز",
+      "جيف بيزوس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "لاري إليسون",
+      "لاري اليسون",
+      "إليسون",
+      "اليسون"
+    ]
+  },
+  {
+    "id": "tech_044",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "hard",
+    "question": "في أي سنة تأسست شركة آي بي إم؟",
+    "options": [
+      "1911",
+      "1920",
+      "1900",
+      "1935"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1911",
+      "الف وتسعمئة وواحد عشر",
+      "ألف وتسعمئة وأحد عشر"
+    ]
+  },
+  {
+    "id": "tech_045",
+    "category": "technology",
+    "subCategory": "programming",
+    "difficulty": "hard",
+    "question": "ما هي اللغة التي طورها غويدو فان روسم؟",
+    "options": [
+      "بايثون",
+      "روبي",
+      "بيرل",
+      "جافاسكريبت"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بايثون"
+    ]
+  },
+  {
+    "id": "tech_046",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "impossible",
+    "question": "ما هو أول فيروس حاسوب في التاريخ؟",
+    "options": [
+      "كريبر",
+      "ميليسا",
+      "آي لوف يو",
+      "كونفيكر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كريبر"
+    ]
+  },
+  {
+    "id": "tech_047",
+    "category": "technology",
+    "subCategory": "programming",
+    "difficulty": "impossible",
+    "question": "في أي سنة أُطلقت أول لغة برمجة عالية المستوى في التاريخ؟",
+    "options": [
+      "1957",
+      "1950",
+      "1965",
+      "1972"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1957",
+      "الف وتسعمئة وسبعة وخمسون",
+      "ألف وتسعمئة وسبعة وخمسون"
+    ]
+  },
+  {
+    "id": "tech_048",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "impossible",
+    "question": "في أي سنة أُطلق نظام ويندوز 95؟",
+    "options": [
+      "1995",
+      "1993",
+      "1998",
+      "2000"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1995",
+      "الف وتسعمئة وخمسة وتسعون",
+      "ألف وتسعمئة وخمسة وتسعون"
+    ]
+  },
+  {
+    "id": "tech_049",
+    "category": "technology",
+    "subCategory": "programming",
+    "difficulty": "impossible",
+    "question": "من هو مخترع لغة البرمجة سي بلس بلس؟",
+    "options": [
+      "بيارن ستروستروب",
+      "دينيس ريتشي",
+      "جيمس غوسلينغ",
+      "غويدو فان روسم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بيارن ستروستروب",
+      "سترستروب",
+      "ستراستروب",
+      "بيارن"
+    ]
+  },
+  {
+    "id": "tech_050",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "impossible",
+    "question": "في أي سنة صدرت أول نسخة من نظام ماكنتوش؟",
+    "options": [
+      "1984",
+      "1980",
+      "1988",
+      "1990"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1984",
+      "الف وتسعمئة وأربعة وثمانون",
+      "ألف وتسعمئة وأربعة وثمانون"
+    ]
+  },
+  {
+    "id": "tech_051",
+    "category": "technology",
+    "subCategory": "platforms",
+    "difficulty": "easy",
+    "question": "ما هي أشهر منصة عالمية للبث المباشر للألعاب؟",
+    "options": [
+      "تويتش",
+      "يوتيوب",
+      "ديسكورد",
+      "ستيم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "تويتش"
+    ]
+  },
+  {
+    "id": "tech_052",
+    "category": "technology",
+    "subCategory": "games",
+    "difficulty": "easy",
+    "question": "ما هي الشركة المطورة للعبة فورتنايت؟",
+    "options": [
+      "إيبيك غيمز",
+      "روكستار",
+      "فالف",
+      "أكتيفجن"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إيبيك غيمز",
+      "ايبيك غيمز",
+      "إيبيك",
+      "ايبيك"
+    ]
+  },
+  {
+    "id": "tech_053",
+    "category": "technology",
+    "subCategory": "games",
+    "difficulty": "easy",
+    "question": "ما هي الشركة المطورة لسلسلة ألعاب جاتا؟",
+    "options": [
+      "روكستار",
+      "يوبي سوفت",
+      "إلكترونيك آرتس",
+      "سي دي بروجكت"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "روكستار",
+      "روكستار غيمز",
+      "روكستار جيمز"
+    ]
+  },
+  {
+    "id": "tech_054",
+    "category": "technology",
+    "subCategory": "software",
+    "difficulty": "easy",
+    "question": "ما هو نظام التشغيل الأكثر استخداماً على خوادم الإنترنت في العالم؟",
+    "options": [
+      "لينكس",
+      "ويندوز",
+      "ماك",
+      "أندرويد"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "لينكس"
+    ]
+  },
+  {
+    "id": "tech_055",
+    "category": "technology",
+    "subCategory": "platforms",
+    "difficulty": "easy",
+    "question": "ما هي المنصة الأشهر عالمياً لسماع الموسيقى والبودكاست؟",
+    "options": [
+      "سبوتيفاي",
+      "ساوند كلاود",
+      "أنغامي",
+      "ديزر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سبوتيفاي",
+      "سبوتفاي"
+    ]
+  },
+  {
+    "id": "tech_056",
+    "category": "technology",
+    "subCategory": "programming",
+    "difficulty": "easy",
+    "question": "ما هي اللغة الأساسية المستخدمة في بناء وتنسيق صفحات الويب؟",
+    "options": [
+      "إتش تي إم إل",
+      "بايثون",
+      "جافا",
+      "سي بلس بلس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إتش تي إم إل",
+      "اتش تي ام ال",
+      "لغة ترميز النص التشعبي"
+    ]
+  },
+  {
+    "id": "tech_057",
+    "category": "technology",
+    "subCategory": "software",
+    "difficulty": "easy",
+    "question": "ما هو المتصفح الشهير مفتوح المصدر؟",
+    "options": [
+      "فايرفوكس",
+      "كروم",
+      "سفاري",
+      "إيدج"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فايرفوكس",
+      "موزيلا فايرفوكس"
+    ]
+  },
+  {
+    "id": "tech_058",
+    "category": "technology",
+    "subCategory": "hardware",
+    "difficulty": "easy",
+    "question": "ما هو المكون الرئيسي المسؤول عن معالجة البيانات في الحاسوب؟",
+    "options": [
+      "المعالج",
+      "الذاكرة",
+      "القرص الصلب",
+      "الشاشة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المعالج",
+      "معالج",
+      "المعالج المركزي",
+      "المعالج الرئيسي"
+    ]
+  },
+  {
+    "id": "tech_059",
+    "category": "technology",
+    "subCategory": "companies",
+    "difficulty": "easy",
+    "question": "ما هي الشركة الأشهر عالمياً في صناعة الطابعات والماسحات الضوئية؟",
+    "options": [
+      "إتش بي",
+      "كانون",
+      "إبسون",
+      "براذر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إتش بي",
+      "اتش بي"
+    ]
+  },
+  {
+    "id": "tech_060",
+    "category": "technology",
+    "subCategory": "platforms",
+    "difficulty": "easy",
+    "question": "ما هي أشهر منصة عالمية للبيع والشراء عبر الإنترنت؟",
+    "options": [
+      "أمازون",
+      "إيباي",
+      "علي إكسبريس",
+      "نون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أمازون",
+      "امازون"
+    ]
+  },
+  {
+    "id": "tech_061",
+    "category": "technology",
+    "subCategory": "hardware",
+    "difficulty": "easy",
+    "question": "ما هو الاسم الشائع للذاكرة العشوائية في الحاسوب؟",
+    "options": [
+      "رام",
+      "روم",
+      "قرص صلب",
+      "كاش"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "رام",
+      "ذاكرة الوصول العشوائي",
+      "ذاكرة عشوائية"
+    ]
+  },
+  {
+    "id": "tech_062",
+    "category": "technology",
+    "subCategory": "platforms",
+    "difficulty": "easy",
+    "question": "ما هي أشهر منصة لمشاهدة الأفلام والمسلسلات؟",
+    "options": [
+      "نتفليكس",
+      "شاهد",
+      "أمازون برايم",
+      "ديزني بلس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نتفليكس",
+      "نتفلكس"
+    ]
+  },
+  {
+    "id": "tech_063",
+    "category": "technology",
+    "subCategory": "software",
+    "difficulty": "easy",
+    "question": "ما هي المنصة الأشهر عالمياً لإنشاء المدونات والمواقع؟",
+    "options": [
+      "ووردبريس",
+      "بلوجر",
+      "ويكي",
+      "جيمدولا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ووردبريس",
+      "وورد بريس"
+    ]
+  },
+  {
+    "id": "tech_064",
+    "category": "technology",
+    "subCategory": "apps",
+    "difficulty": "easy",
+    "question": "ما هو التطبيق الأشهر عالمياً لتعلم اللغات؟",
+    "options": [
+      "دوولينجو",
+      "بابل",
+      "باصو",
+      "ميمرايز"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "دوولينجو",
+      "دولينجو"
+    ]
+  },
+  {
+    "id": "tech_065",
+    "category": "technology",
+    "subCategory": "hardware",
+    "difficulty": "easy",
+    "question": "ما هي التقنية اللاسلكية الأكثر شيوعاً لربط الأجهزة القريبة من بعضها؟",
+    "options": [
+      "بلوتوث",
+      "واي فاي",
+      "إن إف سي",
+      "جي بي إس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بلوتوث"
+    ]
+  },
+  {
+    "id": "tech_066",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "medium",
+    "question": "من هو العالم الذي صمم أول آلة حاسبة ميكانيكية تُسمى الآلة التحليلية؟",
+    "options": [
+      "تشارلز باباج",
+      "آلان تورينغ",
+      "جون فون نيومان",
+      "بيل غيتس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "تشارلز باباج",
+      "باباج"
+    ]
+  },
+  {
+    "id": "tech_067",
+    "category": "technology",
+    "subCategory": "programming",
+    "difficulty": "medium",
+    "question": "ما هي أول لغة برمجة عالية المستوى استُخدمت على نطاق واسع؟",
+    "options": [
+      "فورتران",
+      "كوبول",
+      "بيسك",
+      "سي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فورتران"
+    ]
+  },
+  {
+    "id": "tech_068",
+    "category": "technology",
+    "subCategory": "programming",
+    "difficulty": "medium",
+    "question": "ما هي الشركة المطورة للغة البرمجة تايب سكريبت؟",
+    "options": [
+      "مايكروسوفت",
+      "جوجل",
+      "آبل",
+      "أوراكل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مايكروسوفت"
+    ]
+  },
+  {
+    "id": "tech_069",
+    "category": "technology",
+    "subCategory": "companies",
+    "difficulty": "medium",
+    "question": "ما هي الشركة المطورة لنظام التشغيل الخاص بهواتف الآيفون؟",
+    "options": [
+      "آبل",
+      "جوجل",
+      "سامسونج",
+      "مايكروسوفت"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "آبل",
+      "ابل"
+    ]
+  },
+  {
+    "id": "tech_070",
+    "category": "technology",
+    "subCategory": "networking",
+    "difficulty": "medium",
+    "question": "ما هو البروتوكول الذي يبدأ به عنوان أي موقع ويب آمن؟",
+    "options": [
+      "بروتوكول نقل النص التشعبي الآمن",
+      "بروتوكول نقل الملفات",
+      "بروتوكول البريد",
+      "بروتوكول التحكم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بروتوكول نقل النص التشعبي الآمن",
+      "إتش تي تي بي إس",
+      "اتش تي تي بي اس"
+    ]
+  },
+  {
+    "id": "tech_071",
+    "category": "technology",
+    "subCategory": "hardware",
+    "difficulty": "medium",
+    "question": "كم بت تساوي البايت الواحدة في الحاسوب؟",
+    "options": [
+      "8",
+      "4",
+      "16",
+      "32"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "8",
+      "ثمانية",
+      "ثماني",
+      "ثمان"
+    ]
+  },
+  {
+    "id": "tech_072",
+    "category": "technology",
+    "subCategory": "ai",
+    "difficulty": "medium",
+    "question": "ما هو الاسم الذي يطلق على الذكاء الاصطناعي القادر على إنشاء النصوص والصور؟",
+    "options": [
+      "الذكاء الاصطناعي التوليدي",
+      "الذكاء الاصطناعي الضيق",
+      "التعلم الآلي",
+      "الشبكات العصبية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الذكاء الاصطناعي التوليدي",
+      "الذكاء التوليدي"
+    ]
+  },
+  {
+    "id": "tech_073",
+    "category": "technology",
+    "subCategory": "software",
+    "difficulty": "medium",
+    "question": "ما هي الشركة المطورة لمتصفح سفاري؟",
+    "options": [
+      "آبل",
+      "جوجل",
+      "مايكروسوفت",
+      "موزيلا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "آبل",
+      "ابل"
+    ]
+  },
+  {
+    "id": "tech_074",
+    "category": "technology",
+    "subCategory": "security",
+    "difficulty": "medium",
+    "question": "ما هو المصطلح الذي يطلق على سرقة البيانات المالية عبر رسائل مزيفة؟",
+    "options": [
+      "التصيد الإلكتروني",
+      "الاختراق",
+      "الفيروسات",
+      "التشفير"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "التصيد الإلكتروني",
+      "التصيد",
+      "التصيد الالكتروني"
+    ]
+  },
+  {
+    "id": "tech_075",
+    "category": "technology",
+    "subCategory": "programming",
+    "difficulty": "medium",
+    "question": "ما هي اللغة البرمجية البصرية التي طورتها مؤسسة إم آي تي للأطفال والمبتدئين؟",
+    "options": [
+      "سكراتش",
+      "بايثون",
+      "جافا",
+      "روبي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سكراتش"
+    ]
+  },
+  {
+    "id": "tech_076",
+    "category": "technology",
+    "subCategory": "founders",
+    "difficulty": "medium",
+    "question": "من هو الشريك المؤسس لموقع يوتيوب الذي رفع أول فيديو في تاريخ المنصة؟",
+    "options": [
+      "جاويد كريم",
+      "مارك زوكربيرغ",
+      "بيل غيتس",
+      "جاك دورسي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جاويد كريم",
+      "جاويد",
+      "كريم"
+    ]
+  },
+  {
+    "id": "tech_077",
+    "category": "technology",
+    "subCategory": "software",
+    "difficulty": "medium",
+    "question": "ما هو الجزء الأساسي من نظام التشغيل المسؤول عن إدارة الذاكرة والعمليات؟",
+    "options": [
+      "النواة",
+      "الواجهة",
+      "المشغل",
+      "المترجم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النواة",
+      "نواة"
+    ]
+  },
+  {
+    "id": "tech_078",
+    "category": "technology",
+    "subCategory": "security",
+    "difficulty": "medium",
+    "question": "ما هو البرنامج الخبيث الذي ينتشر عبر نسخ نفسه تلقائياً من جهاز لآخر؟",
+    "options": [
+      "الدودة",
+      "حصان طروادة",
+      "الفيروس",
+      "برامج التجسس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الدودة",
+      "دودة"
+    ]
+  },
+  {
+    "id": "tech_079",
+    "category": "technology",
+    "subCategory": "companies",
+    "difficulty": "medium",
+    "question": "ما هي الشركة التي استحوذت على تطبيق واتساب عام 2014؟",
+    "options": [
+      "فيسبوك",
+      "جوجل",
+      "مايكروسوفت",
+      "آبل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فيسبوك",
+      "ميتا",
+      "شركة فيسبوك"
+    ]
+  },
+  {
+    "id": "tech_080",
+    "category": "technology",
+    "subCategory": "networking",
+    "difficulty": "medium",
+    "question": "ما هو المعرّف الرقمي الذي يميز كل جهاز متصل بالإنترنت؟",
+    "options": [
+      "عنوان الآي بي",
+      "الماك",
+      "اسم النطاق",
+      "المنفذ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عنوان الآي بي",
+      "عنوان اي بي",
+      "الاي بي",
+      "الآي بي",
+      "آي بي"
+    ]
+  },
+  {
+    "id": "tech_081",
+    "category": "technology",
+    "subCategory": "networking",
+    "difficulty": "hard",
+    "question": "ما هو اسم أول شبكة حاسوبية عسكرية أمريكية تعتبر الجد الأكبر للإنترنت؟",
+    "options": [
+      "أربانت",
+      "إنترنت",
+      "إنترانت",
+      "إكسترانت"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أربانت",
+      "اربانت"
+    ]
+  },
+  {
+    "id": "tech_082",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "hard",
+    "question": "في أي سنة أرسل راي توملينسون أول بريد إلكتروني في التاريخ؟",
+    "options": [
+      "1971",
+      "1965",
+      "1980",
+      "1990"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1971",
+      "الف وتسعمئة وواحد وسبعون",
+      "ألف وتسعمئة وواحد وسبعون"
+    ]
+  },
+  {
+    "id": "tech_083",
+    "category": "technology",
+    "subCategory": "programming",
+    "difficulty": "hard",
+    "question": "ما هي اللغة التي اخترعها برندان إيش عام 1995 لبناء تفاعلية صفحات الويب؟",
+    "options": [
+      "جافاسكريبت",
+      "جافا",
+      "بايثون",
+      "روبي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جافاسكريبت",
+      "جافا سكريبت"
+    ]
+  },
+  {
+    "id": "tech_084",
+    "category": "technology",
+    "subCategory": "networking",
+    "difficulty": "hard",
+    "question": "ما هي المؤسسة الدولية المسؤولة عن وضع معايير شبكة الويب العالمية؟",
+    "options": [
+      "رابطة شبكة الويب العالمية",
+      "الأمم المتحدة",
+      "منظمة إيكان",
+      "معهد مهندسي الكهرباء"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "رابطة شبكة الويب العالمية",
+      "دبليو ثري سي",
+      "رابطة الويب العالمية"
+    ]
+  },
+  {
+    "id": "tech_085",
+    "category": "technology",
+    "subCategory": "founders",
+    "difficulty": "hard",
+    "question": "من هو مؤسس شركة ديل المتخصصة في صناعة الحواسيب؟",
+    "options": [
+      "مايكل ديل",
+      "بيل غيتس",
+      "ستيف جوبز",
+      "لاري إليسون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مايكل ديل"
+    ]
+  },
+  {
+    "id": "tech_086",
+    "category": "technology",
+    "subCategory": "crypto",
+    "difficulty": "hard",
+    "question": "ما هي أول دولة في العالم تعتمد عملة البيتكوين كعملة قانونية رسمية؟",
+    "options": [
+      "السلفادور",
+      "اليابان",
+      "سويسرا",
+      "سنغافورة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "السلفادور",
+      "السالڤادور"
+    ]
+  },
+  {
+    "id": "tech_087",
+    "category": "technology",
+    "subCategory": "security",
+    "difficulty": "hard",
+    "question": "ما هو اسم أشهر هجوم إلكتروني استهدف المنشآت النووية الإيرانية؟",
+    "options": [
+      "ستكسنت",
+      "واناكراي",
+      "ميليسا",
+      "آي لوف يو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ستكسنت"
+    ]
+  },
+  {
+    "id": "tech_088",
+    "category": "technology",
+    "subCategory": "networking",
+    "difficulty": "hard",
+    "question": "كم عدد البتات التي يتكون منها عنوان الآي بي في الإصدار الرابع؟",
+    "options": [
+      "32",
+      "64",
+      "128",
+      "16"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "32",
+      "اثنان وثلاثون",
+      "اثنين وثلاثين"
+    ]
+  },
+  {
+    "id": "tech_089",
+    "category": "technology",
+    "subCategory": "networking",
+    "difficulty": "hard",
+    "question": "ما هو البروتوكول المسؤول عن تحويل أسماء المواقع إلى عناوين رقمية؟",
+    "options": [
+      "نظام أسماء النطاقات",
+      "بروتوكول الإنترنت",
+      "بروتوكول البريد",
+      "بروتوكول النقل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نظام أسماء النطاقات",
+      "دي إن إس",
+      "نظام اسماء النطاقات",
+      "خدمة أسماء النطاقات"
+    ]
+  },
+  {
+    "id": "tech_090",
+    "category": "technology",
+    "subCategory": "hardware",
+    "difficulty": "hard",
+    "question": "ما هو الاسم الشائع لوحدة التخزين التي لا تحتوي على أجزاء متحركة؟",
+    "options": [
+      "القرص الصلب من نوع إس إس دي",
+      "القرص الصلب التقليدي",
+      "ذاكرة رام",
+      "الذاكرة الوميضية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إس إس دي",
+      "اس اس دي",
+      "قرص الحالة الصلبة"
+    ]
+  },
+  {
+    "id": "tech_091",
+    "category": "technology",
+    "subCategory": "hardware",
+    "difficulty": "hard",
+    "question": "ما هي وحدة قياس سرعة معالج الحاسوب؟",
+    "options": [
+      "الهرتز",
+      "البايت",
+      "البت",
+      "الواط"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الهرتز",
+      "هرتز",
+      "جيجاهرتز",
+      "ميجاهرتز"
+    ]
+  },
+  {
+    "id": "tech_092",
+    "category": "technology",
+    "subCategory": "programming",
+    "difficulty": "hard",
+    "question": "ما هو البرنامج المسؤول عن ترجمة الكود المكتوب بلغة عالية المستوى إلى لغة الآلة؟",
+    "options": [
+      "المترجم",
+      "المفسر",
+      "الرابط",
+      "المحرر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المترجم",
+      "مترجم",
+      "الكومبايلر",
+      "كومبايلر"
+    ]
+  },
+  {
+    "id": "tech_093",
+    "category": "technology",
+    "subCategory": "companies",
+    "difficulty": "hard",
+    "question": "ما هي الشركة المالكة لمعمارية المعالجات الأشهر في الهواتف الذكية؟",
+    "options": [
+      "أرم القابضة",
+      "إنتل",
+      "كوالكوم",
+      "إنفيديا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أرم القابضة",
+      "ارم القابضة",
+      "أرم",
+      "ارم"
+    ]
+  },
+  {
+    "id": "tech_094",
+    "category": "technology",
+    "subCategory": "programming",
+    "difficulty": "hard",
+    "question": "ما هي أول لغة برمجة كائنية التوجه طُورت في العالم؟",
+    "options": [
+      "سيمولا",
+      "جافا",
+      "سي بلس بلس",
+      "سمول توك"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سيمولا"
+    ]
+  },
+  {
+    "id": "tech_095",
+    "category": "technology",
+    "subCategory": "hardware",
+    "difficulty": "hard",
+    "question": "ما هو أول معالج دقيق تجاري أطلقته شركة إنتل عام 1971؟",
+    "options": [
+      "إنتل 4004",
+      "إنتل 8086",
+      "إنتل 386",
+      "إنتل بنتيوم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إنتل 4004",
+      "انتل 4004",
+      "4004"
+    ]
+  },
+  {
+    "id": "tech_096",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "impossible",
+    "question": "ما هو اسم أول حاسوب إلكتروني رقمي بالكامل صُمم لتحليل الشفرات في بريطانيا؟",
+    "options": [
+      "كولوسوس",
+      "إينياك",
+      "يونيفاك",
+      "ألطير"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كولوسوس"
+    ]
+  },
+  {
+    "id": "tech_097",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "impossible",
+    "question": "ما هو عنوان أول فيديو رُفع على منصة يوتيوب عام 2005؟",
+    "options": [
+      "أنا في حديقة الحيوان",
+      "أول فيديو",
+      "مرحبا بالعالم",
+      "اختبار الكاميرا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أنا في حديقة الحيوان",
+      "انا في حديقة الحيوان",
+      "حديقة الحيوان"
+    ]
+  },
+  {
+    "id": "tech_098",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "impossible",
+    "question": "في أي سنة تم تسجيل أول اسم نطاق في تاريخ الإنترنت؟",
+    "options": [
+      "1985",
+      "1971",
+      "1990",
+      "1995"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1985",
+      "الف وتسعمئة وخمسة وثمانون",
+      "ألف وتسعمئة وخمسة وثمانون"
+    ]
+  },
+  {
+    "id": "tech_099",
+    "category": "technology",
+    "subCategory": "networking",
+    "difficulty": "impossible",
+    "question": "ما هو اسم أول شبكة اتصالات لاسلكية واسعة النطاق طُورت في هاواي عام 1971؟",
+    "options": [
+      "ألوهانت",
+      "أربانت",
+      "بلوتوث",
+      "واي ماكس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ألوهانت",
+      "الوهانت"
+    ]
+  },
+  {
+    "id": "tech_100",
+    "category": "technology",
+    "subCategory": "history",
+    "difficulty": "impossible",
+    "question": "ما هو اسم أول هاتف ذكي تجاري يعتمد بالكامل على شاشة اللمس أطلقته آي بي إم عام 1992؟",
+    "options": [
+      "سيمون",
+      "آيفون",
+      "نوكيا 9000",
+      "بلاك بيري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سيمون"
+    ]
   }
 ]
