@@ -1,5 +1,1871 @@
 [
   {
+    "id": "art_001",
+    "category": "arts",
+    "subCategory": "poetry",
+    "difficulty": "easy",
+    "question": "من هو الشاعر الملقب بأمير الشعراء؟",
+    "options": [
+      "أحمد شوقي",
+      "حافظ إبراهيم",
+      "محمود درويش",
+      "نزار قباني"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أحمد شوقي",
+      "احمد شوقي",
+      "شوقي"
+    ]
+  },
+  {
+    "id": "art_002",
+    "category": "arts",
+    "subCategory": "poetry",
+    "difficulty": "easy",
+    "question": "من هو الشاعر الملقب بشاعر النيل؟",
+    "options": [
+      "حافظ إبراهيم",
+      "أحمد شوقي",
+      "المتنبي",
+      "البحتري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "حافظ إبراهيم",
+      "حافظ ابراهيم",
+      "حافظ"
+    ]
+  },
+  {
+    "id": "art_003",
+    "category": "arts",
+    "subCategory": "poetry",
+    "difficulty": "easy",
+    "question": "من هو الشاعر الملقب بشاعر الرسول؟",
+    "options": [
+      "حسان بن ثابت",
+      "امرؤ القيس",
+      "عنترة بن شداد",
+      "جرير"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "حسان بن ثابت",
+      "حسان",
+      "حسان بن ثابت الأنصاري"
+    ]
+  },
+  {
+    "id": "art_004",
+    "category": "arts",
+    "subCategory": "poetry",
+    "difficulty": "easy",
+    "question": "من هو الشاعر المعروف بلقب المتنبي؟",
+    "options": [
+      "أحمد بن الحسين الجعفي",
+      "أبو الطيب المتنبي",
+      "أبو تمام",
+      "البحتري"
+    ],
+    "correctIndex": 1,
+    "acceptedAnswers": [
+      "أبو الطيب المتنبي",
+      "المتنبي",
+      "ابو الطيب المتنبي"
+    ]
+  },
+  {
+    "id": "art_005",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "easy",
+    "question": "من هو مؤلف رواية «أولاد حارتنا»؟",
+    "options": [
+      "نجيب محفوظ",
+      "طه حسين",
+      "توفيق الحكيم",
+      "يوسف إدريس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نجيب محفوظ",
+      "محفوظ"
+    ]
+  },
+  {
+    "id": "art_006",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "easy",
+    "question": "من هو مؤلف ثلاثية «بين القصرين»؟",
+    "options": [
+      "نجيب محفوظ",
+      "يوسف السباعي",
+      "إحسان عبد القدوس",
+      "طه حسين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نجيب محفوظ",
+      "محفوظ"
+    ]
+  },
+  {
+    "id": "art_007",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "easy",
+    "question": "من هو مؤلف كتاب «الأيام»؟",
+    "options": [
+      "طه حسين",
+      "توفيق الحكيم",
+      "العقاد",
+      "المازني"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "طه حسين",
+      "طه"
+    ]
+  },
+  {
+    "id": "art_008",
+    "category": "arts",
+    "subCategory": "cinema",
+    "difficulty": "easy",
+    "question": "ما هي أشهر جائزة سينمائية عالمية؟",
+    "options": [
+      "الأوسكار",
+      "غولدن غلوب",
+      "بافتا",
+      "السعفة الذهبية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الأوسكار",
+      "الاوسكار",
+      "أوسكار"
+    ]
+  },
+  {
+    "id": "art_009",
+    "category": "arts",
+    "subCategory": "cinema",
+    "difficulty": "easy",
+    "question": "ما هي الدولة التي تُقام فيها جوائز الأوسكار؟",
+    "options": [
+      "الولايات المتحدة",
+      "فرنسا",
+      "بريطانيا",
+      "إيطاليا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الولايات المتحدة",
+      "امريكا",
+      "أمريكا",
+      "الولايات المتحدة الأمريكية"
+    ]
+  },
+  {
+    "id": "art_010",
+    "category": "arts",
+    "subCategory": "music",
+    "difficulty": "easy",
+    "question": "ما هي الآلة الموسيقية المعروفة بملكة الآلات؟",
+    "options": [
+      "البيانو",
+      "الكمان",
+      "العود",
+      "الناي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البيانو",
+      "بيانو"
+    ]
+  },
+  {
+    "id": "art_011",
+    "category": "arts",
+    "subCategory": "music",
+    "difficulty": "easy",
+    "question": "ما هي الآلة الوترية الشهيرة في الموسيقى العربية؟",
+    "options": [
+      "العود",
+      "الكمان",
+      "البيانو",
+      "الناي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "العود",
+      "عود"
+    ]
+  },
+  {
+    "id": "art_012",
+    "category": "arts",
+    "subCategory": "music",
+    "difficulty": "easy",
+    "question": "من هي المغنية الملقبة بكوكب الشرق؟",
+    "options": [
+      "أم كلثوم",
+      "فيروز",
+      "أسمهان",
+      "وردة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أم كلثوم",
+      "ام كلثوم",
+      "ام كلثوم",
+      "كوكب الشرق"
+    ]
+  },
+  {
+    "id": "art_013",
+    "category": "arts",
+    "subCategory": "music",
+    "difficulty": "easy",
+    "question": "من هو الموسيقار المصري الشهير المعروف بموسيقار الأجيال؟",
+    "options": [
+      "محمد عبد الوهاب",
+      "رياض السنباطي",
+      "بليغ حمدي",
+      "فريد الأطرش"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "محمد عبد الوهاب",
+      "محمد عبدالوهاب",
+      "عبد الوهاب"
+    ]
+  },
+  {
+    "id": "art_014",
+    "category": "arts",
+    "subCategory": "theater",
+    "difficulty": "easy",
+    "question": "ما هو المسرح الشهير الواقع في لندن حيث تُعرض مسرحيات شكسبير؟",
+    "options": [
+      "مسرح غلوب",
+      "مسرح البولشوي",
+      "مسرح لا سكالا",
+      "مسرح الأوبرا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "غلوب",
+      "مسرح غلوب",
+      "جلوب",
+      "مسرح جلوب"
+    ]
+  },
+  {
+    "id": "art_015",
+    "category": "arts",
+    "subCategory": "museums",
+    "difficulty": "easy",
+    "question": "ما هو أشهر متحف في العالم يقع في باريس؟",
+    "options": [
+      "اللوفر",
+      "المتحف البريطاني",
+      "متحف المتروبوليتان",
+      "متحف برلين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "اللوفر",
+      "متحف اللوفر",
+      "لوفر"
+    ]
+  },
+  {
+    "id": "art_016",
+    "category": "arts",
+    "subCategory": "poetry",
+    "difficulty": "medium",
+    "question": "من هو الشاعر الملقب بامرئ القيس؟",
+    "options": [
+      "حُجر بن الحارث",
+      "طرفة بن العبد",
+      "زهير بن أبي سلمى",
+      "عنترة بن شداد"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "حجر بن الحارث",
+      "حجر بن الحارث الكندي"
+    ]
+  },
+  {
+    "id": "art_017",
+    "category": "arts",
+    "subCategory": "poetry",
+    "difficulty": "medium",
+    "question": "من هو الشاعر الجاهلي صاحب المعلقة المعروفة بـ«قفا نبك»؟",
+    "options": [
+      "امرؤ القيس",
+      "عنترة بن شداد",
+      "طرفة بن العبد",
+      "لبيد بن ربيعة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "امرؤ القيس",
+      "امرئ القيس",
+      "امرؤ القيس"
+    ]
+  },
+  {
+    "id": "art_018",
+    "category": "arts",
+    "subCategory": "poetry",
+    "difficulty": "medium",
+    "question": "من هو الشاعر الجاهلي صاحب معلقة «هل غادر الشعراء من متردم»؟",
+    "options": [
+      "عنترة بن شداد",
+      "امرؤ القيس",
+      "زهير بن أبي سلمى",
+      "الحارث بن حلزة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عنترة بن شداد",
+      "عنترة",
+      "عنتر"
+    ]
+  },
+  {
+    "id": "art_019",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "medium",
+    "question": "ما هي أشهر ملحمة شعرية يونانية قديمة؟",
+    "options": [
+      "الإلياذة",
+      "الإنيادة",
+      "الشاهنامة",
+      "الكوميديا الإلهية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الإلياذة",
+      "الالياذة",
+      "إلياذة"
+    ]
+  },
+  {
+    "id": "art_020",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "medium",
+    "question": "من هو مؤلف الملحمة الشعرية «الإلياذة»؟",
+    "options": [
+      "هوميروس",
+      "فيرجيل",
+      "دانتي",
+      "سوفوكليس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "هوميروس"
+    ]
+  },
+  {
+    "id": "art_021",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "medium",
+    "question": "من هو مؤلف رواية «البؤساء»؟",
+    "options": [
+      "فيكتور هوجو",
+      "بلزاك",
+      "تشارلز ديكنز",
+      "تولستوي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فيكتور هوجو",
+      "هوجو"
+    ]
+  },
+  {
+    "id": "art_022",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "medium",
+    "question": "من هو مؤلف رواية «الحرب والسلام»؟",
+    "options": [
+      "ليو تولستوي",
+      "دوستويفسكي",
+      "أنطون تشيخوف",
+      "بوشكين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ليو تولستوي",
+      "تولستوي"
+    ]
+  },
+  {
+    "id": "art_023",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "medium",
+    "question": "من هو مؤلف رواية «ثلاثة رجال في قارب»؟",
+    "options": [
+      "جيروم كلابكا جيروم",
+      "مارك توين",
+      "أوسكار وايلد",
+      "جورج أورويل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جيروم كلابكا جيروم",
+      "جيروم",
+      "جيروم ك. جيروم"
+    ]
+  },
+  {
+    "id": "art_024",
+    "category": "arts",
+    "subCategory": "cinema",
+    "difficulty": "medium",
+    "question": "ما هي أقدم صناعة سينمائية في العالم؟",
+    "options": [
+      "الهندية",
+      "الأمريكية",
+      "الفرنسية",
+      "الإيطالية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الهندية",
+      "الهند",
+      "بوليوود"
+    ]
+  },
+  {
+    "id": "art_025",
+    "category": "arts",
+    "subCategory": "cinema",
+    "difficulty": "medium",
+    "question": "ما هي الدولة التي اخترع فيها الأخوان لوميير السينما؟",
+    "options": [
+      "فرنسا",
+      "الولايات المتحدة",
+      "بريطانيا",
+      "ألمانيا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فرنسا"
+    ]
+  },
+  {
+    "id": "art_026",
+    "category": "arts",
+    "subCategory": "music",
+    "difficulty": "medium",
+    "question": "ما هي الآلة الموسيقية التي تُعزف بالنفخ وتُصنع من القصب؟",
+    "options": [
+      "الناي",
+      "العود",
+      "الكمان",
+      "البيانو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الناي",
+      "ناي"
+    ]
+  },
+  {
+    "id": "art_027",
+    "category": "arts",
+    "subCategory": "music",
+    "difficulty": "medium",
+    "question": "ما هو المقام الموسيقي العربي الشهير الذي يُقال إنه مقام الفرح؟",
+    "options": [
+      "مقام الرست",
+      "مقام الحجاز",
+      "مقام الصبا",
+      "مقام النهاوند"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مقام الرست",
+      "الرست",
+      "رست"
+    ]
+  },
+  {
+    "id": "art_028",
+    "category": "arts",
+    "subCategory": "museums",
+    "difficulty": "medium",
+    "question": "ما هو المتحف الأشهر في مصر والذي يضم آثاراً فرعونية عريقة؟",
+    "options": [
+      "المتحف المصري",
+      "المتحف البريطاني",
+      "متحف اللوفر",
+      "متحف برلين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المتحف المصري",
+      "المتحف المصري بالتحرير",
+      "المتحف المصري بالقاهرة"
+    ]
+  },
+  {
+    "id": "art_029",
+    "category": "arts",
+    "subCategory": "architecture",
+    "difficulty": "medium",
+    "question": "ما هو المعلم المعماري الأشهر في فرنسا؟",
+    "options": [
+      "برج إيفل",
+      "الكولوسيوم",
+      "تاج محل",
+      "برج بيزا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "برج إيفل",
+      "ايفل",
+      "إيفل"
+    ]
+  },
+  {
+    "id": "art_030",
+    "category": "arts",
+    "subCategory": "architecture",
+    "difficulty": "medium",
+    "question": "ما هو المعلم المعماري الأشهر في الهند؟",
+    "options": [
+      "تاج محل",
+      "برج إيفل",
+      "الكولوسيوم",
+      "سور الصين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "تاج محل",
+      "تاج محل"
+    ]
+  },
+  {
+    "id": "art_031",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "hard",
+    "question": "من هو مؤلف رواية «مئة عام من العزلة»؟",
+    "options": [
+      "غابرييل غارسيا ماركيز",
+      "بابلو نيرودا",
+      "خورخي لويس بورخيس",
+      "ماريو بارغاس يوسا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "غابرييل غارسيا ماركيز",
+      "ماركيز",
+      "غارسيا ماركيز"
+    ]
+  },
+  {
+    "id": "art_032",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "hard",
+    "question": "من هو مؤلف رواية «العجوز والبحر»؟",
+    "options": [
+      "إرنست همنغواي",
+      "مارك توين",
+      "جون شتاينبك",
+      "وليام فوكنر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "إرنست همنغواي",
+      "ارنست همنغواي",
+      "همنغواي"
+    ]
+  },
+  {
+    "id": "art_033",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "hard",
+    "question": "من هو مؤلف رواية «الجريمة والعقاب»؟",
+    "options": [
+      "دوستويفسكي",
+      "تولستوي",
+      "تشيخوف",
+      "غوغول"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "دوستويفسكي",
+      "فيودور دوستويفسكي",
+      "دستويفسكي"
+    ]
+  },
+  {
+    "id": "art_034",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "hard",
+    "question": "ما هي اللغة الأصلية لرواية «دون كيشوت»؟",
+    "options": [
+      "الإسبانية",
+      "الفرنسية",
+      "الإيطالية",
+      "البرتغالية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الإسبانية",
+      "الاسبانية",
+      "اسبانية"
+    ]
+  },
+  {
+    "id": "art_035",
+    "category": "arts",
+    "subCategory": "poetry",
+    "difficulty": "hard",
+    "question": "من هو الشاعر الجاهلي صاحب معلقة «أمن أم أوفى دمنة لم تكلم»؟",
+    "options": [
+      "زهير بن أبي سلمى",
+      "امرؤ القيس",
+      "عنترة",
+      "الحارث بن حلزة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "زهير بن أبي سلمى",
+      "زهير",
+      "زهير بن ابي سلمى"
+    ]
+  },
+  {
+    "id": "art_036",
+    "category": "arts",
+    "subCategory": "poetry",
+    "difficulty": "hard",
+    "question": "من هو الشاعر العربي الذي يُقال إنه أشعر العرب؟",
+    "options": [
+      "المتنبي",
+      "امرؤ القيس",
+      "أبو تمام",
+      "البحتري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المتنبي",
+      "أبو الطيب المتنبي",
+      "ابو الطيب المتنبي"
+    ]
+  },
+  {
+    "id": "art_037",
+    "category": "arts",
+    "subCategory": "music",
+    "difficulty": "hard",
+    "question": "ما هي الفترة الزمنية التي عاش فيها الموسيقار الألماني بيتهوفن؟",
+    "options": [
+      "1770 - 1827",
+      "1700 - 1750",
+      "1850 - 1900",
+      "1600 - 1650"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1770-1827",
+      "1770 - 1827",
+      "الف وسبعمئة وسبعون الى الف وثمانمئة وسبعة وعشرون"
+    ]
+  },
+  {
+    "id": "art_038",
+    "category": "arts",
+    "subCategory": "music",
+    "difficulty": "hard",
+    "question": "ما هي الجنسية الأصلية للموسيقار موتسارت؟",
+    "options": [
+      "النمساوية",
+      "الألمانية",
+      "الإيطالية",
+      "الفرنسية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "النمساوية",
+      "نمساوي",
+      "نمساوية"
+    ]
+  },
+  {
+    "id": "art_039",
+    "category": "arts",
+    "subCategory": "theater",
+    "difficulty": "hard",
+    "question": "من هو الكاتب المسرحي الإنجليزي الأشهر في التاريخ؟",
+    "options": [
+      "شكسبير",
+      "جورج برنارد شو",
+      "أوسكار وايلد",
+      "كريستوفر مارلو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "شكسبير",
+      "وليام شكسبير"
+    ]
+  },
+  {
+    "id": "art_040",
+    "category": "arts",
+    "subCategory": "theater",
+    "difficulty": "hard",
+    "question": "ما هي المسرحية الشهيرة التي كتبها شكسبير عن أمير الدنمارك؟",
+    "options": [
+      "هاملت",
+      "ماكبث",
+      "عطيل",
+      "الملك لير"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "هاملت",
+      "هملت"
+    ]
+  },
+  {
+    "id": "art_041",
+    "category": "arts",
+    "subCategory": "theater",
+    "difficulty": "hard",
+    "question": "من هو مؤلف مسرحية «روميو وجولييت»؟",
+    "options": [
+      "شكسبير",
+      "موليير",
+      "برنارد شو",
+      "تشيخوف"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "شكسبير",
+      "وليام شكسبير"
+    ]
+  },
+  {
+    "id": "art_042",
+    "category": "arts",
+    "subCategory": "architecture",
+    "difficulty": "hard",
+    "question": "ما هو المعلم المعماري الأشهر في إيطاليا؟",
+    "options": [
+      "الكولوسيوم",
+      "برج إيفل",
+      "تاج محل",
+      "برج بيزا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الكولوسيوم",
+      "كولوسيوم",
+      "الكولوسيوم الروماني"
+    ]
+  },
+  {
+    "id": "art_043",
+    "category": "arts",
+    "subCategory": "cinema",
+    "difficulty": "hard",
+    "question": "ما هي أشهر جائزة سينمائية في أوروبا؟",
+    "options": [
+      "السعفة الذهبية",
+      "الأوسكار",
+      "غولدن غلوب",
+      "بافتا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "السعفة الذهبية",
+      "السعفه الذهبيه",
+      "سعفة كان"
+    ]
+  },
+  {
+    "id": "art_044",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "hard",
+    "question": "من هو الأديب العربي الحائز على جائزة نوبل في الأدب؟",
+    "options": [
+      "نجيب محفوظ",
+      "طه حسين",
+      "توفيق الحكيم",
+      "جبران خليل جبران"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "نجيب محفوظ",
+      "محفوظ"
+    ]
+  },
+  {
+    "id": "art_045",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "hard",
+    "question": "في أي سنة حصل نجيب محفوظ على جائزة نوبل في الأدب؟",
+    "options": [
+      "1988",
+      "1980",
+      "1995",
+      "1975"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "1988",
+      "الف وتسعمئة وثمانية وثمانون",
+      "الف وتسعمئة وثمانيه وثمانون"
+    ]
+  },
+  {
+    "id": "art_046",
+    "category": "arts",
+    "subCategory": "poetry",
+    "difficulty": "impossible",
+    "question": "من هو الشاعر العربي صاحب قصيدة «البردة» الشهيرة؟",
+    "options": [
+      "البوصيري",
+      "المتنبي",
+      "أبو نواس",
+      "ابن الفارض"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "البوصيري",
+      "بوصيري",
+      "الإمام البوصيري"
+    ]
+  },
+  {
+    "id": "art_047",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "impossible",
+    "question": "من هو مؤلف كتاب «كليلة ودمنة» بالعربية؟",
+    "options": [
+      "ابن المقفع",
+      "الجاحظ",
+      "ابن قتيبة",
+      "الأصمعي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ابن المقفع",
+      "ابن المقفع",
+      "عبد الله بن المقفع"
+    ]
+  },
+  {
+    "id": "art_048",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "impossible",
+    "question": "من هو مؤلف كتاب «البخلاء»؟",
+    "options": [
+      "الجاحظ",
+      "ابن المقفع",
+      "أبو حيان التوحيدي",
+      "ابن قتيبة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الجاحظ",
+      "عمرو بن بحر الجاحظ"
+    ]
+  },
+  {
+    "id": "art_049",
+    "category": "arts",
+    "subCategory": "cinema",
+    "difficulty": "impossible",
+    "question": "من هو مخرج فيلم تايتانيك الشهير؟",
+    "options": [
+      "جيمس كاميرون",
+      "ستيفن سبيلبرغ",
+      "كريستوفر نولان",
+      "مارتن سكورسيزي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جيمس كاميرون",
+      "كاميرون"
+    ]
+  },
+  {
+    "id": "art_050",
+    "category": "arts",
+    "subCategory": "music",
+    "difficulty": "impossible",
+    "question": "من هو الموسيقار الألماني الذي أصيب بالصمم في آخر حياته؟",
+    "options": [
+      "بيتهوفن",
+      "موتسارت",
+      "باخ",
+      "شوبان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بيتهوفن",
+      "لودفيغ فان بيتهوفن",
+      "فان بيتهوفن"
+    ]
+  },
+  {
+    "id": "art_051",
+    "category": "arts",
+    "subCategory": "painting",
+    "difficulty": "easy",
+    "question": "ما هي اللوحة الأشهر للفنان ليوناردو دافنشي؟",
+    "options": [
+      "الموناليزا",
+      "ليلة النجوم",
+      "الصرخة",
+      "دوار الشمس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الموناليزا",
+      "موناليزا",
+      "الجيوكوندا",
+      "جيوكوندا"
+    ]
+  },
+  {
+    "id": "art_052",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "easy",
+    "question": "من هو مؤلف سلسلة روايات شرلوك هولمز؟",
+    "options": [
+      "آرثر كونان دويل",
+      "أغاثا كريستي",
+      "تشارلز ديكنز",
+      "جول فيرن"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "آرثر كونان دويل",
+      "كونان دويل",
+      "آرثر دويل"
+    ]
+  },
+  {
+    "id": "art_053",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "easy",
+    "question": "ما هي الجائزة الأدبية البريطانية الأشهر للروايات؟",
+    "options": [
+      "جائزة بوكر",
+      "جائزة نوبل",
+      "جائزة غونكور",
+      "جائزة بوليتزر"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بوكر",
+      "جائزة بوكر",
+      "مان بوكر"
+    ]
+  },
+  {
+    "id": "art_054",
+    "category": "arts",
+    "subCategory": "music",
+    "difficulty": "easy",
+    "question": "من هي المطربة اللبنانية الملقبة بجارة القمر؟",
+    "options": [
+      "فيروز",
+      "صباح",
+      "نجوى كرم",
+      "ماجدة الرومي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فيروز",
+      "فيروز"
+    ]
+  },
+  {
+    "id": "art_055",
+    "category": "arts",
+    "subCategory": "music",
+    "difficulty": "easy",
+    "question": "من هو المطرب المصري الملقب بالعندليب الأسمر؟",
+    "options": [
+      "عبد الحليم حافظ",
+      "محمد عبد الوهاب",
+      "فريد الأطرش",
+      "محمد فوزي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عبد الحليم حافظ",
+      "عبد الحليم",
+      "العندليب"
+    ]
+  },
+  {
+    "id": "art_056",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "easy",
+    "question": "من هو مؤلف رواية «موسم الهجرة إلى الشمال»؟",
+    "options": [
+      "الطيب صالح",
+      "نجيب محفوظ",
+      "غسان كنفاني",
+      "إحسان عبد القدوس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الطيب صالح",
+      "الطيب"
+    ]
+  },
+  {
+    "id": "art_057",
+    "category": "arts",
+    "subCategory": "dance",
+    "difficulty": "easy",
+    "question": "ما هو النوع الفني الذي يعتمد على الرقص الكلاسيكي الأكاديمي؟",
+    "options": [
+      "الباليه",
+      "الفلامنكو",
+      "التانغو",
+      "الهيب هوب"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الباليه",
+      "باليه"
+    ]
+  },
+  {
+    "id": "art_058",
+    "category": "arts",
+    "subCategory": "painting",
+    "difficulty": "easy",
+    "question": "من هو الرسام الهولندي الشهير صاحب لوحة دوار الشمس؟",
+    "options": [
+      "فينسنت فان غوخ",
+      "بابلو بيكاسو",
+      "كلود مونيه",
+      "ليوناردو دافنشي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فان غوخ",
+      "فينسنت فان غوخ",
+      "فينسنت فان جوخ",
+      "فان جوخ"
+    ]
+  },
+  {
+    "id": "art_059",
+    "category": "arts",
+    "subCategory": "architecture",
+    "difficulty": "easy",
+    "question": "ما هو اسم أشهر دار أوبرا في أستراليا؟",
+    "options": [
+      "دار أوبرا سيدني",
+      "مسرح البولشوي",
+      "دار الأوبرا المصرية",
+      "مسرح لا سكالا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "دار أوبرا سيدني",
+      "أوبرا سيدني",
+      "اوبرا سيدني"
+    ]
+  },
+  {
+    "id": "art_060",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "easy",
+    "question": "من هو مؤلف رواية «دراكولا» الشهيرة؟",
+    "options": [
+      "برام ستوكر",
+      "ماري شيلي",
+      "إدغار آلان بو",
+      "ستيفن كينغ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "برام ستوكر",
+      "ستوكر"
+    ]
+  },
+  {
+    "id": "art_061",
+    "category": "arts",
+    "subCategory": "museums",
+    "difficulty": "easy",
+    "question": "ما هو المتحف الشهير في لندن الذي يضم حجر رشيد؟",
+    "options": [
+      "المتحف البريطاني",
+      "متحف اللوفر",
+      "المتحف المصري",
+      "متحف مدام توسو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المتحف البريطاني",
+      "المتحف البريطاني في لندن"
+    ]
+  },
+  {
+    "id": "art_062",
+    "category": "arts",
+    "subCategory": "music",
+    "difficulty": "easy",
+    "question": "ما هي أوبرا جوزيبي فيردي الشهيرة المستوحاة من مصر القديمة؟",
+    "options": [
+      "عايدة",
+      "كارمن",
+      "لا ترافياتا",
+      "الناي السحري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عايدة",
+      "عايده"
+    ]
+  },
+  {
+    "id": "art_063",
+    "category": "arts",
+    "subCategory": "theater",
+    "difficulty": "easy",
+    "question": "ما هي اللغة الأصلية التي كتب بها شكسبير مسرحياته؟",
+    "options": [
+      "الإنجليزية",
+      "الفرنسية",
+      "الإيطالية",
+      "الألمانية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الإنجليزية",
+      "الانجليزية",
+      "إنجليزية",
+      "انجليزية"
+    ]
+  },
+  {
+    "id": "art_064",
+    "category": "arts",
+    "subCategory": "cinema",
+    "difficulty": "easy",
+    "question": "من هو مخرج فيلم تايتانيك الشهير؟",
+    "options": [
+      "جيمس كاميرون",
+      "ستيفن سبيلبرغ",
+      "كريستوفر نولان",
+      "مارتن سكورسيزي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جيمس كاميرون",
+      "كاميرون"
+    ]
+  },
+  {
+    "id": "art_065",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "easy",
+    "question": "من هو مؤلف رواية «الأم»؟",
+    "options": [
+      "مكسيم غوركي",
+      "تولستوي",
+      "تشيخوف",
+      "بوشكين"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مكسيم غوركي",
+      "غوركي",
+      "مكسيم جوركي"
+    ]
+  },
+  {
+    "id": "art_066",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "medium",
+    "question": "من هو مؤلف رواية «ذاكرة الجسد»؟",
+    "options": [
+      "أحلام مستغانمي",
+      "غادة السمان",
+      "رضوى عاشور",
+      "حنان الشيخ"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أحلام مستغانمي",
+      "أحلام مستغانمي"
+    ]
+  },
+  {
+    "id": "art_067",
+    "category": "arts",
+    "subCategory": "poetry",
+    "difficulty": "medium",
+    "question": "من هو الشاعر الفلسطيني صاحب القصيدة الشهيرة «سجل أنا عربي»؟",
+    "options": [
+      "محمود درويش",
+      "سميح القاسم",
+      "توفيق زياد",
+      "إبراهيم طوقان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "محمود درويش",
+      "درويش"
+    ]
+  },
+  {
+    "id": "art_068",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "medium",
+    "question": "من هو مؤلف كتاب «المقدمة» الشهير في علم العمران والتاريخ؟",
+    "options": [
+      "ابن خلدون",
+      "ابن الأثير",
+      "المسعودي",
+      "الطبري"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ابن خلدون",
+      "ابن خلدون"
+    ]
+  },
+  {
+    "id": "art_069",
+    "category": "arts",
+    "subCategory": "painting",
+    "difficulty": "medium",
+    "question": "ما هي أشهر لوحة للفنان النرويجي إدفارد مونك؟",
+    "options": [
+      "الصرخة",
+      "الموناليزا",
+      "ليلة النجوم",
+      "غورنيكا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الصرخة",
+      "الصرخه",
+      "الصرخة"
+    ]
+  },
+  {
+    "id": "art_070",
+    "category": "arts",
+    "subCategory": "theater",
+    "difficulty": "medium",
+    "question": "من هو الكاتب الفرنسي مؤلف مسرحية «البخيل»؟",
+    "options": [
+      "موليير",
+      "راسين",
+      "كورناي",
+      "فيكتور هوجو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "موليير",
+      "موليير"
+    ]
+  },
+  {
+    "id": "art_071",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "medium",
+    "question": "من هو مؤلف رواية «مزرعة الحيوان»؟",
+    "options": [
+      "جورج أورويل",
+      "ألدوس هكسلي",
+      "راي برادبري",
+      "تشارلز ديكنز"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جورج أورويل",
+      "أورويل",
+      "اورويل"
+    ]
+  },
+  {
+    "id": "art_072",
+    "category": "arts",
+    "subCategory": "theater",
+    "difficulty": "medium",
+    "question": "من هو الكاتب المسرحي الإيرلندي مؤلف مسرحية «في انتظار غودو»؟",
+    "options": [
+      "صموئيل بيكيت",
+      "جورج برنارد شو",
+      "أوسكار وايلد",
+      "شون أوكيسي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "صموئيل بيكيت",
+      "بيكيت",
+      "صمويل بيكيت"
+    ]
+  },
+  {
+    "id": "art_073",
+    "category": "arts",
+    "subCategory": "music",
+    "difficulty": "medium",
+    "question": "من هو الملحن الألماني صاحب السيمفونية التاسعة الشهيرة؟",
+    "options": [
+      "بيتهوفن",
+      "موتسارت",
+      "باخ",
+      "برامز"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بيتهوفن",
+      "لودفيغ فان بيتهوفن",
+      "فان بيتهوفن"
+    ]
+  },
+  {
+    "id": "art_074",
+    "category": "arts",
+    "subCategory": "music",
+    "difficulty": "medium",
+    "question": "ما هي المدينة الإيطالية الشهيرة عالمياً بصناعة الكمان؟",
+    "options": [
+      "كريمونا",
+      "ميلانو",
+      "روما",
+      "البندقية"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كريمونا"
+    ]
+  },
+  {
+    "id": "art_075",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "medium",
+    "question": "من هي الكاتبة البريطانية مؤلفة سلسلة روايات هاري بوتر؟",
+    "options": [
+      "جوان رولينغ",
+      "أغاثا كريستي",
+      "جين أوستن",
+      "فرجينيا وولف"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جوان رولينغ",
+      "جيه كيه رولينغ",
+      "رولينغ"
+    ]
+  },
+  {
+    "id": "art_076",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "medium",
+    "question": "من هو الأديب اللبناني مؤلف كتاب «النبي»؟",
+    "options": [
+      "جبران خليل جبران",
+      "ميخائيل نعيمة",
+      "إيليا أبو ماضي",
+      "أمين الريحاني"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جبران خليل جبران",
+      "جبران",
+      "جبران خليل جبران"
+    ]
+  },
+  {
+    "id": "art_077",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "medium",
+    "question": "من هو مؤلف رواية «الأخوة كارامازوف»؟",
+    "options": [
+      "دوستويفسكي",
+      "تولستوي",
+      "غوغول",
+      "تورغينيف"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "دوستويفسكي",
+      "فيودور دوستويفسكي",
+      "دستويفسكي"
+    ]
+  },
+  {
+    "id": "art_078",
+    "category": "arts",
+    "subCategory": "painting",
+    "difficulty": "medium",
+    "question": "من هو الفنان الإسباني مؤسس المدرسة التكعيبية؟",
+    "options": [
+      "بابلو بيكاسو",
+      "سالفادور دالي",
+      "فرانسيسكو غويا",
+      "دييغو فيلازكيز"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "بابلو بيكاسو",
+      "بيكاسو"
+    ]
+  },
+  {
+    "id": "art_079",
+    "category": "arts",
+    "subCategory": "poetry",
+    "difficulty": "medium",
+    "question": "من هو الشاعر العباسي صاحب كتاب «ديوان الحماسة»؟",
+    "options": [
+      "أبو تمام",
+      "البحتري",
+      "المتنبي",
+      "أبو نواس"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أبو تمام",
+      "ابو تمام",
+      "تمام بن أوس"
+    ]
+  },
+  {
+    "id": "art_080",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "medium",
+    "question": "من هو مؤلف رواية «البؤساء»؟",
+    "options": [
+      "فيكتور هوجو",
+      "بلزاك",
+      "غوستاف فلوبير",
+      "ألكسندر دوما"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فيكتور هوجو",
+      "هوجو"
+    ]
+  },
+  {
+    "id": "art_081",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "hard",
+    "question": "من هو مؤلف رواية «بحثاً عن الزمن المفقود»؟",
+    "options": [
+      "مارسيل بروست",
+      "ألبير كامو",
+      "جان بول سارتر",
+      "أندريه جيد"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "مارسيل بروست",
+      "بروست"
+    ]
+  },
+  {
+    "id": "art_082",
+    "category": "arts",
+    "subCategory": "theater",
+    "difficulty": "hard",
+    "question": "من هو مؤلف مسرحية «ماكبث»؟",
+    "options": [
+      "شكسبير",
+      "كريستوفر مارلو",
+      "بن جونسون",
+      "جون ميلتون"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "شكسبير",
+      "وليام شكسبير"
+    ]
+  },
+  {
+    "id": "art_083",
+    "category": "arts",
+    "subCategory": "painting",
+    "difficulty": "hard",
+    "question": "ما هو اسم الرسام الإيطالي صاحب لوحة «العشاء الأخير»؟",
+    "options": [
+      "ليوناردو دافنشي",
+      "مايكل أنجلو",
+      "رافائيل",
+      "تيبولو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ليوناردو دافنشي",
+      "دافنشي",
+      "ليوناردو"
+    ]
+  },
+  {
+    "id": "art_084",
+    "category": "arts",
+    "subCategory": "painting",
+    "difficulty": "hard",
+    "question": "ما هو اسم الفنان الهولندي صاحب لوحة «ليلة النجوم»؟",
+    "options": [
+      "فينسنت فان غوخ",
+      "رامبرانت",
+      "يوهانس فيرمير",
+      "بيتر بروغل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "فان غوخ",
+      "فينسنت فان غوخ",
+      "فان جوخ"
+    ]
+  },
+  {
+    "id": "art_085",
+    "category": "arts",
+    "subCategory": "poetry",
+    "difficulty": "hard",
+    "question": "من هو الشاعر العباسي الملقب بشاعر الحكمة؟",
+    "options": [
+      "المتنبي",
+      "أبو نواس",
+      "البحتري",
+      "ابن الرومي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "المتنبي",
+      "أبو الطيب المتنبي",
+      "ابو الطيب المتنبي"
+    ]
+  },
+  {
+    "id": "art_086",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "hard",
+    "question": "من هو مؤلف كتاب «الأغاني» الشهير في الأدب العربي؟",
+    "options": [
+      "أبو الفرج الأصفهاني",
+      "الجاحظ",
+      "الأصمعي",
+      "ابن قتيبة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أبو الفرج الأصفهاني",
+      "الاصفهاني",
+      "ابو الفرج الاصفهاني"
+    ]
+  },
+  {
+    "id": "art_087",
+    "category": "arts",
+    "subCategory": "painting",
+    "difficulty": "hard",
+    "question": "من هو مؤسس المدرسة السريالية في الفن التشكيلي؟",
+    "options": [
+      "أندريه بريتون",
+      "سالفادور دالي",
+      "بابلو بيكاسو",
+      "خوان ميرو"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أندريه بريتون",
+      "اندريه بريتون",
+      "بريتون"
+    ]
+  },
+  {
+    "id": "art_088",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "hard",
+    "question": "من هو مؤلف رواية «1984» الشهيرة؟",
+    "options": [
+      "جورج أورويل",
+      "ألدوس هكسلي",
+      "راي برادبري",
+      "إرنست همنغواي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جورج أورويل",
+      "أورويل",
+      "اورويل"
+    ]
+  },
+  {
+    "id": "art_089",
+    "category": "arts",
+    "subCategory": "theater",
+    "difficulty": "hard",
+    "question": "من هو الكاتب المسرحي النرويجي الشهير؟",
+    "options": [
+      "هنريك إبسن",
+      "أوغست ستريندبرغ",
+      "أنطون تشيخوف",
+      "برتولت بريشت"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "هنريك إبسن",
+      "إبسن",
+      "ابسن"
+    ]
+  },
+  {
+    "id": "art_090",
+    "category": "arts",
+    "subCategory": "music",
+    "difficulty": "hard",
+    "question": "من هو الملحن الفرنسي صاحب الأوبرا الشهيرة «كارمن»؟",
+    "options": [
+      "جورج بيزيه",
+      "جوزيبي فيردي",
+      "ريتشارد فاغنر",
+      "بوتشيني"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "جورج بيزيه",
+      "بيزيه",
+      "جورج بزيه"
+    ]
+  },
+  {
+    "id": "art_091",
+    "category": "arts",
+    "subCategory": "painting",
+    "difficulty": "hard",
+    "question": "من هو الفنان الإسباني السريالي صاحب لوحة «إصرار الذاكرة» ذات الساعات الذائبة؟",
+    "options": [
+      "سالفادور دالي",
+      "بابلو بيكاسو",
+      "خوان ميرو",
+      "فرانسيسكو غويا"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سالفادور دالي",
+      "دالي",
+      "سلفادور دالي"
+    ]
+  },
+  {
+    "id": "art_092",
+    "category": "arts",
+    "subCategory": "poetry",
+    "difficulty": "hard",
+    "question": "من هو الشاعر الجاهلي صاحب معلقة «أقفر من أهله ملحوب»؟",
+    "options": [
+      "عبيد بن الأبرص",
+      "الحارث بن حلزة",
+      "عمرو بن كلثوم",
+      "طرفة بن العبد"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "عبيد بن الأبرص",
+      "عبيد"
+    ]
+  },
+  {
+    "id": "art_093",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "hard",
+    "question": "من هو مؤلف الملحمة الفارسية الشهيرة «الشاهنامة»؟",
+    "options": [
+      "الفردوسي",
+      "الخيام",
+      "سعدي الشيرازي",
+      "حافظ الشيرازي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الفردوسي",
+      "فردوسي",
+      "أبو القاسم الفردوسي"
+    ]
+  },
+  {
+    "id": "art_094",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "hard",
+    "question": "من هو الرحالة المغربي صاحب كتاب «تحفة النظار في غرائب الأمصار»؟",
+    "options": [
+      "ابن بطوطة",
+      "ابن فضلان",
+      "الإدريسي",
+      "ابن جبير"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "ابن بطوطة",
+      "ابن بطوطه"
+    ]
+  },
+  {
+    "id": "art_095",
+    "category": "arts",
+    "subCategory": "painting",
+    "difficulty": "hard",
+    "question": "ما هي اللوحة الشهيرة للفنان بابلو بيكاسو التي تصور مأساة الحرب الأهلية الإسبانية؟",
+    "options": [
+      "غورنيكا",
+      "الموناليزا",
+      "الصرخة",
+      "ليلة النجوم"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "غورنيكا",
+      "جورنيكا"
+    ]
+  },
+  {
+    "id": "art_096",
+    "category": "arts",
+    "subCategory": "literature",
+    "difficulty": "impossible",
+    "question": "من هو الكاتب الإيطالي مؤلف رواية «اسم الوردة»؟",
+    "options": [
+      "أمبرتو إيكو",
+      "إيتالو كالفينو",
+      "ألبرتو مورافيا",
+      "جوزيبي توماسي"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "أمبرتو إيكو",
+      "امبرتو ايكو",
+      "إيكو",
+      "ايكو"
+    ]
+  },
+  {
+    "id": "art_097",
+    "category": "arts",
+    "subCategory": "poetry",
+    "difficulty": "impossible",
+    "question": "من هو الشاعر الجاهلي الصعلوك صاحب «لامية العرب»؟",
+    "options": [
+      "الشنفرى",
+      "تأبط شراً",
+      "عروة بن الورد",
+      "السليك بن السلكة"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "الشنفرى",
+      "شنفرى",
+      "الشنفرى الأزدي"
+    ]
+  },
+  {
+    "id": "art_098",
+    "category": "arts",
+    "subCategory": "painting",
+    "difficulty": "impossible",
+    "question": "من هو الفنان الهولندي صاحب اللوحة الشهيرة «فتاة بقرط اللؤلؤ»؟",
+    "options": [
+      "يوهانس فيرمير",
+      "رامبرانت",
+      "فان غوخ",
+      "بيتر بروغل"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "يوهانس فيرمير",
+      "فيرمير",
+      "جوهانس فيرمير"
+    ]
+  },
+  {
+    "id": "art_099",
+    "category": "arts",
+    "subCategory": "theater",
+    "difficulty": "impossible",
+    "question": "من هو الكاتب المسرحي اليوناني مؤلف مسرحية «أوديب ملكاً»؟",
+    "options": [
+      "سوفوكليس",
+      "يوربيديس",
+      "إسخيلوس",
+      "أريستوفان"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "سوفوكليس",
+      "سوفوكليس"
+    ]
+  },
+  {
+    "id": "art_100",
+    "category": "arts",
+    "subCategory": "painting",
+    "difficulty": "impossible",
+    "question": "من هو الرسام الفرنسي مؤسس المدرسة الانطباعية في الفن؟",
+    "options": [
+      "كلود مونيه",
+      "إدوارد مانيه",
+      "بول سيزان",
+      "أوغست رينوار"
+    ],
+    "correctIndex": 0,
+    "acceptedAnswers": [
+      "كلود مونيه",
+      "مونيه",
+      "كلود موني"
+    ]
+  },
+  {
     "id": "g_flag_001",
     "category": "geography",
     "subCategory": "flags",
